@@ -1,5 +1,7 @@
 [project]
 site_name = "External Plugin Knowledge Base"
 
+extra_css = ["stylesheets/extra.css"]
+
 [project.theme]
 features = ["navigation.indexes", "navigation.top", "search.highlight"]

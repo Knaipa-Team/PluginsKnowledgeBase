@@ -1,11 +1,11 @@
 # Captain integration
 
 1. [Requirements](#requirements)
-2. [Description](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#description)
-3. [Technical documentation](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#technical-documentation)
+2. [Description](../../%F0%9F%93%A0%20Fiscal%20plugins/DatecsCashRegisterPlugin/article.md#description)
+3. [Technical documentation](../../%F0%9F%93%A0%20Fiscal%20plugins/DatecsCashRegisterPlugin/article.md#technical-documentation)
 4. [Communication from Syrve to Captain.AI](#communication-from-syrve-to-captainai)
 5. [Features of work](#features-of-work)
-6. [Changelog](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#changelog)
+6. [Changelog](../../%F0%9F%93%A0%20Fiscal%20plugins/DatecsCashRegisterPlugin/article.md#changelog)
 
 ### Requirements
 

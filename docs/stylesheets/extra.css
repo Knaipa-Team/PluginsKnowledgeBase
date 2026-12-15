@@ -1,0 +1,9 @@
+@media screen and (min-width: 76.25em) {
+  .md-grid { max-width: 90rem; }
+  .md-sidebar--primary { width: 18rem; }
+
+  .md-sidebar--primary .md-ellipsis {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}

@@ -1,6 +1,6 @@
 # Sale of containers in Poland
 
-The sale of containers in Poland is carried out using [Novitus](../../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.NovitusCashRegisterPlugin/article.md), [Elzab](../../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.ElzabCashRegisterPlugin/article.md), and [Posnet](../../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.PosnetFiscalRegister/article.md) fiscal registers. Syrve version 9.4 or higher is also required. The fiscal
+The sale of containers in Poland is carried out using [Novitus](../../../%F0%9F%93%A0%20Fiscal%20plugins/NovitusCashRegisterPlugin/article.md), [Elzab](../../../%F0%9F%93%A0%20Fiscal%20plugins/ElzabCashRegisterPlugin/article.md), and [Posnet](../../../%F0%9F%93%A0%20Fiscal%20plugins/PosnetFiscalRegister/article.md) fiscal registers. Syrve version 9.4 or higher is also required. The fiscal
 
 register settings will always be the same for Novitus, Elzab, and Posnet.
 
