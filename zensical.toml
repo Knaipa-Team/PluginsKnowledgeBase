@@ -1,0 +1,5 @@
+[project]
+site_name = "External Plugin Knowledge Base"
+
+[project.theme]
+features = ["navigation.indexes", "navigation.top", "search.highlight"]
