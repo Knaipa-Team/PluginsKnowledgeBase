@@ -2,13 +2,13 @@
 
 `Front.API` `On-demand`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapipiggyplugin-R4dfgvQwe8K?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapipiggyplugin-R4dfgvQwe8K?h=3-installation)
-3. [Installation](https://pyrus.com/t#kb/article/restofrontapipiggyplugin-R4dfgvQwe8K?h=3-installation)
-4. [Configuration](https://pyrus.com/t#kb/article/restofrontapipiggyplugin-R4dfgvQwe8K?h=4-configuration)
-5. [Features of work](https://pyrus.com/t#kb/article/restofrontapipiggyplugin-R4dfgvQwe8K?h=17-features-of-work)
-6. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapipiggyplugin-R4dfgvQwe8K?h=25-common-issues-and-troubleshooting)
-7. [Changelog](https://pyrus.com/t#kb/article/restofrontapipiggyplugin-R4dfgvQwe8K?h=26-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Installation](#installation)
+4. [Configuration](#configuration)
+5. [Features of work](#features-of-work)
+6. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+7. [Changelog](#changelog)
 
 ---
 
@@ -85,7 +85,7 @@ Files in the archive:
 
 **Step 2: Prepare Leat and Syrve Office**
 
-The plugin works only if these things already exist. Each one is described in the [Configuration](https://pyrus.com/t#kb/article/restofrontapipiggyplugin-R4dfgvQwe8K?h=4-configuration) chapter:
+The plugin works only if these things already exist. Each one is described in the [Configuration](#configuration) chapter:
 
 - [ ]  Token from business.leat.com
 - [ ]  Discounts in Syrve Office (one per tier + one open-price discount)
@@ -164,9 +164,9 @@ The token is created in Leat, one per **main terminal**. Secondary terminals do 
 5. Press **Create**
 6. **Copy the token and save it somewhere safe immediately**
 
-> <img src="https://files.pyrus.com/services/kb?Id=1a936aa2-1fa3-4660-85e2-a1b5f67feaaf" alt="1_Step123.png" width="1920" height="966">
+> ![1_Step123.png](attachments/1a936aa2-1fa3-4660-85e2-a1b5f67feaaf_1_Step123.png)
 
-> <img src="https://files.pyrus.com/services/kb?Id=e4b94c18-588d-4b29-ba13-29d1f7b4a85c" alt="2_Step1234.png" width="1920" height="966">
+> ![2_Step1234.png](attachments/e4b94c18-588d-4b29-ba13-29d1f7b4a85c_2_Step1234.png)
 
 <div data-node="hintBlock" data-color="red">
 
@@ -218,7 +218,7 @@ Each guest tier in Leat gets its own discount in Syrve Office. When the guest is
 2. Open any tier
 3. Look at the browser address. The number right before `/information` is the **tier ID**
 
-> <img src="https://files.pyrus.com/services/kb?Id=11a93a65-8e4f-4691-8704-81ed4c855b29" alt="howtogettierid.png" width="1920" height="1032">
+> ![howtogettierid.png](attachments/11a93a65-8e4f-4691-8704-81ed4c855b29_howtogettierid.png)
 
 **2.2. Create a discount for the tier in Syrve Office**
 
@@ -227,15 +227,15 @@ Create one discount per tier. The percentage can be any you want.
 1. **Name** and **Name on guest bill**: for example `DiscountBronze`. Discount type:\
  `Discounts & Surcharges`
 
-> <img src="https://files.pyrus.com/services/kb?Id=edfe7a94-685b-4d21-aff0-8f3a7ff07ac9" alt="TierDiscountTemplate_page1.png" width="471" height="736">
+> ![TierDiscountTemplate_page1.png](attachments/edfe7a94-685b-4d21-aff0-8f3a7ff07ac9_TierDiscountTemplate_page1.png){ width="471" }
 
 1. Leave **Can be set manually**, **Can be set by card** and **Set automatically** unchecked. Select all places of sale and all service modes. Keep **Can be used with other discounts** checked
 
-> <img src="https://files.pyrus.com/services/kb?Id=dc46c415-ddca-425d-ada5-aca3af921e16" alt="TierDiscountTemplate_page2.png" width="471" height="736">
+> ![TierDiscountTemplate_page2.png](attachments/dc46c415-ddca-425d-ada5-aca3af921e16_TierDiscountTemplate_page2.png){ width="471" }
 
 1. Choose **Discount → Percentage** and enter the percent for this tier
 
-> <img src="https://files.pyrus.com/services/kb?Id=687ea250-d0b3-4e83-9187-5a243435b29e" alt="TierDiscountTemplate_page3.png" width="471" height="736">
+> ![TierDiscountTemplate_page3.png](attachments/687ea250-d0b3-4e83-9187-5a243435b29e_TierDiscountTemplate_page3.png){ width="471" }
 
 **2.3. Add a line for every tier to the config**
 
@@ -269,7 +269,7 @@ Format of each line: `<tier ID>|<discount name in Syrve Office>`
 - Turn on **Open price**
 - Include it in the price list for the places of sale
 
-> <img src="https://files.pyrus.com/services/kb?Id=6357508e-6924-40d5-8943-bee0e7868b84" alt="PrepaidProductExample.png" width="1641" height="912">
+> ![PrepaidProductExample.png](attachments/6357508e-6924-40d5-8943-bee0e7868b84_PrepaidProductExample.png)
 
 **3.2. Put the SKU into the config**
 
@@ -291,15 +291,15 @@ This discount is used when a guest redeems a reward as a **discount** or as an *
 
 1. In Syrve Office create a discount, for example `PiggyDiscount`
 
-> <img src="https://files.pyrus.com/services/kb?Id=47ae3b8f-2b26-4025-a91a-74124a03422a" alt="MainDiscountTemplate_page1.png" width="471" height="736">
+> ![MainDiscountTemplate_page1.png](attachments/47ae3b8f-2b26-4025-a91a-74124a03422a_MainDiscountTemplate_page1.png){ width="471" }
 
 1. Same settings as for the tier discount: all places of sale, all service modes, can be used with other discounts
 
-> <img src="https://files.pyrus.com/services/kb?Id=894e340b-6524-4e7d-95bc-532f04bc6c5b" alt="MainDiscountTemplate_page2.png" width="471" height="736">
+> ![MainDiscountTemplate_page2.png](attachments/894e340b-6524-4e7d-95bc-532f04bc6c5b_MainDiscountTemplate_page2.png){ width="471" }
 
 1. Choose **Discount → Fixed amount** and check **Specify amount**. Leave the amount `0.00`
 
-> <img src="https://files.pyrus.com/services/kb?Id=80643b99-66dd-469c-8772-e158ab9f4299" alt="MainDiscountTemplate_page3.png" width="471" height="736">
+> ![MainDiscountTemplate_page3.png](attachments/80643b99-66dd-469c-8772-e158ab9f4299_MainDiscountTemplate_page3.png){ width="471" }
 
 1. Put the name into the config:
 
@@ -328,7 +328,7 @@ Vouchers need two custom attributes in Leat. They tell the plugin **what** the v
 | For example `syrve_sku` | **Text** | `voucher_sku_key` |
 | For example `syrve_amount` | **Decimal number** | `voucher_amount_key` |
 
-> <img src="https://files.pyrus.com/services/kb?Id=4281e926-9958-494b-87b8-a7ded4a24a0a" alt="CustomAttributesValue.png" width="1920" height="966">
+> ![CustomAttributesValue.png](attachments/4281e926-9958-494b-87b8-a7ded4a24a0a_CustomAttributesValue.png)
 
 <div data-node="hintBlock" data-color="blue">
 
@@ -343,7 +343,7 @@ Open the voucher → **Custom attributes** → **Edit**:
 - **SKU attribute**: SKU of the gift card item from Syrve Office
 - **Amount attribute**: how much money the voucher gives (when redeemed as gift) or the fixed discount sum (when redeemed as amount)
 
-> <img src="https://files.pyrus.com/services/kb?Id=dcb931a9-01a9-49d3-aeb3-b0d780660451" alt="VoucherCustomAttributesExamples.png" width="1920" height="966">
+> ![VoucherCustomAttributesExamples.png](attachments/dcb931a9-01a9-49d3-aeb3-b0d780660451_VoucherCustomAttributesExamples.png)
 
 **5.3. Put the internal names into the config**
 
@@ -376,13 +376,13 @@ Rewards work the same way as vouchers, with three attributes.
 | For example <br data-node="hardBreak">`rewards_amount` | **Decimal number** | `rewards_amount_key` | Gift, Amount (fixed sum) |
 | For example <br data-node="hardBreak">`reward_percent` | **Decimal number** | `reward_percent_key` | Discount (percent) |
 
-> <img src="https://files.pyrus.com/services/kb?Id=dec453b6-1ae8-492c-9117-f87d08977384" alt="RewardCustomAttributesExamples.png" width="1920" height="966">
+> ![RewardCustomAttributesExamples.png](attachments/dec453b6-1ae8-492c-9117-f87d08977384_RewardCustomAttributesExamples.png)
 
 **6.2. Fill the attributes on every reward**
 
 Open the reward → **Custom attributes** → **Edit** and enter the values (for example `100` percent, `1` amount, SKU of the item).
 
-> <img src="https://files.pyrus.com/services/kb?Id=896b0bc4-973b-4121-88bc-dadba5dd0143" alt="CustomAttributesValueReward.png" width="1920" height="966">
+> ![CustomAttributesValueReward.png](attachments/896b0bc4-973b-4121-88bc-dadba5dd0143_CustomAttributesValueReward.png)
 
 **6.3. Put the internal names into the config**
 
@@ -412,9 +412,9 @@ Create two payment types: one for gift rewards and one for the prepaid card.
 6. Leave **Can be combined with other payment types** and **Apply to all item categories** checked
 7. Save
 
-> <img src="https://files.pyrus.com/services/kb?Id=a3ac1b97-98fd-4e33-b0bc-90f085407804" alt="PiggyGiftCardPaymentTypeConfiguration.png" width="1250" height="744">
+> ![PiggyGiftCardPaymentTypeConfiguration.png](attachments/a3ac1b97-98fd-4e33-b0bc-90f085407804_PiggyGiftCardPaymentTypeConfiguration.png)
 
-> <img src="https://files.pyrus.com/services/kb?Id=72678221-e5e8-42ee-95bb-945f3bb5cc2f" alt="PiggyPrepaidPaymentTypeSettings.png" width="1228" height="699">
+> ![PiggyPrepaidPaymentTypeSettings.png](attachments/72678221-e5e8-42ee-95bb-945f3bb5cc2f_PiggyPrepaidPaymentTypeSettings.png)
 
 ---
 
@@ -425,7 +425,7 @@ Create two payment types: one for gift rewards and one for the prepaid card.
 3. The **Leat** button must be on the order screen
 4. Open the Syrve log folder `%APPDATA%\Syrve\CashServer\Logs`. The plugin log file starts with `plugin-Resto.Front.Api.PiggyPlugin`
 
-> <img src="https://files.pyrus.com/services/kb?Id=6b902e7c-ac08-4ec7-a37a-44ed2fba7ec4" alt="LeatButtonOverview.png" width="1920" height="1080">
+> ![LeatButtonOverview.png](attachments/6b902e7c-ac08-4ec7-a37a-44ed2fba7ec4_LeatButtonOverview.png)
 
 If the button is missing, see the Troubleshooting chapter.
 
@@ -443,15 +443,15 @@ If the button is missing, see the Troubleshooting chapter.
 2. Enter the guest's **e-mail** or **slide the card**
 3. Press **OK**
 
-> <img src="https://files.pyrus.com/services/kb?Id=41189642-06dc-4614-8893-cd9eb5557706" alt="PromptWindow.png" width="1920" height="1080">
+> ![PromptWindow.png](attachments/41189642-06dc-4614-8893-cd9eb5557706_PromptWindow.png)
 
 **If the guest is not found**, the plugin offers to register a new one. Press **Yes** and enter the details.
 
-> <img src="https://files.pyrus.com/services/kb?Id=e89a2206-e6ee-4e90-9768-44d35513e02b" alt="RegisterPrompt.png" width="1920" height="1080">
+> ![RegisterPrompt.png](attachments/e89a2206-e6ee-4e90-9768-44d35513e02b_RegisterPrompt.png)
 
 **If the guest exists**, the guest window opens. It shows the guest's **status**, **tier**, point **balance** and **prepaid balance**, and has five actions:
 
-> <img src="https://files.pyrus.com/services/kb?Id=fa980c6d-600d-4d85-ad63-2a70d1c63a07" alt="GuestWindow.png" width="1920" height="1080">
+> ![GuestWindow.png](attachments/fa980c6d-600d-4d85-ad63-2a70d1c63a07_GuestWindow.png)
 
 | **Action** | **What it does** |
 | --- | --- |
@@ -478,15 +478,15 @@ Press **Earn**. Points are earned by the earn rules configured in **business.lea
 1. Press **Top Up Prepaid Card**
 2. Enter the sum and press **OK**
 
-> <img src="https://files.pyrus.com/services/kb?Id=ceb52bee-e59b-4780-8a0b-3b8670eac81b" alt="TopUpPrepaidCard.png" width="1920" height="1080">
+> ![TopUpPrepaidCard.png](attachments/ceb52bee-e59b-4780-8a0b-3b8670eac81b_TopUpPrepaidCard.png)
 
 1. The prepaid product (the one from `prepaid_article`) appears in the order with this sum
 
-> <img src="https://files.pyrus.com/services/kb?Id=4522161c-97c4-439d-9d92-347012dc6ff3" alt="PrepaidArticleInOrder.png" width="1920" height="1080">
+> ![PrepaidArticleInOrder.png](attachments/4522161c-97c4-439d-9d92-347012dc6ff3_PrepaidArticleInOrder.png)
 
 1. Close the order. The sum goes to the guest's **prepaid balance**. The balance can be spent for rewards later
 
-> <img src="https://files.pyrus.com/services/kb?Id=3470bc29-986f-4c36-bb52-8e2cb4f492c8" alt="PrepaidResult.png" width="1920" height="1080">
+> ![PrepaidResult.png](attachments/3470bc29-986f-4c36-bb52-8e2cb4f492c8_PrepaidResult.png)
 
 <div data-node="hintBlock" data-color="blue">
 
@@ -497,11 +497,11 @@ Press **Earn**. Points are earned by the earn rules configured in **business.lea
 1. Press **List rewards**. All rewards from business.leat.com are shown
 2. Select a reward. Points (bonuses) are spent for it
 
-> <img src="https://files.pyrus.com/services/kb?Id=26e5beec-e694-4238-b476-ecc1cbbbead6" alt="Reward selection.png" width="1920" height="1080">
+> ![Reward selection.png](attachments/26e5beec-e694-4238-b476-ecc1cbbbead6_Reward%20selection.png)
 
 1. Choose how to redeem it:
 
-> <img src="https://files.pyrus.com/services/kb?Id=924afb8b-004c-43c1-bc10-2aab536074dc" alt="RewardRedeemOptions.png" width="1920" height="1080">
+> ![RewardRedeemOptions.png](attachments/924afb8b-004c-43c1-bc10-2aab536074dc_RewardRedeemOptions.png)
 
 | **Option** | **Result** | **Value taken from** |
 | --- | --- | --- |
@@ -511,13 +511,13 @@ Press **Earn**. Points are earned by the earn rules configured in **business.lea
 
 **Reward as Gift.** After you choose it, the plugin asks if you want to redeem one more reward. The gift card item then appears in the order. The **Piggy Gift Card** payment type has amount that set in `rewards_amount_key` of the reward in Leat dashboard, no matter which price the product has in Syrve Office.
 
-> <img src="https://files.pyrus.com/services/kb?Id=5a3eb6e5-cc2c-402f-a702-fd12676b8a92" alt="AfterTheRewardAsGift.png" width="1920" height="1080">
+> ![AfterTheRewardAsGift.png](attachments/5a3eb6e5-cc2c-402f-a702-fd12676b8a92_AfterTheRewardAsGift.png)
 
-> <img src="https://files.pyrus.com/services/kb?Id=9c661816-6277-4f1f-83c0-defd3be20330" alt="GiftAppearedInOrderBody.png" width="1920" height="1080">
+> ![GiftAppearedInOrderBody.png](attachments/9c661816-6277-4f1f-83c0-defd3be20330_GiftAppearedInOrderBody.png)
 
 **Reward as discount.** The discount from `discount_type` is applied to the order.
 
-> <img src="https://files.pyrus.com/services/kb?Id=84769932-e2c7-4ab4-bb16-1e1e630c491c" alt="RewardAsDiscountOption.png" width="1920" height="1080">
+> ![RewardAsDiscountOption.png](attachments/84769932-e2c7-4ab4-bb16-1e1e630c491c_RewardAsDiscountOption.png)
 
 <div data-node="hintBlock" data-color="blue">
 
@@ -529,7 +529,7 @@ Press **Earn**. Points are earned by the earn rules configured in **business.lea
 2. Enter the voucher code
 3. Choose how to redeem it:
 
-> <img src="https://files.pyrus.com/services/kb?Id=81fd6724-166b-42fb-ad3a-30f5dd07ccb0" alt="VoucherRedemptionOptions.png" width="1920" height="1080">
+> ![VoucherRedemptionOptions.png](attachments/81fd6724-166b-42fb-ad3a-30f5dd07ccb0_VoucherRedemptionOptions.png)
 
 | **Option** | **Result** | **Value taken from** |
 | --- | --- | --- |
@@ -555,7 +555,7 @@ While a guest is logged in, the plugin works by itself when the cashier opens th
 - the **tier discount** is applied automatically,
 - the **gift card** is applied automatically, if a reward or voucher was redeemed as gift earlier in this order.
 
-> <img src="https://files.pyrus.com/services/kb?Id=f5434eb9-1768-46e2-b867-4df67d09ff08" alt="TierDiscountAppliedAutomatically.png" width="1920" height="1080">
+> ![TierDiscountAppliedAutomatically.png](attachments/f5434eb9-1768-46e2-b867-4df67d09ff08_TierDiscountAppliedAutomatically.png)
 
 ---
 
@@ -638,7 +638,7 @@ While a guest is logged in, the plugin works by itself when the cashier opens th
 1. Check the code and the voucher status in **business.leat.com**\
 (**Redemptions** or **Vouchers** tab)
 
-> <img src="https://files.pyrus.com/services/kb?Id=0eb0488a-2e89-4d7a-a23f-d2db5290da30" alt="UsedVoucherInput.png" width="1920" height="1080">
+> ![UsedVoucherInput.png](attachments/0eb0488a-2e89-4d7a-a23f-d2db5290da30_UsedVoucherInput.png)
 
 ---
 
@@ -673,7 +673,7 @@ While a guest is logged in, the plugin works by itself when the cashier opens th
 
 **What could be done:**
 
-1. Check the payment type as described in [Step 7](https://pyrus.com/t#kb/article/restofrontapipiggyplugin-R4dfgvQwe8K?h=15-step-7-payment-types-in-syrve-office)
+1. Check the payment type as described in [Step 7](#step-7-payment-types-in-syrve-office)
 
 ---
 

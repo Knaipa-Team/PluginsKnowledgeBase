@@ -2,14 +2,14 @@
 
 `Front.API` `LT`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiempirijafiscalregisterplugin-SCliD0LkUtc?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiempirijafiscalregisterplugin-SCliD0LkUtc?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiempirijafiscalregisterplugin-SCliD0LkUtc?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapiempirijafiscalregisterplugin-SCliD0LkUtc?h=4-installation)
-5. [Setting up Syrve Office Equipment](https://pyrus.com/t#kb/article/restofrontapiempirijafiscalregisterplugin-SCliD0LkUtc?h=5-setting-up-syrve-office-equipment)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapiempirijafiscalregisterplugin-SCliD0LkUtc?h=6-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiempirijafiscalregisterplugin-SCliD0LkUtc?h=7-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapiempirijafiscalregisterplugin-SCliD0LkUtc?h=8-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Setting up Syrve Office Equipment](#setting-up-syrve-office-equipment)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -26,7 +26,7 @@ The plugin adds the ability to create and configure cash registar in Syrve Offic
 Make sure to be aknowledged with documentation, provided by Empirija, and set up your device according to information in document;
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=5c31c0f4-9ff4-463e-ad2a-6522e43f7a65">Empirija_iEKA_empifis_PUBLIC_ENGLISH_2509122.pdf</a>
+[Empirija_iEKA_empifis_PUBLIC_ENGLISH_2509122.pdf](attachments/5c31c0f4-9ff4-463e-ad2a-6522e43f7a65_Empirija_iEKA_empifis_PUBLIC_ENGLISH_2509122.pdf)
 </div>
 
 *- Programmer‘s manual / The description of EmpiFis library*
@@ -70,7 +70,7 @@ Advanced settings shouldn't be modified;
 
 - There's a toggle in advanced settings that allows to make full prepayment of self-pickup\\Delivery order;\\
 
-<img src="https://files.pyrus.com/services/kb?Id=6fdfa6c4-3c4a-4b8b-a813-ff82b000bbda" alt="image.png" width="438" height="296">
+![image.png](attachments/6fdfa6c4-3c4a-4b8b-a813-ff82b000bbda_image.png){ width="438" }
 
 - Surcharge above 100% than order sum cannot be applied, due to Empirija restrictions.
 
@@ -84,7 +84,7 @@ Advanced settings shouldn't be modified;
 
 Head back to **Equipment setting>Cash Register setting>Payment types and register** and set registers for payment methods;
 
-<img src="https://files.pyrus.com/services/kb?Id=fd7b8447-189a-4cd0-9582-bfebe5b45493" alt="image.png" width="1920" height="1080">
+![image.png](attachments/fd7b8447-189a-4cd0-9582-bfebe5b45493_image.png)
 
 <div data-node="hintBlock" data-color="gray">
 
@@ -92,9 +92,9 @@ Head back to **Equipment setting>Cash Register setting>Payment types and registe
 
 </div>
 
-- In case it's a delivery or self-pickup order - go to [Features of work](https://pyrus.com/t#kb/article/restofrontapiempirijafiscalregisterplugin-SCliD0LkUtc?h=6-features-of-work) section and enable full prepayment for order;
+- In case it's a delivery or self-pickup order - go to [Features of work](#features-of-work) section and enable full prepayment for order;
 
-<img src="https://files.pyrus.com/services/kb?Id=95a69d26-cb22-4b38-8fef-e22d8aa43741" alt="image.png" width="1920" height="1080">
+![image.png](attachments/95a69d26-cb22-4b38-8fef-e22d8aa43741_image.png)
 
 Ordinary order cannot be closed with full prepayment;
 

@@ -2,13 +2,13 @@
 
 `Front.API` `GE`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiecrxconnectge-HtPQF9Op369?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiecrxconnectge-HtPQF9Op369?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiecrxconnectge-HtPQF9Op369?h=3-technical-documentation)
-4. [Installation and initial configuration](https://pyrus.com/t#kb/article/restofrontapiecrxconnectge-HtPQF9Op369?h=4-installation-and-initial-configuration)
-5. [Features of work](https://pyrus.com/t#kb/article/restofrontapiecrxconnectge-HtPQF9Op369?h=5-features-of-work)
-6. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiecrxconnectge-HtPQF9Op369?h=8-common-issues-and-troubleshooting)
-7. [Changelog](https://pyrus.com/t#kb/article/restofrontapiecrxconnectge-HtPQF9Op369?h=9-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation and initial configuration](#installation-and-initial-configuration)
+5. [Features of work](#features-of-work)
+6. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+7. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -17,7 +17,7 @@ To use integration Syrve version has to be 9.4 or higher
 Ingenico driver to work with the RestX library
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=564c9428-ec5e-4910-95f7-3139f0d080f4">Ingenico driver v3.38.zip</a>
+[Ingenico driver v3.38.zip](attachments/564c9428-ec5e-4910-95f7-3139f0d080f4_Ingenico%20driver%20v3.38.zip)
 </div>
 
 ### **Description**
@@ -31,7 +31,7 @@ Service uses RestX components and sends commands to terminal via JSON.
 RestX documentation provided by Ashburn International:
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=1b35f020-9cdf-4970-bb35-548e4b181d5d">Translink REST xConnect API reference EN - v1.0.9.pdf</a>
+[Translink REST xConnect API reference EN - v1.0.9.pdf](attachments/1b35f020-9cdf-4970-bb35-548e4b181d5d_Translink%20REST%20xConnect%20API%20reference%20EN%20-%20v1.0.9.pdf)
 </div>
 
 ### **Installation and initial configuration**
@@ -42,7 +42,7 @@ RestX documentation provided by Ashburn International:
 
 Head to the **Syrve Office>Payment Types**, then add payment method with following configuration;
 
-<img src="https://files.pyrus.com/services/kb?Id=d1006dbf-354f-467a-a326-9a5d84113ba4" alt="image.png" width="956" height="559">
+![image.png](attachments/d1006dbf-354f-467a-a326-9a5d84113ba4_image.png)
 
 Create the payment method for each bank terminal intended for use;
 

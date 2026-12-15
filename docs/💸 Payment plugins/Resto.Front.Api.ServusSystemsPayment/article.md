@@ -2,13 +2,13 @@
 
 `Front.Api` `UA`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiservussystemspayment-TC8IfmTwBFV?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiservussystemspayment-TC8IfmTwBFV?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiservussystemspayment-TC8IfmTwBFV?h=3-technical-documentation)
-4. [Initial settings](https://pyrus.com/t#kb/article/restofrontapiservussystemspayment-TC8IfmTwBFV?h=4-initial-settings)
-5. [Features of work](https://pyrus.com/t#kb/article/restofrontapiservussystemspayment-TC8IfmTwBFV?h=8-features-of-work)
-6. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiservussystemspayment-TC8IfmTwBFV?h=12-common-issues-and-troubleshooting)
-7. [Changelog](https://pyrus.com/t#kb/article/restofrontapiservussystemspayment-TC8IfmTwBFV?h=13-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Initial settings](#initial-settings)
+5. [Features of work](#features-of-work)
+6. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+7. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -92,7 +92,7 @@ Before proceeding to the Syrve Office, launch the SyrvePOS with plugin installed
 
 Then look for **Retail Sales —> Payment types —> Add...** button, set up payment type:
 
-<img src="https://files.pyrus.com/services/kb?Id=e82e8c35-3551-48e6-afec-eeb677afc35c" alt="image.png" width="962" height="635">
+![image.png](attachments/e82e8c35-3551-48e6-afec-eeb677afc35c_image.png)
 
 Other settings, apart featured ones, are individual. They need to be set up in alignment of establishment needs;
 
@@ -144,11 +144,11 @@ In that case plugin will comunicate with two terminals;
 The button triggers connection check with every connected terminal, and display the message with connection result.\
 **Success:**
 
-<img src="https://files.pyrus.com/services/kb?Id=6d0eeab9-eee2-476e-aa0b-682bd39d3ac8" alt="SyrvePOS.Net_omrXBq1scl.png" width="1920" height="1080">
+![SyrvePOS.Net_omrXBq1scl.png](attachments/6d0eeab9-eee2-476e-aa0b-682bd39d3ac8_SyrvePOS.Net_omrXBq1scl.png)
 
 **Failure:**
 
-<img src="https://files.pyrus.com/services/kb?Id=13c05432-80a0-428c-8652-8532b69eeb94" alt="SyrvePOS.Net_2UTYQrAZzc.png" width="1920" height="1080">
+![SyrvePOS.Net_2UTYQrAZzc.png](attachments/13c05432-80a0-428c-8652-8532b69eeb94_SyrvePOS.Net_2UTYQrAZzc.png)
 
 **Servus: X-report**
 

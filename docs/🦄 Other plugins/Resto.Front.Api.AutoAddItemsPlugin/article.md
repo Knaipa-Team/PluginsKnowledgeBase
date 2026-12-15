@@ -2,14 +2,14 @@
 
 `Front.API` `TR` `GE`
 
-1. Requirements
-2. Description
-3. Technical documentation
-4. Installation
-5. Setting up the plugin
-6. Features of work
-7. Common issues and troubleshooting
-8. Changelog
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Setting up the plugin](#setting-up-the-plugin)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### **Requirements**
 

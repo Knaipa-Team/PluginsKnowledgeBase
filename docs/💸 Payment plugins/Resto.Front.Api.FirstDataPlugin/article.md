@@ -6,13 +6,13 @@
 
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapifirstdataplugin-J0c0GqIBAnu?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapifirstdataplugin-J0c0GqIBAnu?h=2-description)
-3. [Documentation](https://pyrus.com/t#kb/article/restofrontapifirstdataplugin-J0c0GqIBAnu?h=3-documentation)
-4. [Initial settings](https://pyrus.com/t#kb/article/restofrontapifirstdataplugin-J0c0GqIBAnu?h=4-initial-settings)
-5. [Features of work](https://pyrus.com/t#kb/article/restofrontapifirstdataplugin-J0c0GqIBAnu?h=7-features-of-work)
-6. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapifirstdataplugin-J0c0GqIBAnu?h=8-common-issues-and-troubleshooting)
-7. [Changelog](https://pyrus.com/t#kb/article/restofrontapifirstdataplugin-J0c0GqIBAnu?h=9-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Documentation](#documentation)
+4. [Initial settings](#initial-settings)
+5. [Features of work](#features-of-work)
+6. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+7. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -29,7 +29,7 @@ The bank must set up the PC connection on the terminal using either a COM or IP 
 ### **Documentation**
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=3bfded59-9717-42b1-a92c-6bd84d763b91">WorldlineYomaniML_owner_guide.pdf</a>
+[WorldlineYomaniML_owner_guide.pdf](attachments/3bfded59-9717-42b1-a92c-6bd84d763b91_WorldlineYomaniML_owner_guide.pdf)
 </div>
 
 Owner’s guide for YONAMI ML\\XR, provided by Worldline;
@@ -42,7 +42,7 @@ Owner’s guide for YONAMI ML\\XR, provided by Worldline;
 2. Download the required version of the plugin;
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=60730956-087b-4518-a3a4-14eb6c44b8f4">Resto.Front.Api.FirstDataPlugin.V7.1.1.9.zip</a>
+[Resto.Front.Api.FirstDataPlugin.V7.1.1.9.zip](attachments/60730956-087b-4518-a3a4-14eb6c44b8f4_Resto.Front.Api.FirstDataPlugin.V7.1.1.9.zip)
 </div>
 
 3. Create *Resto.Front.Api.FirstDataPlugin* folder in the ***..\\Front\\Plugins*** directory and transfer all the files from archive;
@@ -65,7 +65,7 @@ Owner’s guide for YONAMI ML\\XR, provided by Worldline;
 1. Head to Retail Sales>Payment methods.
 2. Create new one with following settings:
 
-<img src="https://files.pyrus.com/services/kb?Id=bfda7933-9f7b-460e-8e2f-966198dc3892" alt="image.png" width="1312" height="833">
+![image.png](attachments/bfda7933-9f7b-460e-8e2f-966198dc3892_image.png)
 
 <div data-node="hintBlock" data-color="red">
 
@@ -81,7 +81,7 @@ Other setting are individual;
 
 	After successful start, two new UI controls appears within **Plugins** window:
 
-<img src="https://files.pyrus.com/services/kb?Id=d6722749-242b-4b0f-a2f5-341e50c0eb30" alt="image.png" width="1920" height="1080">
+![image.png](attachments/d6722749-242b-4b0f-a2f5-341e50c0eb30_image.png)
 
 | **End of day(Settlement)** | Finalizes active session on terminal and prints Z-report; |
 | --- | --- |

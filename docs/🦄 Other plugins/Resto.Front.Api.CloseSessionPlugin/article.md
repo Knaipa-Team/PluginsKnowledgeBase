@@ -4,12 +4,12 @@
 
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiclosesessionplugin-Lo2MqJT2XuX?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiclosesessionplugin-Lo2MqJT2XuX?h=2-description)
-3. [Initial settings](https://pyrus.com/t#kb/article/restofrontapiclosesessionplugin-Lo2MqJT2XuX?h=3-initial-settings)
-4. [Features of work](https://pyrus.com/t#kb/article/restofrontapiclosesessionplugin-Lo2MqJT2XuX?h=7-features-of-work)
-5. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiclosesessionplugin-Lo2MqJT2XuX?h=8-common-issues-and-troubleshooting)
-6. [Changelog](https://pyrus.com/t#kb/article/restofrontapiclosesessionplugin-Lo2MqJT2XuX?h=9-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Initial settings](#initial-settings)
+4. [Features of work](#features-of-work)
+5. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+6. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -66,9 +66,9 @@ It's highly recommended to create a dedicated independent user with the "for plu
 
 **Example of user**
 
-<img src="https://files.pyrus.com/services/kb?Id=b5093082-dda9-4592-8f0f-dcb1b428279b" alt="image.png" width="898" height="488">
+![image.png](attachments/b5093082-dda9-4592-8f0f-dcb1b428279b_image.png){ width="898" }
 
-<img src="https://files.pyrus.com/services/kb?Id=ae724f9d-f911-44b4-93db-b6c27afea5ec" alt="image.png" width="898" height="488">
+![image.png](attachments/ae724f9d-f911-44b4-93db-b6c27afea5ec_image.png){ width="898" }
 
 | **For plugins only** | Crucial to be enabled; Setting restricts the user from being used manually at the terminal; |
 | --- | --- |
@@ -81,7 +81,7 @@ It's highly recommended to create a dedicated independent user with the "for plu
 
 Also the `Allow to setup fiscal receipt printing place` must be **Not specified**;
 
-<img src="https://files.pyrus.com/services/kb?Id=d64beaf7-ffde-43d0-a011-84efae56a148" alt="image.png" width="1419" height="883">
+![image.png](attachments/d64beaf7-ffde-43d0-a011-84efae56a148_image.png)
 
 2. **Configuration file contain the setting, that is responsible for transfering open orders to the next till shift:**
 
@@ -94,11 +94,11 @@ Also the `Allow to setup fiscal receipt printing place` must be **Not specified*
 `True` : Allows to transfer orders to the next till shift;\
 `False` : Whenever the plugin attempts to close session, the message will be displayed if there's any open orders;
 
-<img src="https://files.pyrus.com/services/kb?Id=315d88ce-8411-4047-86c7-89aabfb70551" alt="image.png" width="1920" height="1080">
+![image.png](attachments/315d88ce-8411-4047-86c7-89aabfb70551_image.png)
 
 If that feature intended to be used, transfering must be allowed in the **Till shift settings** within Syrve Office;
 
-<img src="https://files.pyrus.com/services/kb?Id=818ad97b-b983-440f-9a74-99ce1145b00f" alt="image.png" width="747" height="510">
+![image.png](attachments/818ad97b-b983-440f-9a74-99ce1145b00f_image.png){ width="747" }
 
 3. **When the cash registar window is opened, the till shift cannot be closed;**
 
@@ -108,11 +108,11 @@ Log file will display the message:
 ERROR [ 9] - Resto.Front.Api.Exceptions.CafeSessionException: Cannot start cafe session closing because some cash operations are blocking the cash register “Virtual_test”.
 ```
 
-<img src="https://files.pyrus.com/services/kb?Id=78702d46-2975-48d7-8453-59566272991d" alt="image.png" width="1920" height="1080">
+![image.png](attachments/78702d46-2975-48d7-8453-59566272991d_image.png)
 
 4. **If everything OK, and till shift is closed, following message appears:**
 
-<img src="https://files.pyrus.com/services/kb?Id=d157effd-7a84-44bf-a596-0729e462d15b" alt="iikoFront.Net_YmlpOrUh5m.jpg" width="1920" height="1080">
+![iikoFront.Net_YmlpOrUh5m.jpg](attachments/d157effd-7a84-44bf-a596-0729e462d15b_iikoFront.Net_YmlpOrUh5m.jpg)
 
 ### **Common issues and troubleshooting**
 
@@ -136,7 +136,7 @@ Delete the file and restart SyrvePOS; The system will automatically generate a n
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=3f7dec8c-64f5-4d8e-a544-81b9e7d7e390" alt="image.png" width="1920" height="1080">
+![image.png](attachments/3f7dec8c-64f5-4d8e-a544-81b9e7d7e390_image.png)
 
 - If the automated closure fails, inspect the **.log file** for error details. Most failures occur because of missing initial setup steps.
     - Possible causes:

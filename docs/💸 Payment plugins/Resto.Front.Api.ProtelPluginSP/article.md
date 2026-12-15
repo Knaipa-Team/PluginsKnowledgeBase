@@ -2,14 +2,14 @@
 
 `Front.API` `SP`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiprotelpluginsp-BsKqiPHQiBR?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiprotelpluginsp-BsKqiPHQiBR?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiprotelpluginsp-BsKqiPHQiBR?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapiprotelpluginsp-BsKqiPHQiBR?h=4-installation)
-5. [Setting up Syrve Office equipment](https://pyrus.com/t#kb/article/restofrontapiprotelpluginsp-BsKqiPHQiBR?h=5-setting-up-syrve-office-equipment)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapiprotelpluginsp-BsKqiPHQiBR?h=6-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiprotelpluginsp-BsKqiPHQiBR?h=7-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapiprotelpluginsp-BsKqiPHQiBR?h=8-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Setting up Syrve Office equipment](#setting-up-syrve-office-equipment)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### **Requirements**
 

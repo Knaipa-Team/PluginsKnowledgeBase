@@ -1,13 +1,13 @@
 # Resto.Front.Api.DojoPayAtCounterPlugin
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=4-installation)
-5. [Config setup](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=5-config-setup)
-6. [Syrve Office Configuration](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=6-syrve-office-configuration)
-7. [Features of work](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=7-features-of-work)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=8-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Config setup](#config-setup)
+6. [Syrve Office Configuration](#syrve-office-configuration)
+7. [Features of work](#features-of-work)
+8. [Changelog](#changelog)
 
 ### Requirements
 

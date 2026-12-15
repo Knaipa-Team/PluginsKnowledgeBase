@@ -1,11 +1,11 @@
 # Resto.Front.Api.ElavonPaymentPlugin
 
-1. [Requirements](https://pyrus.com/t#kb/article/HegkFP89KPR?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/HegkFP89KPR?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=4-installation)
-4. [Features of work](https://pyrus.com/t#kb/article/HegkFP89KPR?h=4-features-of-work)
-5. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/HegkFP89KPR?h=5-common-issues-and-troubleshooting)
-6. [Changelog](https://pyrus.com/t#kb/article/HegkFP89KPR?h=6-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Installation](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#installation)
+4. [Features of work](#features-of-work)
+5. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+6. [Changelog](#changelog)
 
 ### Requirements
 
@@ -27,8 +27,8 @@ Create a directory Resto.Front.Api.ElavonPaymentPlugin in the folder Syrve POS\\
 It will also be necessary to install a specialized driver to establish a connection with the terminal:
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=5d6f4ffe-e358-4bb9-8b4c-7be923120da3">IngenicoUSBDrivers_3.14_setup.zip</a>
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=be1b18c1-90bd-47a4-8f2f-a72fc7b88641">Setup_x86_1104 (1) (2).exe</a>
+[IngenicoUSBDrivers_3.14_setup.zip](attachments/5d6f4ffe-e358-4bb9-8b4c-7be923120da3_IngenicoUSBDrivers_3.14_setup.zip)
+[Setup_x86_1104 (1) (2).exe](attachments/be1b18c1-90bd-47a4-8f2f-a72fc7b88641_Setup_x86_1104%20%281%29%20%282%29.exe)
 </div>
 
 After installing the plugin, you will also need to enter the terminal's IP address in the plugin's configuration file. Enter it in the “TerminalIP” field.

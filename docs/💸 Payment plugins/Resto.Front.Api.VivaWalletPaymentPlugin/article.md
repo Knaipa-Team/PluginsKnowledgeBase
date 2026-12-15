@@ -1,13 +1,13 @@
 # Resto.Front.Api.VivaWalletPaymentPlugin
 
-1. [Requirements](https://pyrus.com/t#kb/article/C23GURn0cpY?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/C23GURn0cpY?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/C23GURn0cpY?h=3-installation)
-4. [Initial settings](https://pyrus.com/t#kb/article/C23GURn0cpY?h=4-initial-settings)
-5. [Setting up Syrve Office equipment](https://pyrus.com/t#kb/article/C23GURn0cpY?h=5-setting-up-syrve-office-equipment)
-6. [Features of work](https://pyrus.com/t#kb/article/C23GURn0cpY?h=7-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/C23GURn0cpY?h=8-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/C23GURn0cpY?h=9-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Installation](#installation)
+4. [Initial settings](#initial-settings)
+5. [Setting up Syrve Office equipment](#setting-up-syrve-office-equipment)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### **Requirements**
 

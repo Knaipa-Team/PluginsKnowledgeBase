@@ -1,11 +1,11 @@
 # Resto.Front.Api.BanquetInvoicesPrinting
 
-1. [Requirements](https://pyrus.com/t#kb/article/JlxfvjGJqy6?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/documentation-template-JlxfvjGJqy6?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/restofrontapibanquetinvoicesprinting-JlxfvjGJqy6?h=3-installation)
-4. [Setting up config file](https://pyrus.com/t#kb/article/restofrontapibanquetinvoicesprinting-JlxfvjGJqy6?h=4-setting-up-config-file)
-5. [Features of work](https://pyrus.com/t#kb/article/restofrontapibanquetinvoicesprinting-JlxfvjGJqy6?h=4-features-of-work)
-6. [Changelog](https://pyrus.com/t#kb/article/restofrontapibanquetinvoicesprinting-JlxfvjGJqy6?h=5-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Installation](#installation)
+4. [Setting up config file](#setting-up-config-file)
+5. [Features of work](#features-of-work)
+6. [Changelog](#changelog)
 
 ### Requirements
 
@@ -57,7 +57,7 @@ IBAN, SwiftBic, SettlementAccount, BankName - fields in which you must enter inf
 1. After installing the plugin, you will see two new buttons on the banquet order editing screen.
 2. The “Pro forma invoice” button will only become active after you click the “EINVOICE” button and enter the legal entity details. The details are entered in the same way as for a regular invoice payment in Poland.
 
-<img src="https://files.pyrus.com/services/kb?Id=eef3be90-763c-47bd-b1c7-1ed8871f0ff8" alt="image.png" width="1907" height="1079">
+![image.png](attachments/eef3be90-763c-47bd-b1c7-1ed8871f0ff8_image.png)
 
 3. To create an invoice for partial prepayment, you must first make a prepayment in the usual way, then click on the “Pro forma invoice” button. This will generate a PDF invoice file. The file is created based on a pre-created and encoded template, with the information you entered in the guest information entry window (“EINVOICE”), as well as the information you entered in the plugin configuration file during the plugin setup stage.
 4. If you click on the “Pro forma invoice” button without entering guest details, nothing will happen and the button will remain inactive.

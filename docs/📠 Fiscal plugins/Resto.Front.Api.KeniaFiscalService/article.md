@@ -4,15 +4,15 @@
 
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapikeniafiscalservice-LMN0tBRJ0iU?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapikeniafiscalservice-LMN0tBRJ0iU?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapikeniafiscalservice-LMN0tBRJ0iU?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapikeniafiscalservice-LMN0tBRJ0iU?h=4-installation)
-5. [Configuration](https://pyrus.com/t#kb/article/restofrontapikeniafiscalservice-LMN0tBRJ0iU?h=5-configuration)
-6. [Settins in Syrve Office](https://pyrus.com/t#kb/article/restofrontapikeniafiscalservice-LMN0tBRJ0iU?h=8-settings-in-syrve-office)
-7. [Features of work](https://pyrus.com/t#kb/article/restofrontapikeniafiscalservice-LMN0tBRJ0iU?h=9-features-of-work)
-8. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapikeniafiscalservice-LMN0tBRJ0iU?h=12-common-issues-and-troubleshooting)
-9. [Changelog](https://pyrus.com/t#kb/article/restofrontapikeniafiscalservice-LMN0tBRJ0iU?h=13-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Configuration](#configuration)
+6. [Settins in Syrve Office](#settings-in-syrve-office)
+7. [Features of work](#features-of-work)
+8. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+9. [Changelog](#changelog)
 
 ## **Requirements**
 
@@ -30,9 +30,9 @@ The plugin does not create a cash register entity. Instead, it automatically tra
 ## **Technical documentation**
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=587c7284-322b-4905-a127-399ee878ec25">VSCU_Specification_Document_v2.0.pdf</a>
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=4772c806-4ba4-4e5b-ab9a-390d96552966">OSCU_VSCU_Step-by-Step_Guide-on-how-to-sign-up.pdf</a>
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=388d0231-665e-4aa7-aa63-bb1d696bdf66">TIS-for-OSCU--VSCU-Technical-Specifications-v2.0.pdf</a>
+[VSCU_Specification_Document_v2.0.pdf](attachments/587c7284-322b-4905-a127-399ee878ec25_VSCU_Specification_Document_v2.0.pdf)
+[OSCU_VSCU_Step-by-Step_Guide-on-how-to-sign-up.pdf](attachments/4772c806-4ba4-4e5b-ab9a-390d96552966_OSCU_VSCU_Step-by-Step_Guide-on-how-to-sign-up.pdf)
+[TIS-for-OSCU--VSCU-Technical-Specifications-v2.0.pdf](attachments/388d0231-665e-4aa7-aa63-bb1d696bdf66_TIS-for-OSCU--VSCU-Technical-Specifications-v2.0.pdf)
 </div>
 
 ## **Installation**
@@ -128,7 +128,7 @@ Only one tax category with the specified name should exist to avoid ambiguity.
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=b512c8c1-d899-45b6-b366-167729873c20" alt="image.png" width="1919" height="978">
+![image.png](attachments/b512c8c1-d899-45b6-b366-167729873c20_image.png)
 
 ## **Features of work**
 
@@ -136,7 +136,7 @@ Only one tax category with the specified name should exist to avoid ambiguity.
 
 A button labeled **"Kenya Fiscal Service initialization"** is available in the Plugins Menu. Use this button to verify the plugin connection to ETIMS and confirm proper initialization;
 
-<img src="https://files.pyrus.com/services/kb?Id=8288e199-36f6-4942-bc6a-ac2d4acaa8cc" alt="image.png" width="1920" height="1080">
+![image.png](attachments/8288e199-36f6-4942-bc6a-ac2d4acaa8cc_image.png)
 
 Displays initialization information including ResultCode and ResultDate from ETIMS;
 
@@ -146,7 +146,7 @@ Displays initialization information including ResultCode and ResultDate from ETI
 - Order details are cached locally before transmission to ETIMS;
 - Failed invoice transmissions are logged for troubleshooting and manual resending;
 
-<img src="https://files.pyrus.com/services/kb?Id=1eae2ffa-ea63-44ec-bc5a-c35de1e06093" alt="image.png" width="1608" height="356">
+![image.png](attachments/1eae2ffa-ea63-44ec-bc5a-c35de1e06093_image.png)
 
 ## **Common issues and troubleshooting**
 

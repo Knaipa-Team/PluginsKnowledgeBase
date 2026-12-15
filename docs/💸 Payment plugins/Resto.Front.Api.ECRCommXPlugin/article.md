@@ -2,14 +2,14 @@
 
 `Front.API` `UA`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=4-installation)
-5. [Setting up Syrve office equipment](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=5-setting-up-the-syrve-office-equipment)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=6-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=10-common-issue-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=11-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Setting up Syrve office equipment](#setting-up-the-syrve-office-equipment)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issue-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -19,8 +19,8 @@
     - Download drivers for terminal if needed;
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=95aafa19-bbbf-45f7-8fd3-c0eac0c2a409">ECR_ActiveX_Library_x32_v.1.9.4.6.exe</a>
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=7f8d2c29-d1dc-44bd-8fd2-be73829fe5df">ECR_ActiveX_Library_x32_v.1.10.5.8.exe</a>
+[ECR_ActiveX_Library_x32_v.1.9.4.6.exe](attachments/95aafa19-bbbf-45f7-8fd3-c0eac0c2a409_ECR_ActiveX_Library_x32_v.1.9.4.6.exe)
+[ECR_ActiveX_Library_x32_v.1.10.5.8.exe](attachments/7f8d2c29-d1dc-44bd-8fd2-be73829fe5df_ECR_ActiveX_Library_x32_v.1.10.5.8.exe)
 </div>
 
 ### **Description**
@@ -33,10 +33,10 @@ The plugin integrates ECR payment system capabilities into Syrve Office, support
 ### **Technical documentation**
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=d87424e1-4ab6-479b-9e91-ffaa80e20523">Відміна_часткова.pdf</a>
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=bdfd62d7-e7db-41e8-9f08-e31e1344b184">Алгоритм_взаємодії.pdf</a>
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=4c400d99-89c4-4b4f-9dcf-73bfbd38eb85">Коди_відповіді.pdf</a>
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=8e4bf05c-f8c4-4024-baee-989a476fd32e">МАНУАЛ_ECRCommX B-POS1_v3_2_3.pdf</a>
+[Відміна_часткова.pdf](attachments/d87424e1-4ab6-479b-9e91-ffaa80e20523_%D0%92%D1%96%D0%B4%D0%BC%D1%96%D0%BD%D0%B0_%D1%87%D0%B0%D1%81%D1%82%D0%BA%D0%BE%D0%B2%D0%B0.pdf)
+[Алгоритм_взаємодії.pdf](attachments/bdfd62d7-e7db-41e8-9f08-e31e1344b184_%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%B2%D0%B7%D0%B0%D1%94%D0%BC%D0%BE%D0%B4%D1%96%D1%97.pdf)
+[Коди_відповіді.pdf](attachments/4c400d99-89c4-4b4f-9dcf-73bfbd38eb85_%D0%9A%D0%BE%D0%B4%D0%B8_%D0%B2%D1%96%D0%B4%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D1%96.pdf)
+[МАНУАЛ_ECRCommX B-POS1_v3_2_3.pdf](attachments/8e4bf05c-f8c4-4024-baee-989a476fd32e_%D0%9C%D0%90%D0%9D%D0%A3%D0%90%D0%9B_ECRCommX%20B-POS1_v3_2_3.pdf)
 </div>
 
 Official documentation provided by **Ingenico Group** for the BPOS1 communication protocol.
@@ -83,7 +83,7 @@ Official documentation provided by **Ingenico Group** for the BPOS1 communicatio
 | **Ip** | Specify IP adress of the terminal; |
 | **Port** | Select the TCP port in case IP connection is used; |
 | **COM** | Select the COM port in order to connect terminal via cable; |
-| **UseMultiTerminalMerchantId** | If [multiple terminal used](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=7-multi-terminal-configuration) - type <mark data-color="green">true</mark>; |
+| **UseMultiTerminalMerchantId** | If [multiple terminal used](#multi-terminal-configuration) - type <mark data-color="green">true</mark>; |
 | **DefaultMerchant** | Input the primary merchant number that is assigned to the bank terminal; |
 | **PrintSlips** | Print bank details on physical printer separately from fiscal receipt; |
 | **TimeOut** | Maximum amount of time the SyrvePOS has to receive a response from the terminal; It's best to retain the default value to prevent errors; |
@@ -107,7 +107,7 @@ Then setup payment method as following:
 1. `External payment type` is selected;
 2. In drop-down menu choose *"Resto.Front.Api.ECRCommXPlugin"* as a `Non-cash type`;
 
-<img src="https://files.pyrus.com/services/kb?Id=1a67d982-aa75-4d74-986e-3c3ab9ab3dd1" alt="image.png" width="956" height="558">
+![image.png](attachments/1a67d982-aa75-4d74-986e-3c3ab9ab3dd1_image.png)
 
 <div data-node="hintBlock" data-color="red">
 
@@ -146,7 +146,7 @@ That feature could help compare financial information between bank terminal and 
 
 The plugin adds UI controls that communicate with the bank terminal via the BPOS1 protocol to execute commands.
 
-<img src="https://files.pyrus.com/services/kb?Id=89074ca5-e5c6-421c-9571-41d776de8c2d" alt="image.png" width="1920" height="1060">
+![image.png](attachments/89074ca5-e5c6-421c-9571-41d776de8c2d_image.png)
 
 | **ECR Check connection** | Verifies the connectivity status between the bank terminal and SyrvePOS; |
 | --- | --- |
@@ -182,7 +182,7 @@ Possible causes:
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=c5195dcf-4707-4cb9-b9e5-b7814300ce6f" alt="image.png" width="1920" height="1080">
+![image.png](attachments/c5195dcf-4707-4cb9-b9e5-b7814300ce6f_image.png)
 
 Connection error: SyrvePOS and bank terminal had a connection break that caused problem.
 
@@ -200,7 +200,7 @@ Restart SyrvePOS, establish connection with terminal and pay order again.
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=d6175ceb-9d81-4ef5-badd-d6be9aec9532" alt="image.png" width="1920" height="1080">
+![image.png](attachments/d6175ceb-9d81-4ef5-badd-d6be9aec9532_image.png)
 
 - Incorrect connection mode is selected in config file;
 - Ensure that terminal and PC have the same subnetwork (192.168.\*\*0.\*\*123);

@@ -4,12 +4,12 @@
 
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiautoclosingplugin-IWvu3QlddDQ?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiautoclosingplugin-IWvu3QlddDQ?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/restofrontapiautoclosingplugin-IWvu3QlddDQ?h=3-installation)
-4. [Configuration](https://pyrus.com/t#kb/article/restofrontapiautoclosingplugin-IWvu3QlddDQ?h=3-configuration)
-5. [Features of work](https://pyrus.com/t#kb/article/restofrontapiautoclosingplugin-IWvu3QlddDQ?h=4-features-of-work)
-6. [Changelog](https://pyrus.com/t#kb/article/restofrontapiautoclosingplugin-IWvu3QlddDQ?h=6-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Installation](#installation)
+4. [Configuration](#configuration)
+5. [Features of work](#features-of-work)
+6. [Changelog](#changelog)
 
 ### **Requirements**
 

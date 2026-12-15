@@ -2,12 +2,12 @@
 
 `Front.API` `UA`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiroundinguaplugin-U8QAaUXdpN6?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiroundinguaplugin-U8QAaUXdpN6?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/restofrontapiroundinguaplugin-U8QAaUXdpN6?h=3-installation)
-4. [Features of work](https://pyrus.com/t#kb/article/restofrontapiroundinguaplugin-U8QAaUXdpN6?h=4-features-of-work)
-5. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiroundinguaplugin-U8QAaUXdpN6?h=5-common-issues-and-troubleshooting)
-6. [Changelog](https://pyrus.com/t#kb/article/restofrontapiroundinguaplugin-U8QAaUXdpN6?h=6-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Installation](#installation)
+4. [Features of work](#features-of-work)
+5. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+6. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -77,7 +77,7 @@ Typically, these devices are restricted to **Mathematical** logic;
 
 Cash payments always round to the nearest valid value, that may slightly change the final order total. For example, a dish priced at 100.00 may round to 100.05. According to Ukrainian legislation, this is the correct and required behavior for all cash transactions.
 
-<img src="https://files.pyrus.com/services/kb?Id=8d80512a-c4ac-4a06-b70a-890b64194ed2" alt="image.png" width="1276" height="982">
+![image.png](attachments/8d80512a-c4ac-4a06-b70a-890b64194ed2_image.png)
 
 #### **Sum validation**
 
@@ -85,11 +85,11 @@ The system validates cash entries and rejects invalid values with an error notif
 
 - With the **"ToTenths"** parameter:
 
-<img src="https://files.pyrus.com/services/kb?Id=de756191-643f-4ea2-99ae-598987148c53" alt="image.png" width="1920" height="1080">
+![image.png](attachments/de756191-643f-4ea2-99ae-598987148c53_image.png)
 
 And **"ToHalf"** parameter:
 
-<img src="https://files.pyrus.com/services/kb?Id=c4a9fe88-4492-4bc0-b474-3f8ac88063f6" alt="image.png" width="1920" height="1080">
+![image.png](attachments/c4a9fe88-4492-4bc0-b474-3f8ac88063f6_image.png)
 
 ### **Common issues and troubleshooting**
 
@@ -99,7 +99,7 @@ And **"ToHalf"** parameter:
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=11199837-cb8f-497e-a908-3e8fa92b67b2" alt="image.png" width="1920" height="1080">
+![image.png](attachments/11199837-cb8f-497e-a908-3e8fa92b67b2_image.png)
 
 That error could occur both when paying and refunding order when using external cash register (e.g. Artsoft or Checkbox)
 

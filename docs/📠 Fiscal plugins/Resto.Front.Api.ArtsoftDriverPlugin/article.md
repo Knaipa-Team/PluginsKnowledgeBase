@@ -4,14 +4,14 @@
 
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=2-description)
-3. [Technical docmentation](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=4-installation)
-5. [Setting up Syrve Office equipment](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=5-setting-up-syrve-office-equipment)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=6-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=7-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=8-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical docmentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Setting up Syrve Office equipment](#setting-up-syrve-office-equipment)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -38,7 +38,7 @@ Plugin adds functionality to create and set Artsoft cash registar for work as eq
 ### **Technical documentation**
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=1389f3fa-a641-4b23-8410-b7e58a6a1973">ArtSoftFiscalPrinter.pdf</a>
+[ArtSoftFiscalPrinter.pdf](attachments/1389f3fa-a641-4b23-8410-b7e58a6a1973_ArtSoftFiscalPrinter.pdf)
 </div>
 
 - Technical documentation provided by Artsoft for driver version **7.3** **[Feb 2026]**;
@@ -63,7 +63,7 @@ In Syrve Office, go to **Administration>Equipment settings,** then add a device 
 4. Select your specific `FCR (Fiscal Cash Registrar) model` from the dropdown list;
 5. In a `Bank card with details` field enter the exact names of payment methods for which bank details should be printed on the receipt;
 
-<img src="https://files.pyrus.com/services/kb?Id=e871863e-a2ee-4f87-969d-dfe71f5c702c" alt="image.png" width="442" height="639">
+![image.png](attachments/e871863e-a2ee-4f87-969d-dfe71f5c702c_image.png){ width="442" }
 
 To complete the default Cash Registar configuration enter: *Device name, Cash registar number, Tax categories, Payment methods registars in agreement with Checkbox Kasa Manager profile settings;*
 
@@ -76,7 +76,7 @@ Things to know to work with FR "Maria", that cannot be resolved on plugin's side
 
 
 - **Inactivity Timeout:** When using a TCP/IP connection, if no sales are processed for 20 minutes, the Maria registrar enters sleep mode, demanding a restart to complete order;
-- **Prepayment Support:** In accordance with [Artsoft’s official specifications](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=3-technical-documentation), prepayment transactions are unsupported by this hardware.
+- **Prepayment Support:** In accordance with [Artsoft’s official specifications](#technical-documentation), prepayment transactions are unsupported by this hardware.
 
 ### **Common issues and troubleshooting**
 
@@ -86,7 +86,7 @@ Things to know to work with FR "Maria", that cannot be resolved on plugin's side
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=dad9ede2-ec00-443c-bbc4-bfa6079e3aa6" alt="image.png" width="1920" height="1080">
+![image.png](attachments/dad9ede2-ec00-443c-bbc4-bfa6079e3aa6_image.png)
 
 - Connection error: Ensure that COM port is not not occupied by another program(e.g. Delphi\\FR Utility); Check the Ethernet cable both in FR and PC; Is IP adress correct(in Syrve Office settings);
 - Plugin didn't started: corrupted files, too old\\new version;
@@ -105,7 +105,7 @@ Things to know to work with FR "Maria", that cannot be resolved on plugin's side
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=d07609c3-49d6-458c-b9c1-3eae47098aba" alt="image.png" width="1920" height="1080">
+![image.png](attachments/d07609c3-49d6-458c-b9c1-3eae47098aba_image.png)
 
 - Select and apply tax rates to all dishes that included in price list;
 - Set correct tax rates in Syrve Office equipment settings, accordingly to Fiscal Registar settings;
@@ -116,7 +116,7 @@ Things to know to work with FR "Maria", that cannot be resolved on plugin's side
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=254890ff-aaf1-4164-99ff-ffee12eaef72" alt="image.png" width="1920" height="1080">
+![image.png](attachments/254890ff-aaf1-4164-99ff-ffee12eaef72_image.png)
 
 - Go to Advanced settings of problem Cash Registar and ensure that field "Bank card with details" filled correctly;
 
@@ -126,7 +126,7 @@ Things to know to work with FR "Maria", that cannot be resolved on plugin's side
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=3d7ad0fb-7ab1-401e-a608-c9f0fb4eb3d3" alt="image.png" width="1920" height="1080">
+![image.png](attachments/3d7ad0fb-7ab1-401e-a608-c9f0fb4eb3d3_image.png)
 
 - No paper in fiscal registar;
 - Fiscal registar is locked and need to be unlocked by fiscal specialist;

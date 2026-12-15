@@ -3,14 +3,14 @@
 `Front.Api` `UA`\
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/KrPK1FFGyTH?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/KrPK1FFGyTH?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiverifonepaymentplugin-KrPK1FFGyTH?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/KrPK1FFGyTH?h=3-installation)
-5. [Initial setup](https://pyrus.com/t#kb/article/restofrontapiverifonepaymentplugin-KrPK1FFGyTH?h=5-initial-setup)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapiverifonepaymentplugin-KrPK1FFGyTH?h=7-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiverifonepaymentplugin-KrPK1FFGyTH?h=8-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapiverifonepaymentplugin-KrPK1FFGyTH?h=9-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Initial setup](#initial-setup)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -23,7 +23,7 @@ The plugin integrates the bank terminals via posAPI (Castles Saturn 1000 and oth
 ### **Technical documentation**
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=fa8ce605-4b5e-454c-9887-d34380a7cb09">posapi_ua_1_39.pdf</a>
+[posapi_ua_1_39.pdf](attachments/fa8ce605-4b5e-454c-9887-d34380a7cb09_posapi_ua_1_39.pdf)
 </div>
 
 - Integration protocole posAPI explanation;
@@ -151,7 +151,7 @@ TcpTestSucceeded : True
 
 </div>
 
-	If enabled - all the settings are ignored, plugin get settings from the [**MerchantIds**](https://pyrus.com/t#kb/article/restofrontapiverifonepaymentplugin-KrPK1FFGyTH?h=10-multiple-terminals-setup) field. Keep disabled if only one merhant\\terminal used.
+	If enabled - all the settings are ignored, plugin get settings from the [**MerchantIds**](#multiple-terminals-setup) field. Keep disabled if only one merhant\\terminal used.
 
 <div data-node="hintBlock" data-color="blue">
 
@@ -166,7 +166,7 @@ TcpTestSucceeded : True
 	Once plugin is deployed, start the SyrvePOS. Then head to the Syrve Office\
 **Retail sales—>Payment types—>Add...** and configure the payment type as following:
 
-<img src="https://files.pyrus.com/services/kb?Id=b1d93008-8627-416b-9c99-7867e52f38c8" alt="image.png" width="955" height="560">
+![image.png](attachments/b1d93008-8627-416b-9c99-7867e52f38c8_image.png)
 
 ### **Features of work**
 
@@ -180,7 +180,7 @@ TcpTestSucceeded : True
 - Report close day : triggers the Z-report function on the terminal; Erases all the transactions from the terminal memory;
 - Summary report : The X-report that shows current amount of transactions\\sales etc.
 
-<img src="https://files.pyrus.com/services/kb?Id=097cfc3b-5174-49d8-8654-9c4e58e445f1" alt="Resto.Front.Main_ob55piIzHZ.png" width="1920" height="1056">
+![Resto.Front.Main_ob55piIzHZ.png](attachments/097cfc3b-5174-49d8-8654-9c4e58e445f1_Resto.Front.Main_ob55piIzHZ.png)
 
 #### **Multiple terminals setup**
 

@@ -2,14 +2,14 @@
 
 `Front.API` `MENA`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapizatcacashregistersa-UprYRpjwFiu?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapizatcacashregistersa-UprYRpjwFiu?h=2-description)
-3. [Techincal documentation & resources](https://pyrus.com/t#kb/article/restofrontapizatcacashregistersa-UprYRpjwFiu?h=3-techincal-documentation-resources)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapizatcacashregistersa-UprYRpjwFiu?h=4-installation)
-5. [Initial settings](https://pyrus.com/t#kb/article/restofrontapizatcacashregistersa-UprYRpjwFiu?h=5-initial-settings)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapizatcacashregistersa-UprYRpjwFiu?h=9-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapizatcacashregistersa-UprYRpjwFiu?h=13-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapizatcacashregistersa-UprYRpjwFiu?h=14-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Techincal documentation & resources](#techincal-documentation-resources)
+4. [Installation](#installation)
+5. [Initial settings](#initial-settings)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -32,7 +32,7 @@ The plugin supports offline functionality: if a stable internet connection is un
 - ZATCA User manual:
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=edc92082-472f-4df7-8def-424b79075c7e">Fatoora_Portal_User_Manual_English.pdf</a>
+[Fatoora_Portal_User_Manual_English.pdf](attachments/edc92082-472f-4df7-8def-424b79075c7e_Fatoora_Portal_User_Manual_English.pdf)
 </div>
 
 - Official Knowledge Center of Zakat, Tax and Custom Authority©:\\\
@@ -160,7 +160,7 @@ When Certificates registered - plugin creates the ***zatca_certificates_enc.json
 
 And System variables (**ZatcaAesIV** and **ZatcaAesKey**, that contain encrypted values) appear in *Advanced system settings*:
 
-<img src="https://files.pyrus.com/services/kb?Id=27c0522b-bec1-4391-8b16-966489ad7c88" alt="image.png" width="618" height="585">
+![image.png](attachments/27c0522b-bec1-4391-8b16-966489ad7c88_image.png){ width="618" }
 
 <div data-node="hintBlock" data-color="red">
 
@@ -178,7 +178,7 @@ The ZATCA Plugin used exclusively for generating and transmitting e-invoices; It
 \\\
 In the Point of Sale settings, a printer must be selected for the physical output.
 
-<img src="https://files.pyrus.com/services/kb?Id=f07ec07d-a0a5-4d6b-aec3-912fd1e348ec" alt="image.png" width="709" height="272">
+![image.png](attachments/f07ec07d-a0a5-4d6b-aec3-912fd1e348ec_image.png){ width="709" }
 
 > ZATCA plugin generates and injects the Base64-encoded QR code onto the footer of default receipt template.
 
@@ -188,7 +188,7 @@ In the Point of Sale settings, a printer must be selected for the physical outpu
 
 Plugin implements two new the UI control buttons
 
-<img src="https://files.pyrus.com/services/kb?Id=4f43d585-64cc-4495-888f-ffa4364c9368" alt="image.png" width="1920" height="1080">
+![image.png](attachments/4f43d585-64cc-4495-888f-ffa4364c9368_image.png)
 
 **Show expiration date of certificate**
 
@@ -196,7 +196,7 @@ Triggers a function that displays the expiration dates for both the Compliance (
 
 **Renew production certificate**
 
-If a certificate needs to be renewed, use the *Renew production certificate* button. This process requires completing the same steps as the initial onboarding described in the **[Certificates](https://pyrus.com/t#kb/article/restofrontapizatcacashregistersa-UprYRpjwFiu?h=7-certificates)**[ ](https://pyrus.com/t#kb/article/restofrontapizatcacashregistersa-UprYRpjwFiu?h=7-certificates)chapter.
+If a certificate needs to be renewed, use the *Renew production certificate* button. This process requires completing the same steps as the initial onboarding described in the **[Certificates](#certificates)**[ ](#certificates)chapter.
 
 #### **Offline Mode**
 
@@ -210,15 +210,15 @@ This local record preserves all necessary metadata, allowing QR code to be gener
 
 In order ZATCA is not accessible, the invoices save in the database in 'Orders' table. Once connection restored - the plugin pulls data from database and sends order to ZATCA.
 
-<img src="https://files.pyrus.com/services/kb?Id=2ff7e4c7-7aa2-4309-8f35-74005b9a5693" alt="image.png" width="1863" height="601">
+![image.png](attachments/2ff7e4c7-7aa2-4309-8f35-74005b9a5693_image.png)
 
 E-invoce service has the same send queue, and it also stores offline, in case service is unreachable or internet connection is absent:
 
-<img src="https://files.pyrus.com/services/kb?Id=e7e04060-45c8-4e47-8e2d-c44d1155bbbc" alt="image.png" width="517" height="279">
+![image.png](attachments/e7e04060-45c8-4e47-8e2d-c44d1155bbbc_image.png){ width="517" }
 
 Untransmitted orders could be observed via **ZATCA CR Queue** function within SyrvePOS interface
 
-<img src="https://files.pyrus.com/services/kb?Id=80291098-d513-4cc6-983b-8b6dea04fe84" alt="image.png" width="1920" height="1080">
+![image.png](attachments/80291098-d513-4cc6-983b-8b6dea04fe84_image.png)
 
 #### **Verifying order transmission**
 
@@ -246,7 +246,7 @@ Possible reasons:
 - Configuration file haven't filled\\\\ haven't  filled correctly(reason could be observed in logs);
 - Plugin files are locked; Ensure none of the **.dll** files are locked:
 
-<img src="https://files.pyrus.com/services/kb?Id=222e4a55-5651-4ba8-aa02-bcbde2eb0b40" alt="image.png" width="323" height="133">
+![image.png](attachments/222e4a55-5651-4ba8-aa02-bcbde2eb0b40_image.png){ width="323" }
 
 - Plugin files are corrupt(deleted by accident, by Microsoft Defender etc.)
 
@@ -261,7 +261,7 @@ Possible reasons:
 Unable to find the requested .Net Framework Data Provider.  It may not be installed.
 ```
 
-- Update all of the dependencies list from the [Requirements](https://pyrus.com/t#kb/article/restofrontapizatcacashregistersa-UprYRpjwFiu?h=1-requirements) chapter;
+- Update all of the dependencies list from the [Requirements](#requirements) chapter;
 
 <div data-node="hintBlock" data-color="gray">
 
@@ -269,7 +269,7 @@ Unable to find the requested .Net Framework Data Provider.  It may not be instal
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=9d133712-6e30-495a-b4d8-58f8da931422" alt="iikoFront.Net_FD28As390r.jpg" width="1920" height="1080">
+![iikoFront.Net_FD28As390r.jpg](attachments/9d133712-6e30-495a-b4d8-58f8da931422_iikoFront.Net_FD28As390r.jpg)
 
 - Ensure that *zatca_certificates.json* exist in appropriate folder and contain all the required information;
 - Certificates expired and have to be updated;

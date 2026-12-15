@@ -2,13 +2,13 @@
 
 `Front.Api` `On-demand`
 
-1. [Requirements](https://pyrus.com/t#kb/article/FI2k8CjxClu?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/FI2k8CjxClu?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/FI2k8CjxClu?h=3-installation)
-4. [Initial settings](https://pyrus.com/t#kb/article/restofrontapicomoplugin-FI2k8CjxClu?h=4-initial-settings)
-5. [Features of work](https://pyrus.com/t#kb/article/FI2k8CjxClu?h=4-features-of-work)
-6. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=7-common-issues-and-troubleshooting)
-7. [Changelog](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=8-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Installation](#installation)
+4. [Initial settings](#initial-settings)
+5. [Features of work](#features-of-work)
+6. [Common issues and troubleshooting](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#common-issues-and-troubleshooting)
+7. [Changelog](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#changelog)
 
 ### Requirements
 
@@ -30,7 +30,7 @@ Integration allows to manage guest's balance and gifts, add coupons within new S
 2. Download the [archive with the plugin](https://downloads.syrve.online/plugins/Resto%20Como/);
 3. Before uploading make sure it's unlocked:
 
-<img src="https://files.pyrus.com/services/kb?Id=083e453e-710d-4259-90ea-3fe74d08f361" alt="image.png" width="532" height="512">
+![image.png](attachments/083e453e-710d-4259-90ea-3fe74d08f361_image.png){ width="532" }
 
 1. Unzip the files in the **../Front/Plugins** directory;
 
@@ -88,7 +88,7 @@ The web enpoint, used for making requests to Como. Retain the default value.
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=be06ef73-8d2b-4077-aaf2-ea2e3abae0fe" alt="image.png" width="1920" height="1063">
+![image.png](attachments/be06ef73-8d2b-4077-aaf2-ea2e3abae0fe_image.png)
 
 ```
             <setting name="showPhoneNumber" serializeAs="String">
@@ -128,15 +128,15 @@ After setting up the configuration file, launch the SyrvePOS. Open the Syrve Off
 
 - To enable the payment by guest's credits, set up the payment type
 
-<img src="https://files.pyrus.com/services/kb?Id=7ed613e2-4a1e-4a08-a56d-c5882e8bba43" alt="image.png" width="918" height="517">
+![image.png](attachments/7ed613e2-4a1e-4a08-a56d-c5882e8bba43_image.png)
 
 - Configure the payment method to use the coupons, when guest **isn't** selected
 
-<img src="https://files.pyrus.com/services/kb?Id=f507f45d-425e-40b2-9471-bcafc2ed6ce7" alt="image.png" width="918" height="517">
+![image.png](attachments/f507f45d-425e-40b2-9471-bcafc2ed6ce7_image.png)
 
 - Create the following payment method, it will be used for the personal discounts or gifts
 
-<img src="https://files.pyrus.com/services/kb?Id=741577ba-d11e-4d26-b554-d679f8aa1fba" alt="image.png" width="918" height="517">
+![image.png](attachments/741577ba-d11e-4d26-b554-d679f8aa1fba_image.png)
 
 ### Features of work
 

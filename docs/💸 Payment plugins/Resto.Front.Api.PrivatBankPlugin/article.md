@@ -2,14 +2,14 @@
 
 `Front.API` `UA`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiprivatbankplugin-Tw3onVdC7sm?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiprivatbankplugin-Tw3onVdC7sm?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiprivatbankplugin-Tw3onVdC7sm?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapiprivatbankplugin-Tw3onVdC7sm?h=4-installation)
-5. [Setting up Syrve Office equipment](https://pyrus.com/t#kb/article/restofrontapiprivatbankplugin-Tw3onVdC7sm?h=5-setting-up-the-syrve-office-equipment)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapiprivatbankplugin-Tw3onVdC7sm?h=6-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiprivatbankplugin-Tw3onVdC7sm?h=11-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapiprivatbankplugin-Tw3onVdC7sm?h=12-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Setting up Syrve Office equipment](#setting-up-the-syrve-office-equipment)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -35,7 +35,7 @@ Information about setting up the device could be found on [PrivatBank official w
 And documentation for technicians:
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=899c0670-0929-4f64-b6c0-58a5a2f6fdad">ECR протокол ПриватБанк (JSON based) from 17_01_2025.pdf</a>
+[ECR протокол ПриватБанк (JSON based) from 17_01_2025.pdf](attachments/899c0670-0929-4f64-b6c0-58a5a2f6fdad_ECR%20%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%20%D0%9F%D1%80%D0%B8%D0%B2%D0%B0%D1%82%D0%91%D0%B0%D0%BD%D0%BA%20%28JSON%20based%29%20from%2017_01_2025.pdf)
 </div>
 
 ### **Installation**
@@ -96,7 +96,7 @@ And documentation for technicians:
 
 ❗To work properly - Ip adress must ping from the computer:\\
 
-<img src="https://files.pyrus.com/services/kb?Id=c0aec152-4fe6-4e28-976b-06ff7163837e" alt="image.png" width="516" height="305">
+![image.png](attachments/c0aec152-4fe6-4e28-976b-06ff7163837e_image.png){ width="516" }
 
 Ensure that Internet is stable while using integration, to prevent connection errors;
 
@@ -156,7 +156,7 @@ To work propely ensure that following settings are used:
 2. In `Non-cash type` field *"Resto.Front.Api.PrivatBankPlugin"* is selected;
 3. `Fiscal` is checked;
 
-<img src="https://files.pyrus.com/services/kb?Id=a66e8a72-0f17-4ebb-b69e-a54adaefc09e" alt="image.png" width="962" height="635">
+![image.png](attachments/a66e8a72-0f17-4ebb-b69e-a54adaefc09e_image.png)
 
 Other settings are subjective and may be different depending on the restaurant's needs.
 
@@ -166,11 +166,11 @@ Other settings are subjective and may be different depending on the restaurant's
 
 Once SyrvePOS is lauched and plugin started successfuly - trigger "Check connection" within Plugins window; After successful handshake the confirmation window will pop up:
 
-<img src="https://files.pyrus.com/services/kb?Id=ee26fb43-a468-4b6c-bfda-c924e8f52c66" alt="front_YpOeCzbEMu.png" width="1655" height="1024">
+![front_YpOeCzbEMu.png](attachments/ee26fb43-a468-4b6c-bfda-c924e8f52c66_front_YpOeCzbEMu.png)
 
 On a bank terminal the green indicator should light up(instead of red):\\
 
-<img src="https://files.pyrus.com/services/kb?Id=519fc97f-3caa-4694-a075-c22406f4f384" alt="IMG_20251229_175823.jpg" width="200" height="399">
+![IMG_20251229_175823.jpg](attachments/519fc97f-3caa-4694-a075-c22406f4f384_IMG_20251229_175823.jpg){ width="200" }
 
 #### **X and Z reports**
 
@@ -181,7 +181,7 @@ This helps prevent discrepancies between cash register and terminal funds.
 
 Both reports can be printed manually - via **"Plugins"** button:
 
-<img src="https://files.pyrus.com/services/kb?Id=d53a4263-eaaf-4be4-b698-d4173d71cf26" alt="image.png" width="1920" height="1080">
+![image.png](attachments/d53a4263-eaaf-4be4-b698-d4173d71cf26_image.png)
 
 #### **Refund**
 
@@ -195,7 +195,7 @@ Both reports can be printed manually - via **"Plugins"** button:
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=2d228df5-0695-4915-a386-4ad44dfa5856" alt="image.png" width="1920" height="1080">
+![image.png](attachments/2d228df5-0695-4915-a386-4ad44dfa5856_image.png)
 
 - Invalid connection interface specified in the configuration file;
 - Check connection between terminal and PC (IP\\COM changed, no internet etc.)
@@ -206,7 +206,7 @@ Both reports can be printed manually - via **"Plugins"** button:
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=d5e4921a-b0a6-410f-8bff-ea7f57b48707" alt="image.png" width="1920" height="1080">
+![image.png](attachments/d5e4921a-b0a6-410f-8bff-ea7f57b48707_image.png)
 
 - Check and fill configuration file correctly;
 - Verify plugin files integrity;
@@ -218,7 +218,7 @@ Both reports can be printed manually - via **"Plugins"** button:
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=14b8f2ec-b4c6-4730-b38f-a643381bc3f3" alt="image.png" width="1920" height="1080">
+![image.png](attachments/14b8f2ec-b4c6-4730-b38f-a643381bc3f3_image.png)
 
 Possible reasons:
 
@@ -232,7 +232,7 @@ Possible reasons:
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=69f4f6f3-e8b0-436d-9c20-18ece8c7ea29" alt="image.png" width="1920" height="1080">
+![image.png](attachments/69f4f6f3-e8b0-436d-9c20-18ece8c7ea29_image.png)
 
 - Connection with the bank terminal lost - check the Ethernet\\USB cable or Wi-fi connection;
 - Refund last transaction on the bank terminal, establish connection between SyrvePOS and bank terminal, then pay order again;
@@ -243,7 +243,7 @@ Possible reasons:
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=b61b0e01-4e4c-43e6-92f9-4960fdc117bc" alt="_oEl97WFNYX.png" width="1920" height="1080">
+![_oEl97WFNYX.png](attachments/b61b0e01-4e4c-43e6-92f9-4960fdc117bc__oEl97WFNYX.png)
 
 If the connection is unstable, the system may freeze for over 2 minutes while it waits to timeout. On slower PCs, this could take even longer.
 

@@ -2,14 +2,14 @@
 
 ### `Front.API` `HU`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiszamlazzinvoceplugin-BabrmJkek04?h=2-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiszamlazzinvoceplugin-BabrmJkek04?h=3-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiszamlazzinvoceplugin-BabrmJkek04?h=4-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapiszamlazzinvoceplugin-BabrmJkek04?h=5-installation)
-5. [Configuration](https://pyrus.com/t#kb/article/restofrontapiszamlazzinvoceplugin-BabrmJkek04?h=6-configuration)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapiszamlazzinvoceplugin-BabrmJkek04?h=11-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiszamlazzinvoceplugin-BabrmJkek04?h=17-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapiszamlazzinvoceplugin-BabrmJkek04?h=19-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Configuration](#configuration)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ---
 
@@ -216,7 +216,7 @@ After any change in the config, **completely close Syrve POS** and start it agai
 
 The button is on the **order screen** and on the **payment screen**:
 
-<img src="https://files.pyrus.com/services/kb?Id=ed199c35-baeb-4e08-b07d-9ccac4c1cf22" alt="image.png" width="1920" height="1080">
+![image.png](attachments/ed199c35-baeb-4e08-b07d-9ccac4c1cf22_image.png)
 
 | **Field** | **Notes** |
 | --- | --- |
@@ -259,7 +259,7 @@ The button is on the **order screen** and on the **payment screen**:
 
 Open it from the **Plugins** menu on any terminal.
 
-<img src="https://files.pyrus.com/services/kb?Id=0e88da85-dba3-477a-b830-5d8c639402f8" alt="image.png" width="1920" height="1080">
+![image.png](attachments/0e88da85-dba3-477a-b830-5d8c639402f8_image.png)
 
 
 

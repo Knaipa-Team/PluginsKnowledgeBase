@@ -1,11 +1,11 @@
 # Resto.Front.Api.ServiceTimeManagerPlugin
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiservicetimemanagerplugin-GdGR4O1s6pc?h=1-requirments)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiservicetimemanagerplugin-GdGR4O1s6pc?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/restofrontapiservicetimemanagerplugin-GdGR4O1s6pc?h=3-installation)
-4. [Features of work](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=6-features-of-work)
-5. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiservicetimemanagerplugin-GdGR4O1s6pc?h=4-common-issues-and-troubleshooting)
-6. [Changelog](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=8-changelog) 
+1. [Requirements](#requirments)
+2. [Description](#description)
+3. [Installation](#installation)
+4. [Features of work](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#features-of-work)
+5. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+6. [Changelog](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#changelog) 
 
 ### Requirments
 
@@ -37,17 +37,17 @@ Features of work
 
 1. After installing the plugin, you will see the “Time services” button on the order processing screen.
 
-<img src="https://files.pyrus.com/services/kb?Id=11028c4d-f295-444d-88a5-5110979955cd" alt="image.png" width="1907" height="1079">
+![image.png](attachments/11028c4d-f295-444d-88a5-5110979955cd_image.png)
 
 2. After clicking on this button, you will see a window in which you first need to add a guest. When adding a guest, you will need to specify their name and additional information (in the example with a children's room, this would be their age). 
 
-<img src="https://files.pyrus.com/services/kb?Id=5df8fbb1-ff0a-4a77-908a-1d8935d53750" alt="image.png" width="436" height="184">
+![image.png](attachments/5df8fbb1-ff0a-4a77-908a-1d8935d53750_image.png){ width="436" }
 
-<img src="https://files.pyrus.com/services/kb?Id=d2031cd3-b672-497e-8dfb-a938882062a8" alt="image.png" width="311" height="166">
+![image.png](attachments/d2031cd3-b672-497e-8dfb-a938882062a8_image.png){ width="311" }
 
 3. After adding a guest, you can edit them, add a new guest, or add a temporary service.
 
-<img src="https://files.pyrus.com/services/kb?Id=441a0fea-98b6-4806-a3e4-2f26698232e5" alt="image.png" width="570" height="194">
+![image.png](attachments/441a0fea-98b6-4806-a3e4-2f26698232e5_image.png){ width="570" }
 
 4. After adding a temporary service, you can pause or stop it.
 

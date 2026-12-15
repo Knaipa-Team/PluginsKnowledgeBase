@@ -1,13 +1,13 @@
 # Resto.Front.Api.SMGIntegrationPlugin
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=4-installation)
-5. [Config setup](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=5-config-setup)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=5-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=7-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=6-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Config setup](#config-setup)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### Requirements
 
@@ -24,7 +24,7 @@ The plugin adds the ability to send SMS to the client about the readiness of the
 Papa Johns Int'l Transaction API Documentation.pdf
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=f37110a3-ec06-457e-b3c2-16f27eb85abd">Papa Johns Int&#39;l Transaction API Documentation.pdf</a>
+[Papa Johns Int'l Transaction API Documentation.pdf](attachments/f37110a3-ec06-457e-b3c2-16f27eb85abd_Papa%20Johns%20Int%27l%20Transaction%20API%20Documentation.pdf)
 </div>
 
 ### Installation

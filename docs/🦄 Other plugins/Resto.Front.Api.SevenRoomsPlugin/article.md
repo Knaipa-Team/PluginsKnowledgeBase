@@ -2,14 +2,14 @@
 
 ### `Front.API` `MENA`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapisevenroomsplugin-VIZp4cHbWN8?h=2-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapisevenroomsplugin-VIZp4cHbWN8?h=3-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapisevenroomsplugin-VIZp4cHbWN8?h=4-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapisevenroomsplugin-VIZp4cHbWN8?h=5-installation)
-5. [Configuration](https://pyrus.com/t#kb/article/restofrontapisevenroomsplugin-VIZp4cHbWN8?h=6-configuration)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapisevenroomsplugin-VIZp4cHbWN8?h=12-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapisevenroomsplugin-VIZp4cHbWN8?h=16-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapisevenroomsplugin-VIZp4cHbWN8?h=17-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Configuration](#configuration)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ---
 
@@ -119,9 +119,9 @@ When set to `AutoTableOpenMode = True`:
 - Guest information appears in Syrve
 - Everything syncs automatically between systems
 
-<img src="https://files.pyrus.com/services/kb?Id=5a5527c8-b77d-4288-8331-9a7f74d21582" alt="image.png" width="1920" height="1080">
+![image.png](attachments/5a5527c8-b77d-4288-8331-9a7f74d21582_image.png)
 
-<img src="https://files.pyrus.com/services/kb?Id=8870e51b-6bdd-4036-b453-3d39d64a8a66" alt="image.png" width="1920" height="1080">
+![image.png](attachments/8870e51b-6bdd-4036-b453-3d39d64a8a66_image.png)
 
 **To use this mode:**
 
@@ -161,7 +161,7 @@ Set `AutoTableOpenMode = False` and open tables within 120 minutes of guest arri
 Even in automatic modes, staff can:
     - **Link manually** — Connect opened in Syrve order to a reservation in Sevenrooms:
 
-<img src="https://files.pyrus.com/services/kb?Id=2f0a7754-b675-4a98-8606-fb0276912d43" alt="image.png" width="1895" height="1063">
+![image.png](attachments/2f0a7754-b675-4a98-8606-fb0276912d43_image.png)
 
 
 

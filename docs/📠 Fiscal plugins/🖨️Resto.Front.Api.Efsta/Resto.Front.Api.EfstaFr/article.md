@@ -2,15 +2,15 @@
 
 `Front.API` `FR`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiefstafr-FFEGNW6LzYN?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiefstafr-FFEGNW6LzYN?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiefstafr-FFEGNW6LzYN?h=3-technical-documentation)
-4. [EFR configuration](https://pyrus.com/t#kb/article/restofrontapiefstafr-FFEGNW6LzYN?h=4-efr-configuration)
-5. [Plugin installation](https://pyrus.com/t#kb/article/restofrontapiefstafr-FFEGNW6LzYN?h=5-plugin-installation)
-6. [Setting up the Syrve equipment](https://pyrus.com/t#kb/article/restofrontapiefstafr-FFEGNW6LzYN?h=6-setting-up-the-syrve-office-equipment)
-7. [Features of work](https://pyrus.com/t#kb/article/restofrontapiefstafr-FFEGNW6LzYN?h=7-features-of-work)
-8. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiefstafr-FFEGNW6LzYN?h=11-common-issues-and-troubleshooting)
-9. [Changelog](https://pyrus.com/t#kb/article/restofrontapiefstafr-FFEGNW6LzYN?h=12-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [EFR configuration](#efr-configuration)
+5. [Plugin installation](#plugin-installation)
+6. [Setting up the Syrve equipment](#setting-up-the-syrve-office-equipment)
+7. [Features of work](#features-of-work)
+8. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+9. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -59,7 +59,7 @@ efsta EFR workflow architecture;
 2. Enter the `http://localhost:5618/` adress into browser;
 3. Proceed to **Profil** tab; Fill the **Badge** and **TaxId** fields;
 
-<img src="https://files.pyrus.com/services/kb?Id=9a25f7d8-d929-42c6-94fd-00f319ad1a44" alt="image.png" width="1329" height="627">
+![image.png](attachments/9a25f7d8-d929-42c6-94fd-00f319ad1a44_image.png)
 
 <div data-node="hintBlock" data-color="red">
 
@@ -69,7 +69,7 @@ efsta EFR workflow architecture;
 
 In case credentials are correct, the <mark data-color="green">online</mark> status must appear within **Protocole** tab;
 
-<img src="https://files.pyrus.com/services/kb?Id=5184ac64-c687-45b1-9ee6-5d305c3a81bb" alt="image.png" width="1332" height="875">
+![image.png](attachments/5184ac64-c687-45b1-9ee6-5d305c3a81bb_image.png)
 
 ### **Plugin installation**
 
@@ -86,11 +86,11 @@ Navigate to **Administration>Equipment settings>Add>Cash register, receipt print
 
 - Select **EFSTA [FR]**
 
-<img src="https://files.pyrus.com/services/kb?Id=fd5d9ca5-8c8f-49bb-a864-538cf8e82484" alt="image.png" width="445" height="645">
+![image.png](attachments/fd5d9ca5-8c8f-49bb-a864-538cf8e82484_image.png){ width="445" }
 
 - Go to **Advanced settings** tab and configure cash registar:
 
-<img src="https://files.pyrus.com/services/kb?Id=ac184289-5745-4437-9944-7c284fb17a8a" alt="image.png" width="439" height="609">
+![image.png](attachments/ac184289-5745-4437-9944-7c284fb17a8a_image.png){ width="439" }
 
 | **Port** | Enter the designated communication port. By default it's **5618**; |
 | --- | --- |
@@ -107,7 +107,7 @@ Navigate to **Administration>Equipment settings>Add>Cash register, receipt print
 
 SIRET could be obtainable on the **Données de base** tab(it appears after efsta plugin lauch):
 
-<img src="https://files.pyrus.com/services/kb?Id=0d695051-fdd3-43d9-be16-4c68d0873433" alt="image.png" width="1331" height="803">
+![image.png](attachments/0d695051-fdd3-43d9-be16-4c68d0873433_image.png)
 
 <div data-node="hintBlock" data-color="red">
 
@@ -119,7 +119,7 @@ After setup, check that all items, modifiers, and products in the price list hav
 
 - Select a printer in Group Settings to enable **fiscal** receipt printing:
 
-<img src="https://files.pyrus.com/services/kb?Id=03ac0c70-f593-4859-a22b-1b333a8d650b" alt="image.png" width="709" height="271">
+![image.png](attachments/03ac0c70-f593-4859-a22b-1b333a8d650b_image.png){ width="709" }
 
 ### **Features of work**
 
@@ -127,11 +127,11 @@ After setup, check that all items, modifiers, and products in the price list hav
 
 After closing order the pop-up message will appear:
 
-<img src="https://files.pyrus.com/services/kb?Id=2464208d-0b49-4fc9-9cdf-51bfcb8197ad" alt="image.png" width="1516" height="1024">
+![image.png](attachments/2464208d-0b49-4fc9-9cdf-51bfcb8197ad_image.png)
 
 To disable it and make print receipt by default, the **Print receipt popup** checkbox must be deselected;
 
-<img src="https://files.pyrus.com/services/kb?Id=0c1b5720-1fb7-4522-b9a8-04ed8b598074" alt="image.png" width="437" height="153">
+![image.png](attachments/0c1b5720-1fb7-4522-b9a8-04ed8b598074_image.png){ width="437" }
 
 #### **Certification details**
 
@@ -139,13 +139,13 @@ Once the plugin is running, look for a new button in the **Plugins** window. It 
 
 Example of window:
 
-<img src="https://files.pyrus.com/services/kb?Id=4e75089c-6daa-4afb-ac0f-821ffa7da6ed" alt="image.png" width="1516" height="1024">
+![image.png](attachments/4e75089c-6daa-4afb-ac0f-821ffa7da6ed_image.png)
 
 #### **Document reprint**
 
 To reprint a receipt, use the control buttons on the closed order screen;
 
-<img src="https://files.pyrus.com/services/kb?Id=14115638-c3cf-4e86-91cb-fc43db486817" alt="image.png" width="1516" height="1024">
+![image.png](attachments/14115638-c3cf-4e86-91cb-fc43db486817_image.png)
 
 #### **Container**
 
@@ -153,7 +153,7 @@ Accordingly law, customers may return containers and receive a refund.
 
 To use this feature, you will need to configure the dish in Syrve Office.
 
-<img src="https://files.pyrus.com/services/kb?Id=fbf02933-59ee-485b-ae75-42eeeee94695" alt="image.png" width="1213" height="867">
+![image.png](attachments/fbf02933-59ee-485b-ae75-42eeeee94695_image.png)
 
 As a result, the receipt will show an item with a negative value when added.
 
@@ -165,7 +165,7 @@ As a result, the receipt will show an item with a negative value when added.
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=63b5f7b1-c45a-4d80-b40c-341dceab1e3e" alt="image.png" width="1920" height="1080">
+![image.png](attachments/63b5f7b1-c45a-4d80-b40c-341dceab1e3e_image.png)
 
 Possible causes:
 
@@ -179,7 +179,7 @@ Possible causes:
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=b336cb25-66b0-4fc4-aab4-9c1120b88450" alt="image.png" width="1516" height="1024">
+![image.png](attachments/b336cb25-66b0-4fc4-aab4-9c1120b88450_image.png)
 
 Simply close and reopen till shift. In case it cannot be done, use the Emergency till shift closing;
 

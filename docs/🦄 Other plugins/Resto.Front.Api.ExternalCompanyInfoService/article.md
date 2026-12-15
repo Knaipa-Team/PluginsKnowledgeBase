@@ -1,11 +1,11 @@
 # Resto.Front.Api.ExternalCompanyInfoService
 
-1. [Requirements](https://pyrus.com/t#kb/article/TZ2aHrX2Fy9?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/TZ2aHrX2Fy9?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/restofrontapiexternalcompanyinfoservice-TZ2aHrX2Fy9?h=3-installation)
-4. [Config setup](https://pyrus.com/t#kb/article/restofrontapiexternalcompanyinfoservice-TZ2aHrX2Fy9?h=4-config-setup)
-5. [Features of work](https://pyrus.com/t#kb/article/restofrontapiexternalcompanyinfoservice-TZ2aHrX2Fy9?h=5-features-of-work)
-6. [Changelog](https://pyrus.com/t#kb/article/restofrontapiexternalcompanyinfoservice-TZ2aHrX2Fy9?h=6-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Installation](#installation)
+4. [Config setup](#config-setup)
+5. [Features of work](#features-of-work)
+6. [Changelog](#changelog)
 
 ### Requirements
 

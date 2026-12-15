@@ -2,15 +2,15 @@
 
 `Front.API` `PT`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiefstapt-OwtdvrElr6G?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiefstapt-OwtdvrElr6G?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiefstapt-OwtdvrElr6G?h=3-technical-documentation)
-4. [EFR installation](https://pyrus.com/t#kb/article/restofrontapiefstapt-OwtdvrElr6G?h=4-efr-installation)
-5. [Plugin installation](https://pyrus.com/t#kb/article/restofrontapiefstapt-OwtdvrElr6G?h=5-plugin-installation)
-6. [Setting up the Syrve Office equipment](https://pyrus.com/t#kb/article/restofrontapiefstapt-OwtdvrElr6G?h=6-setting-up-the-syrve-office-equipment)
-7. [Features of work](https://pyrus.com/t#kb/article/restofrontapiefstapt-OwtdvrElr6G?h=7-features-of-work)
-8. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiefstapt-OwtdvrElr6G?h=8-common-issues-and-troubleshooting)
-9. [Changelog](https://pyrus.com/t#kb/article/restofrontapiefstapt-OwtdvrElr6G?h=9-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [EFR installation](#efr-installation)
+5. [Plugin installation](#plugin-installation)
+6. [Setting up the Syrve Office equipment](#setting-up-the-syrve-office-equipment)
+7. [Features of work](#features-of-work)
+8. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+9. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -77,11 +77,11 @@ Before pluign deployment an **efsta EFR** needs to be installed:
 2. Once installation completed, type `http://localhost:5618/` adress in browser;
 3. In the configuration window, navigate to the **'Dados Básicos'(Basic information)** tab. Within this section, populate the mandatory fields with the `Tax ID` associated with the registrar, the `Establishment Name`, and the full `Location Address` (including City).
 
-<img src="https://files.pyrus.com/services/kb?Id=861e7a76-eada-4c2a-a015-8f6bf68052d0" alt="image.png" width="929" height="560">
+![image.png](attachments/861e7a76-eada-4c2a-a015-8f6bf68052d0_image.png)
 
 1. Once the basic configuration is complete, navigate to the **'Perfil' (Profile)** tab. Re-enter the `Tax ID` and input the `API Key` provided by efsta.
 
-<img src="https://files.pyrus.com/services/kb?Id=44f76823-d323-4c32-8604-358d19d83bec" alt="image.png" width="941" height="483">
+![image.png](attachments/44f76823-d323-4c32-8604-358d19d83bec_image.png)
 
 <div data-node="hintBlock" data-color="red">
 
@@ -89,7 +89,7 @@ Before pluign deployment an **efsta EFR** needs to be installed:
 
 </div>
 
-1. Proceed to **'Controle'** tab and set up **ATCUD** with instuctions described in [User Guide](https://pyrus.com/t#kb/article/restofrontapiefstapt-OwtdvrElr6G?h=3-technical-documentation) (p.14, section 5.5.2);
+1. Proceed to **'Controle'** tab and set up **ATCUD** with instuctions described in [User Guide](#technical-documentation) (p.14, section 5.5.2);
 2. Return to the **'Status'** window and verify that the Recorder field displays as '<mark data-color="green">online</mark>'.
 
 If the status is any other, review your configurations and ensure the **Badge** field in the **'Perfil'** tab is specified. If this field is blank, the Badge must be entered manually.
@@ -114,7 +114,7 @@ Go to Administration>Equipments settings;\\
 
 Add new device, choose **EFSTA [PT]** option
 
-<img src="https://files.pyrus.com/services/kb?Id=89ed10cf-1e07-4ad6-91db-592e1fc31316" alt="image.png" width="445" height="638">
+![image.png](attachments/89ed10cf-1e07-4ad6-91db-592e1fc31316_image.png){ width="445" }
 
 Then configure cash registar number, name etc. ;\
 Set **Payment types and registers** and **Tax categories** according to efsta EFR parameters;
@@ -127,15 +127,15 @@ Set **Payment types and registers** and **Tax categories** according to efsta EF
 
 Within the **Equipment Settings**, ensure that your **Terminal Name** consists exclusively of numeric characters. Since non-numeric characters may cause failures of configuration within the EFR system.\\
 
-<img src="https://files.pyrus.com/services/kb?Id=0ee658ee-5639-4f55-8a73-57c4172a8c4c" alt="image.png" width="1655" height="289">
+![image.png](attachments/0ee658ee-5639-4f55-8a73-57c4172a8c4c_image.png)
 
 To enable invoice printing, the **"Print VAT invoices"** option must be active. The checkbox is located in the General Settings—>Store Settings.
 
-<img src="https://files.pyrus.com/services/kb?Id=6b09e821-660f-44ef-82e7-dec5bf08fee0" alt="image.png" width="2293" height="954">
+![image.png](attachments/6b09e821-660f-44ef-82e7-dec5bf08fee0_image.png)
 
 To print physical receipts printer needs to be associated to efsta cash register within Points of sale settings.
 
-<img src="https://files.pyrus.com/services/kb?Id=db87aed0-22ed-406e-bf5e-745d37ebdd9d" alt="image.png" width="1418" height="466">
+![image.png](attachments/db87aed0-22ed-406e-bf5e-745d37ebdd9d_image.png)
 
 ### **Features of work**
 
@@ -150,7 +150,7 @@ Under Portuguese law, several types of fiscal documents can be issued during ord
 
 To enable document printing, ensure the **"Fiscal Cheque"** button is active on the payment screen.
 
-<img src="https://files.pyrus.com/services/kb?Id=6cacf121-c125-4ff0-af7f-2684e13d0064" alt="iikoFront.Net_DvBsQaRRIZ.png" width="1920" height="1080">
+![iikoFront.Net_DvBsQaRRIZ.png](attachments/6cacf121-c125-4ff0-af7f-2684e13d0064_iikoFront.Net_DvBsQaRRIZ.png)
 
 Things to know when printing document:
 
@@ -164,7 +164,7 @@ Things to know when printing document:
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=2a334410-9d04-494e-ae7b-8cef8c05783b" alt="image.png" width="1920" height="1080">
+![image.png](attachments/2a334410-9d04-494e-ae7b-8cef8c05783b_image.png)
 
 1. Cash Payments: Under Portuguese law, cash payments are restricted to amounts above **3000 EUR**. (This threshold can be adjusted in the system settings).
 
@@ -172,7 +172,7 @@ Things to know when printing document:
 
 If it's intended to have a logo on a receipt - it can be enabled in efsta cash registar settings withtin Syrve Office. All is needed just to specify the path to logo in appropriate fields:\\
 
-<img src="https://files.pyrus.com/services/kb?Id=fdfc35e1-94d6-4942-a772-7934fbb7fd46" alt="image.png" width="444" height="644">
+![image.png](attachments/fdfc35e1-94d6-4942-a772-7934fbb7fd46_image.png){ width="444" }
 
 #### **External EFR Host Configuration**
 
@@ -181,7 +181,7 @@ If installing the EFR directly on the SyrvePOS computer is not possible, a remot
 - **Host URL:** Specify the IP address or network path of the remote EFR server.
 - **Port:** Enter the designated communication port.
 
-<img src="https://files.pyrus.com/services/kb?Id=401ec9dd-2023-486f-bfd5-d833308b3c54" alt="image.png" width="447" height="639">
+![image.png](attachments/401ec9dd-2023-486f-bfd5-d833308b3c54_image.png){ width="447" }
 
 <div data-node="hintBlock" data-color="red">
 
@@ -193,7 +193,7 @@ If installing the EFR directly on the SyrvePOS computer is not possible, a remot
 
 If a reprint is required, navigate to the **'Closed Orders'** section. Locate and open the specific order, then select the **'Reprint'** option. The exact same Fatura will be printed as it've printed when order closed.
 
-<img src="https://files.pyrus.com/services/kb?Id=3cff644d-a39b-4a33-8e52-c928af5a96c8" alt="image.png" width="1920" height="1080">
+![image.png](attachments/3cff644d-a39b-4a33-8e52-c928af5a96c8_image.png)
 
 #### **SAFT Report**
 
@@ -207,7 +207,7 @@ The SAFT report can be saved locally or sent directly via email.
 
 **SAFT REPORT save:** Store the report file directly on the computer.
 
-<img src="https://files.pyrus.com/services/kb?Id=5eff9494-8acb-4f97-b4eb-d85da3b2df19" alt="image.png" width="1920" height="1080">
+![image.png](attachments/5eff9494-8acb-4f97-b4eb-d85da3b2df19_image.png)
 
 <div data-node="hintBlock" data-color="gray">
 
@@ -217,7 +217,7 @@ The SAFT report can be saved locally or sent directly via email.
 
 To send the report via email, configure these fields in the equipment settings:
 
-<img src="https://files.pyrus.com/services/kb?Id=8697c424-5891-4008-8e09-242d028fb23c" alt="image.png" width="444" height="645">
+![image.png](attachments/8697c424-5891-4008-8e09-242d028fb23c_image.png){ width="444" }
 
 | **Web-Url** | Service endpoint for transmitting the report; |
 | --- | --- |
@@ -241,11 +241,11 @@ After configuring the settings, follow these steps to generate the report:
 1. Within the opened window, choose the From and To dates for the report period.
 2. Enter a name for the SAFT report archive in the provided field.
 
-<img src="https://files.pyrus.com/services/kb?Id=119afe9f-b131-427c-a6c1-d98e09f1492a" alt="image.png" width="1920" height="1080">
+![image.png](attachments/119afe9f-b131-427c-a6c1-d98e09f1492a_image.png)
 
 If the setup is correct, a confirmation message will appear on the screen indicating a successful process:
 
-<img src="https://files.pyrus.com/services/kb?Id=3601ca0e-4cf6-4dab-9da3-ade59635574a" alt="image.png" width="1920" height="1080">
+![image.png](attachments/3601ca0e-4cf6-4dab-9da3-ade59635574a_image.png)
 
 ### **Common issues and troubleshooting**
 
@@ -255,11 +255,11 @@ If the setup is correct, a confirmation message will appear on the screen indica
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=fb9db9d5-ce41-4b7e-a0a1-cfcc57ec2307" alt="image.png" width="1920" height="1080">
+![image.png](attachments/fb9db9d5-ce41-4b7e-a0a1-cfcc57ec2307_image.png)
 
 If this error occurs, verify that the document type that failed to print is enabled within the EFR system.
 
-<img src="https://files.pyrus.com/services/kb?Id=2a8886bc-87af-4bbf-923e-7c6f5fe2556b" alt="image.png" width="1329" height="604">
+![image.png](attachments/2a8886bc-87af-4bbf-923e-7c6f5fe2556b_image.png)
 
 In case any of needed document is missing, the issue must be resolved either within the **EFR configuration** or via the **Tax Authority portal (Tax Cabinet)**.
 
@@ -276,7 +276,7 @@ If the error persists after standard configuration, follow these steps:
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=85ff771c-78b1-41b5-9116-1ec3803ebb5b" alt="image.png" width="1920" height="1080">
+![image.png](attachments/85ff771c-78b1-41b5-9116-1ec3803ebb5b_image.png)
 
 Verify that the final digit of your **Tax ID (NIF)** is correct.
 
@@ -308,9 +308,9 @@ d₉ = 11 − Remainder₂​
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=65b66819-4740-4743-bdb1-42e27a78b5a4" alt="image.png" width="1920" height="1080">
+![image.png](attachments/65b66819-4740-4743-bdb1-42e27a78b5a4_image.png)
 
-If you receive a format error, verify that the Tax ID complies with [fiscal standards](https://pyrus.com/t#kb/article/restofrontapiefstapt-OwtdvrElr6G?h=8-types-of-documents).
+If you receive a format error, verify that the Tax ID complies with [fiscal standards](#types-of-documents).
 
 ### **Changelog**
 

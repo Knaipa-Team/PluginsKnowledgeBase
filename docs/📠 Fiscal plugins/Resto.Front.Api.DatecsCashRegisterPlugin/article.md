@@ -1,14 +1,14 @@
 # Resto.Front.Api.DatecsCashRegisterPlugin
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=4-installation)
-5. [Setting up Syrve Office equipment](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=5-setting-up-syrve-office-equipment)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=6-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=7-common-issues-and-troubleshooting)
-8. [Invoices](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=7-invoices)
-9. [Changelog](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=8-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Setting up Syrve Office equipment](#setting-up-syrve-office-equipment)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Invoices](#invoices)
+9. [Changelog](#changelog)
 
 ### Requirements
 
@@ -25,7 +25,7 @@ Preparing for work Read the document and make settings according to the informat
 [https://www.manualslib.com/manual/1060166/Datecs-Fp-2000.html?page=17#manual](https://www.manualslib.com/manual/1060166/Datecs-Fp-2000.html?page=17#manual) - Datecs FP-2000 Manual
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=ccfb0a18-a766-4af8-9fe8-a829b1e78c60">UI_Communication_protocol_FISCAL_PRINTERS_BP_EN.pdf</a>
+[UI_Communication_protocol_FISCAL_PRINTERS_BP_EN.pdf](attachments/ccfb0a18-a766-4af8-9fe8-a829b1e78c60_UI_Communication_protocol_FISCAL_PRINTERS_BP_EN.pdf)
 </div>
 
 - Datecs FP-2000 PROGRAMMING INTERFACE DESCRIPTION
@@ -39,7 +39,7 @@ Create a directory Resto.Front.Api.DatecsCashRegister in the folder Syrve POS\\P
 It will also be necessary to install a specialized driver to establish a connection with the register:
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=1e8c8f79-9495-405e-9d84-56c8621871e3">FP3530_COM_Server_SETUP_2022_06_13_v3_0_0_11.exe</a>
+[FP3530_COM_Server_SETUP_2022_06_13_v3_0_0_11.exe](attachments/1e8c8f79-9495-405e-9d84-56c8621871e3_FP3530_COM_Server_SETUP_2022_06_13_v3_0_0_11.exe)
 </div>
 
 ### Setting up Syrve Office equipment
@@ -56,7 +56,7 @@ It will also be necessary to install a specialized driver to establish a connect
 
 1. Using the "Fiscal Registrar Commands" button from the front interface, you can print a duplicate of the latest receipt, as well as run diagnostics of the fiscal registrar and print all diagnostic information.
 
-<img src="https://files.pyrus.com/services/kb?Id=69cf85d8-f743-408c-ba36-e2de745023b7" alt="image.png" width="462" height="466">
+![image.png](attachments/69cf85d8-f743-408c-ba36-e2de745023b7_image.png){ width="462" }
 
 1. The registrar supports payment and printing of invoices, which will be desckribed in the "Invoices" section.
 
@@ -74,11 +74,11 @@ The choice of method depends on the “EnableBGeinvoice” setting in the Syrve 
 
 1.1 To make an invoice you need to click "EINVOICE" button on the payment screen.
 
-<img src="https://files.pyrus.com/services/kb?Id=1e9cac8d-994f-4f6c-bf2a-facd832e1e49" alt="image.png" width="1917" height="1079">
+![image.png](attachments/1e9cac8d-994f-4f6c-bf2a-facd832e1e49_image.png)
 
 1.2 Enter the details for the new organization, or select one of the existing ones.
 
-<img src="https://files.pyrus.com/services/kb?Id=375f5ea7-fa83-4b6d-b521-05fa469b244c" alt="image.png" width="1699" height="835">
+![image.png](attachments/375f5ea7-fa83-4b6d-b521-05fa469b244c_image.png)
 
 1.3 Pay the order.
 
@@ -86,7 +86,7 @@ The choice of method depends on the “EnableBGeinvoice” setting in the Syrve 
 
 2.1 To make an invoice you need to click "DETAILS" button on the payment screen.
 
-<img src="https://files.pyrus.com/services/kb?Id=9108b86b-0771-44a9-ae0d-ab22f98f4e57" alt="image.png" width="1919" height="1079">
+![image.png](attachments/9108b86b-0771-44a9-ae0d-ab22f98f4e57_image.png)
 
 2.2 Enter the details for the new organization, or select one of the existing ones.
 

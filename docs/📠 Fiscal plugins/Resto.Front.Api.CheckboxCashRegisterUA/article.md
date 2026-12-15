@@ -2,14 +2,14 @@
 
 `Front.API` `UA`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapicheckboxcashregisterua-QaV1zkJXsBu?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapicheckboxcashregisterua-QaV1zkJXsBu?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapicheckboxcashregisterua-QaV1zkJXsBu?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapicheckboxcashregisterua-QaV1zkJXsBu?h=4-installation)
-5. [Setting up Syrve Office equipment](https://pyrus.com/t#kb/article/restofrontapicheckboxcashregisterua-QaV1zkJXsBu?h=5-setting-up-syrve-office-equipment)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapicheckboxcashregisterua-QaV1zkJXsBu?h=6-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapicheckboxcashregisterua-QaV1zkJXsBu?h=7-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapicheckboxcashregisterua-QaV1zkJXsBu?h=8-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Setting up Syrve Office equipment](#setting-up-syrve-office-equipment)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -104,7 +104,7 @@ To configure device, go to Administration>Equipment settings, add a device with 
 Sending a chek  **Disabled:** the email/SMS sendingbutton state resets to default after each order.\
 **Enabled:** the button state is remembered from the previous order and applied automatically to the next one.
 
-<img src="https://files.pyrus.com/services/kb?Id=4c2c2640-01be-40fa-9fbd-30f0bf35cb80" alt="image.png" width="436" height="372">
+![image.png](attachments/4c2c2640-01be-40fa-9fbd-30f0bf35cb80_image.png){ width="436" }
 
 *After completing steps above do default Cash Registar configuration: Device name, Cash registar number, Tax categories, Payment methods registers in agreement with Checkbox Kasa Manager profile settings;*
 
@@ -128,7 +128,7 @@ Proceed to **Administration>Store settings>"Group Name"** and select created Che
 
 - If you set up payment method for printing bank details - fiscal cheque will contain bank details:
 
-<img src="https://files.pyrus.com/services/kb?Id=b5e7a6d5-0545-4bd4-89c6-01a77ca2af25" alt="image.png" width="260" height="373">
+![image.png](attachments/b5e7a6d5-0545-4bd4-89c6-01a77ca2af25_image.png){ width="260" }
 
 <div data-node="hintBlock" data-color="greenBlue">
 
@@ -138,15 +138,15 @@ Proceed to **Administration>Store settings>"Group Name"** and select created Che
 
 The plugin records the fiscal receipt number as an alphanumeric string in SyrvePOS.
 
-<img src="https://files.pyrus.com/services/kb?Id=d2d00411-ef57-48be-8aaf-675519d83ef5" alt="image.png" width="1920" height="1080">
+![image.png](attachments/d2d00411-ef57-48be-8aaf-675519d83ef5_image.png)
 
 This allows precise matching between the PRRO fiscal receipt and the SyrvePOS order.
 
-<img src="https://files.pyrus.com/services/kb?Id=1be188f6-830c-474b-a93c-bb60a85ce716" alt="image.png" width="348" height="578">
+![image.png](attachments/1be188f6-830c-474b-a93c-bb60a85ce716_image.png){ width="348" }
 
 Also that number could be observed in OLAP report in Syrve Office.
 
-<img src="https://files.pyrus.com/services/kb?Id=379dac42-bb22-437c-8ff4-9fed073f703c" alt="image.png" width="1653" height="954">
+![image.png](attachments/379dac42-bb22-437c-8ff4-9fed073f703c_image.png)
 
 <div data-node="hintBlock" data-color="gray">
 
@@ -157,7 +157,7 @@ Also that number could be observed in OLAP report in Syrve Office.
 Go to the Checkbox Kasa Manager settings and enable that setting.\
 If disabled, the Receipt No. field will be as integer value.
 
-<img src="https://files.pyrus.com/services/kb?Id=9e99f75d-08c2-4a3c-a489-4142d700ed54" alt="image.png" width="800" height="600">
+![image.png](attachments/9e99f75d-08c2-4a3c-a489-4142d700ed54_image.png){ width="800" }
 
 <div data-node="hintBlock" data-color="greenBlue">
 
@@ -169,7 +169,7 @@ If the plugin started successfully, two UI buttons appear on the payment screen:
 
 • Print receipt - toggles physical printing of the paper receipt.
 
-<img src="https://files.pyrus.com/services/kb?Id=2958450c-f2b9-4b6b-bc50-3d7faca11b29" alt="image.png" width="1920" height="1080">
+![image.png](attachments/2958450c-f2b9-4b6b-bc50-3d7faca11b29_image.png)
 
 If Print receipt is toggled on, the paper receipt will be printed (on a printer specified in the Checkbox print parameters). If there is no need to print the receipt, this button can be untoggled.
 
@@ -183,15 +183,15 @@ If neccessary - it's possible to reprint the document.
 
 - **Mehod of receipt retrieval** allows sending the fiscal receipt to an email address or phone number.
 
-<img src="https://files.pyrus.com/services/kb?Id=d0ecad84-d27b-481b-8b4e-fba769767311" alt="image.png" width="1920" height="1080">
+![image.png](attachments/d0ecad84-d27b-481b-8b4e-fba769767311_image.png)
 
 When a guest is selected for the order and Email/Phone number are filled in the contractor's card, they will appear pre-filled in the input window.
 
-<img src="https://files.pyrus.com/services/kb?Id=e8bf8020-1ccf-49e2-ad3c-4c111a7fadbf" alt="image.png" width="1920" height="1080">
+![image.png](attachments/e8bf8020-1ccf-49e2-ad3c-4c111a7fadbf_image.png)
 
 The input fields validate entered data. If invalid information is entered, an error popup will appear.
 
-<img src="https://files.pyrus.com/services/kb?Id=b5eeb33a-0cc2-4408-bb1a-200fe369ec34" alt="image.png" width="1920" height="1080">
+![image.png](attachments/b5eeb33a-0cc2-4408-bb1a-200fe369ec34_image.png)
 
 ### **Common issues and troubleshooting**
 
@@ -201,7 +201,7 @@ The input fields validate entered data. If invalid information is entered, an er
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=758fb90f-a6d8-4230-b2c4-23d65fb1384e" alt="image.png" width="1920" height="1080">
+![image.png](attachments/758fb90f-a6d8-4230-b2c4-23d65fb1384e_image.png)
 
 As error says, there is no connection to device, most common reasons:
 
@@ -217,7 +217,7 @@ As error says, there is no connection to device, most common reasons:
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=47e40276-8461-4d50-ad24-f5ea1fd14814" alt="image.png" width="1920" height="1080">
+![image.png](attachments/47e40276-8461-4d50-ad24-f5ea1fd14814_image.png)
 
 - Check and set correct payment methods registers in Advanced settings of cash registar;
 - Data exchange\\connection error: try to refund order in Checkbox Kasa Manager and pay order in SyrvePOS again;
@@ -230,7 +230,7 @@ If the difference in decimals, check the rounding settings: in SyrveOffice or Ro
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=6fd712ed-c78e-49f1-8379-8705a1592893" alt="SyrvePOS.Net_8RP61JzZ1T.png" width="1920" height="1080">
+![SyrvePOS.Net_8RP61JzZ1T.png](attachments/6fd712ed-c78e-49f1-8379-8705a1592893_SyrvePOS.Net_8RP61JzZ1T.png)
 
 That error appears when the integration payment method is used (PrivatBank, ECR etc.) with outdated version of Checkbox Kasa Manager or CheckboxCashRegister plugin;
 

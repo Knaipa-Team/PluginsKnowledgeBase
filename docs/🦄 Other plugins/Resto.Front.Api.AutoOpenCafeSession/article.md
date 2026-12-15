@@ -4,10 +4,10 @@
 
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiautoopencafesession-JvJJJBnCtex?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiautoopencafesession-JvJJJBnCtex?h=2-description)
-3. [Initial settings](https://pyrus.com/t#kb/article/restofrontapiautoopencafesession-JvJJJBnCtex?h=3-initial-settings)
-4. [Features of work](https://pyrus.com/t#kb/article/restofrontapiautoopencafesession-JvJJJBnCtex?h=7-features-of-work)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Initial settings](#initial-settings)
+4. [Features of work](#features-of-work)
 5. Common issues and troubleshooting
 6. Changelog
 
@@ -84,9 +84,9 @@ Creating a independed user with full permissions and the "for plugins only" opti
 
 **Sample of user**
 
-<img src="https://files.pyrus.com/services/kb?Id=cd5b932e-5312-41c4-910d-5c17bbc37662" alt="image.png" width="898" height="488">
+![image.png](attachments/cd5b932e-5312-41c4-910d-5c17bbc37662_image.png){ width="898" }
 
-<img src="https://files.pyrus.com/services/kb?Id=3c5d9e34-0924-4662-81af-7496d6c904be" alt="image.png" width="898" height="488">
+![image.png](attachments/3c5d9e34-0924-4662-81af-7496d6c904be_image.png){ width="898" }
 
 | **For plugins only** | Enabling this option prevents the user account from being accessed manually at the SyrvePOS. |
 | --- | --- |

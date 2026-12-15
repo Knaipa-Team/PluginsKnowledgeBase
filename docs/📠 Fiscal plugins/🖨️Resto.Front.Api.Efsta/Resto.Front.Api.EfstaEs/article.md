@@ -4,15 +4,15 @@
 
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=3-technical-documentation)
-4. [EFR configuration](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=4-efr-configuration)
-5. [Plugin installation](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=5-plugin-installation)
-6. [Setting up the Syrve Office equipment](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=6-setting-up-the-syrve-office-equipment)
-7. [Features of work](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=7-features-of-work)
-8. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=10-common-issues-and-troubleshooting)
-9. [Changelog](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=11-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [EFR configuration](#efr-configuration)
+5. [Plugin installation](#plugin-installation)
+6. [Setting up the Syrve Office equipment](#setting-up-the-syrve-office-equipment)
+7. [Features of work](#features-of-work)
+8. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+9. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -48,23 +48,23 @@ To operate correctly - EFR must be activated, and have <mark data-color="green">
 
 Fill the **Badge** and **TaxId** fields. Here also the **Certificate number** could be selected;
 
-<img src="https://files.pyrus.com/services/kb?Id=eca64a11-7978-4d42-94a6-004411e2593d" alt="image.png" width="1331" height="710">
+![image.png](attachments/eca64a11-7978-4d42-94a6-004411e2593d_image.png)
 
 
 
 2. On a **Base** tab, select the **Region**. *TaxId*, *Label*, *Nam* should be entered automatically once EFR will be activated and plugin started.
 
-<img src="https://files.pyrus.com/services/kb?Id=4c277522-8da9-44da-a9fc-46b4cc63fce8" alt="image.png" width="1332" height="416">
+![image.png](attachments/4c277522-8da9-44da-a9fc-46b4cc63fce8_image.png)
 
 
 
 3. Proceed to **Control** tab, where certificates need to be added(check how to correctly add certificated in efsta documentation):
 
-<img src="https://files.pyrus.com/services/kb?Id=8a09e13f-d5cd-44ec-b7af-fc95f50cb3b7" alt="image.png" width="1331" height="489">
+![image.png](attachments/8a09e13f-d5cd-44ec-b7af-fc95f50cb3b7_image.png)
 
 In case everything is done correctly, the <mark data-color="green">'online'</mark> status must appear, meaning the EFR service is set up for work;
 
-<img src="https://files.pyrus.com/services/kb?Id=f09bd80e-6019-471a-ae70-7b63f6e05cc9" alt="image.png" width="1332" height="945">
+![image.png](attachments/f09bd80e-6019-471a-ae70-7b63f6e05cc9_image.png)
 
 ### **Plugin installation**
 
@@ -84,7 +84,7 @@ Go to **Administration > Equipment settings** and click **Add**. Choose **Cash r
 
 1. In Advanced settings fill the required fields:
 
-<img src="https://files.pyrus.com/services/kb?Id=3aaa53a7-bd41-497f-bd78-a4dfad0abfa7" alt="image.png" width="436" height="610">
+![image.png](attachments/3aaa53a7-bd41-497f-bd78-a4dfad0abfa7_image.png){ width="436" }
 
 | Host | Set the address to EFR service; In case EFR installed locally - value must be left at **localhost**; |
 | --- | --- |
@@ -115,13 +115,13 @@ Leave other fields at the default values.
 
 2. Within **Equipment Settings**, ensure the **Terminal Name** contains **only numeric characters**. Non-numeric characters may cause configuration failures within the EFR system.
 
-<img src="https://files.pyrus.com/services/kb?Id=264b9cf6-70a5-436e-8675-1498b4397ed2" alt="image.png" width="370" height="107">
+![image.png](attachments/264b9cf6-70a5-436e-8675-1498b4397ed2_image.png){ width="370" }
 
 
 
 3. To enable Invoice payments, the following setting should be enabled; The checkbox is located in the **General Settings** tab within the **Store Settings**;
 
-<img src="https://files.pyrus.com/services/kb?Id=2267d155-dc35-46e2-9628-25e5864ff432" alt="image.png" width="2063" height="919">
+![image.png](attachments/2267d155-dc35-46e2-9628-25e5864ff432_image.png)
 
 ### **Features of work**
 
@@ -132,11 +132,11 @@ Leave other fields at the default values.
  **Simplified invoice** will be printed if details are not selected; But if order's sum is above\
 `MaxCachePaymentSum` value - plugin will return warning message: 
 
-<img src="https://files.pyrus.com/services/kb?Id=615561a5-fd23-4c5b-a2cc-d3720e5dea49" alt="image.png" width="1920" height="1080">
+![image.png](attachments/615561a5-fd23-4c5b-a2cc-d3720e5dea49_image.png)
 
  To print standart **Invoice** the all of company information must be filled:
 
-<img src="https://files.pyrus.com/services/kb?Id=63ece809-1945-43bc-bd93-0a518400e60e" alt="image.png" width="1920" height="1080">
+![image.png](attachments/63ece809-1945-43bc-bd93-0a518400e60e_image.png)
 
 | Company | Enter the legal name of the entity.<br>There is no strict formatting requirement; |
 | --- | --- |
@@ -146,13 +146,13 @@ Leave other fields at the default values.
 
 In case NIF is incorrect, the efsta will return error
 
-<img src="https://files.pyrus.com/services/kb?Id=3ed54c2b-6782-4236-8f31-7a7db1aaba76" alt="image.png" width="1920" height="1080">
+![image.png](attachments/3ed54c2b-6782-4236-8f31-7a7db1aaba76_image.png)
 
 #### **Document reprint**
 
 It is possible to get the receipt copy within **Closed orders** window. The cheque copy button will trigger the output of the same receipt that was printed when order closed;
 
-<img src="https://files.pyrus.com/services/kb?Id=f469c551-29c2-4623-a44f-85837a456b0a" alt="image.png" width="1920" height="1080">
+![image.png](attachments/f469c551-29c2-4623-a44f-85837a456b0a_image.png)
 
 ### **Common issues and troubleshooting**
 
@@ -162,7 +162,7 @@ It is possible to get the receipt copy within **Closed orders** window. The cheq
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=2da87403-b9c9-4bb4-b429-867191e04e3b" alt="image.png" width="1920" height="1080">
+![image.png](attachments/2da87403-b9c9-4bb4-b429-867191e04e3b_image.png)
 
 1. In case if EFR installed on the computer:
     - Verify that EFR service is exist and running *(Win+R->services.msc->EFR)*;
@@ -178,7 +178,7 @@ It is possible to get the receipt copy within **Closed orders** window. The cheq
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=f941c056-000d-4659-9d30-035c9f8091ed" alt="image.png" width="1920" height="1080">
+![image.png](attachments/f941c056-000d-4659-9d30-035c9f8091ed_image.png)
 
     - Return to the **Equipment settings** in Syrve Office and set the register for payment type;
 
@@ -188,7 +188,7 @@ It is possible to get the receipt copy within **Closed orders** window. The cheq
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=5757de49-77d2-476e-918d-67645fde588a" alt="image.png" width="1920" height="1080">
+![image.png](attachments/5757de49-77d2-476e-918d-67645fde588a_image.png)
 
     - Within **Dish settings** in Syrve Office, set the tax rates for each dish specified in informational window;
 
@@ -198,14 +198,14 @@ It is possible to get the receipt copy within **Closed orders** window. The cheq
 
 </div>
 
-<img src="https://files.pyrus.com/services/kb?Id=0ac349d7-f062-4bc3-8fcb-0ca458de1306" alt="image.png" width="1920" height="1080">
+![image.png](attachments/0ac349d7-f062-4bc3-8fcb-0ca458de1306_image.png)
 
 As error says, efsta could not find the certificates. Verify that:
 
 - They're accessible within **EFR config** settings
 - They're up-to-date;
 
-If something is missing, proceed to [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=3-technical-documentation) to the article **VERI*FACTU**, where certificate installation explained;
+If something is missing, proceed to [Technical documentation](#technical-documentation) to the article **VERI*FACTU**, where certificate installation explained;
 
 ### **Changelog**
 

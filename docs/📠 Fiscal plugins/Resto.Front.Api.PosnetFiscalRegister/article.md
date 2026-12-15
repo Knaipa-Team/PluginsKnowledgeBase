@@ -1,11 +1,11 @@
 # Resto.Front.Api.PosnetFiscalRegister
 
-1. [Requirements](https://pyrus.com/t#kb/article/QNSgS1ifQQW?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/QNSgS1ifQQW?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/documentation-template-QNSgS1ifQQW?h=3-installation)
-4. [Setting up Syrve Office equipment](https://pyrus.com/t#kb/article/documentation-template-QNSgS1ifQQW?h=4-setting-up-syrve-office-equipment)
-5. [Features of work](https://pyrus.com/t#kb/article/documentation-template-QNSgS1ifQQW?h=5-features-of-work)
-6. [Changelog](https://pyrus.com/t#kb/article/documentation-template-QNSgS1ifQQW?h=7-changelog)
+1. [Requirements](../Resto.Front.Api.NovitusCashRegisterPlugin/article.md#requirements)
+2. [Description](../Resto.Front.Api.NovitusCashRegisterPlugin/article.md#description)
+3. [Installation](../Resto.Front.Api.NovitusCashRegisterPlugin/article.md#installation)
+4. [Setting up Syrve Office equipment](../Resto.Front.Api.NovitusCashRegisterPlugin/article.md#setting-up-syrve-office-equipment)
+5. [Features of work](../Resto.Front.Api.NovitusCashRegisterPlugin/article.md#features-of-work)
+6. [Changelog](../Resto.Front.Api.NovitusCashRegisterPlugin/article.md#changelog)
 
 ### Requirements
 
@@ -33,7 +33,7 @@ In Syrve Office (Administration - Equipment Settings), add POSNET (the option to
 4. Specify the tax mapping and payment type mapping.
 5. Toggle the "Print NIP button" to add the appropriate UI button on payment screen.
 
-<img src="https://files.pyrus.com/services/kb?Id=bfe10cc2-c5f4-4721-8a9c-8c956a7743b9" alt="image.png" width="469" height="704">
+![image.png](attachments/bfe10cc2-c5f4-4721-8a9c-8c956a7743b9_image.png){ width="469" }
 
 ### Features of work
 
@@ -52,7 +52,7 @@ In Poland, fiscal refunds at the cash register are prohibited, so all refunds on
 
 1. Fiscal cheque with NIP. To print cheque with NIP the apppropriate button must be selected;
 
-<img src="https://files.pyrus.com/services/kb?Id=daa84a8a-b362-4721-a70a-959d8f687ccf" alt="image.png" width="1920" height="1080">
+![image.png](attachments/daa84a8a-b362-4721-a70a-959d8f687ccf_image.png)
 
 Documents with NIP are not stored in Syrve Web as fakturas.
 

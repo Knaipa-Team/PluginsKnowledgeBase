@@ -1,9 +1,9 @@
 # Resto.Front.Api.ArgenteaPayment
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiargenteapayment-SPj0lYxyVj8?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapiargenteapayment-SPj0lYxyVj8?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/restofrontapiargenteapayment-SPj0lYxyVj8?h=3-installation)
-4. [Features of work](https://pyrus.com/t#kb/article/restofrontapiargenteapayment-SPj0lYxyVj8?h=4-features-of-work)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Installation](#installation)
+4. [Features of work](#features-of-work)
 5. Changelog
 
 ### Requirements

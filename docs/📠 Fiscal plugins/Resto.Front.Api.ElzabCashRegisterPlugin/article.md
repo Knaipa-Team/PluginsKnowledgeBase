@@ -1,11 +1,11 @@
 # Resto.Front.Api.ElzabCashRegisterPlugin
 
-1. [Requirements](https://pyrus.com/t#kb/article/QNSgS1ifQQW?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/QNSgS1ifQQW?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/documentation-template-QNSgS1ifQQW?h=3-installation)
-4. [Setting up Syrve Office equipment](https://pyrus.com/t#kb/article/documentation-template-QNSgS1ifQQW?h=4-setting-up-syrve-office-equipment)
-5. [Features of work](https://pyrus.com/t#kb/article/documentation-template-QNSgS1ifQQW?h=5-features-of-work)
-6. [Changelog](https://pyrus.com/t#kb/article/documentation-template-QNSgS1ifQQW?h=7-changelog)
+1. [Requirements](../Resto.Front.Api.NovitusCashRegisterPlugin/article.md#requirements)
+2. [Description](../Resto.Front.Api.NovitusCashRegisterPlugin/article.md#description)
+3. [Installation](../Resto.Front.Api.NovitusCashRegisterPlugin/article.md#installation)
+4. [Setting up Syrve Office equipment](../Resto.Front.Api.NovitusCashRegisterPlugin/article.md#setting-up-syrve-office-equipment)
+5. [Features of work](../Resto.Front.Api.NovitusCashRegisterPlugin/article.md#features-of-work)
+6. [Changelog](../Resto.Front.Api.NovitusCashRegisterPlugin/article.md#changelog)
 
 ### Requirements
 

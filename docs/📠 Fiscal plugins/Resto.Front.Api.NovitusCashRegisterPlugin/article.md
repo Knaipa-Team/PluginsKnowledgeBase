@@ -1,11 +1,11 @@
 # Resto.Front.Api.NovitusCashRegisterPlugin
 
-1. [Requirements](https://pyrus.com/t#kb/article/QNSgS1ifQQW?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/QNSgS1ifQQW?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/documentation-template-QNSgS1ifQQW?h=3-installation)
-4. [Setting up Syrve Office equipment](https://pyrus.com/t#kb/article/documentation-template-QNSgS1ifQQW?h=4-setting-up-syrve-office-equipment)
-5. [Features of work](https://pyrus.com/t#kb/article/documentation-template-QNSgS1ifQQW?h=5-features-of-work)
-6. [Changelog](https://pyrus.com/t#kb/article/documentation-template-QNSgS1ifQQW?h=7-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Installation](#installation)
+4. [Setting up Syrve Office equipment](#setting-up-syrve-office-equipment)
+5. [Features of work](#features-of-work)
+6. [Changelog](#changelog)
 
 ### Requirements
 

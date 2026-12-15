@@ -1,11 +1,11 @@
 # Resto.Front.Api.AcrelecConnectorPlugin
 
-1. [Requirements](https://pyrus.com/t#kb/article/documentation-template-HSvMhrgxEdA?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapiacrelecconnectorplugin-PEZ9IesUP8d?h=4-installation)
-5. [Features of work](https://pyrus.com/t#kb/article/restofrontapiacrelecconnectorplugin-PEZ9IesUP8d?h=5-features-of-work)
-6. [Changelog](https://pyrus.com/t#kb/article/restofrontapiacrelecconnectorplugin-PEZ9IesUP8d?h=6-changelog)
+1. [Requirements](#requirements)
+2. [Description](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#description)
+3. [Technical documentation](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#technical-documentation)
+4. [Installation](#installation)
+5. [Features of work](#features-of-work)
+6. [Changelog](#changelog)
 
 ### Requirements
 
@@ -20,7 +20,7 @@ The plugin is designed to interact with Acrelec customer screen.
 Preparing for work Read the document and make settings according to the information in it
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=8a7579b9-35e5-450a-b4fa-492bdd892b1f">Arise_Generic_Interface_Specs_210622.pdf</a>
+[Arise_Generic_Interface_Specs_210622.pdf](attachments/8a7579b9-35e5-450a-b4fa-492bdd892b1f_Arise_Generic_Interface_Specs_210622.pdf)
 </div>
 
 ### Installation

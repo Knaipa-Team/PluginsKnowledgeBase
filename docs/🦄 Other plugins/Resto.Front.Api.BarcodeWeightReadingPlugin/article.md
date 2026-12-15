@@ -4,13 +4,13 @@
 
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=2-description)
-3. [Installation](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=3-installation)
-4. [Setting up Syrve Office Equipment](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=4-setting-up-syrve-office-equipment)
-5. [Features of work](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=5-features-of-work)
-6. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=6-common-issues-and-troubleshooting)
-7. [Changelog](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=7-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Installation](#installation)
+4. [Setting up Syrve Office Equipment](#setting-up-syrve-office-equipment)
+5. [Features of work](#features-of-work)
+6. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+7. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -41,7 +41,7 @@ Before using plugin, check that dish settings meet plugin requirement;
 
 2) Dish shouldn’t have “Open price” for proper calculations;
 
-<img src="https://files.pyrus.com/services/kb?Id=68de93e6-802a-43a4-b385-acadb3ba277c" alt="image.png" width="819" height="973">
+![image.png](attachments/68de93e6-802a-43a4-b385-acadb3ba277c_image.png){ width="819" }
 
 #### **Measurement units settings**
 
@@ -49,7 +49,7 @@ Before using plugin, check that dish settings meet plugin requirement;
 
 2) Valid Barcode entered;
 
-<img src="https://files.pyrus.com/services/kb?Id=fd15de82-1d66-453b-b002-b11d4e993f6a" alt="image.png" width="1183" height="724">
+![image.png](attachments/fd15de82-1d66-453b-b002-b11d4e993f6a_image.png)
 
 <div data-node="hintBlock" data-color="red">
 
@@ -71,7 +71,7 @@ Then adjust other dish settings to it's actual parameters.
 1. To scan properly: item should only have one barcode added. In case the external supplier changes, the product code also needs to be updated:
 2. If guest card has exact same barcode as product code – on the order screen system prefers item to add. So guest needs to be added at “Discounts” menu: by scanning card, or manualy.
 
-<img src="https://files.pyrus.com/services/kb?Id=1a218db1-6dcf-4772-ac0a-0a7a5ae10b27" alt="image.png" width="1661" height="930">
+![image.png](attachments/1a218db1-6dcf-4772-ac0a-0a7a5ae10b27_image.png)
 
 ### **Common issues and troubleshooting**
 
@@ -86,7 +86,7 @@ Then adjust other dish settings to it's actual parameters.
 1. Check if item has universal product code;
 2. Ensure that item included in price list;
 
-<img src="https://files.pyrus.com/services/kb?Id=0ba2c5e4-84eb-462e-8786-1fd0dc19fbeb" alt="image.png" width="1297" height="513">
+![image.png](attachments/0ba2c5e4-84eb-462e-8786-1fd0dc19fbeb_image.png)
 
 <div data-node="hintBlock" data-color="gray">
 
@@ -98,7 +98,7 @@ Then adjust other dish settings to it's actual parameters.
 2. Does barcode format meet requirement for plugin;
 3. Is scanner added correctly to SyrvePOS;
 
-<img src="https://files.pyrus.com/services/kb?Id=798cab89-338c-449a-ac65-99ae55bd4ca9" alt="image.png" width="1292" height="517">
+![image.png](attachments/798cab89-338c-449a-ac65-99ae55bd4ca9_image.png)
 
 ### **Changelog**
 

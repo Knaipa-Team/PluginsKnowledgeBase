@@ -2,21 +2,21 @@
 
 <mark>`Front.API`</mark> `IT`
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapicashmaticplugin-DRraxKRDeWz?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapicashmaticplugin-DRraxKRDeWz?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapicashmaticplugin-DRraxKRDeWz?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapicashmaticplugin-DRraxKRDeWz?h=4-installation)
-5. [Setting up Syrve Office](https://pyrus.com/t#kb/article/restofrontapicashmaticplugin-DRraxKRDeWz?h=5-setting-up-syrve-office)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapicashmaticplugin-DRraxKRDeWz?h=6-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapicashmaticplugin-DRraxKRDeWz?h=7-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapicashmaticplugin-DRraxKRDeWz?h=8-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Setting up Syrve Office](#setting-up-syrve-office)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### **Requirements**
 
 - Syrve POS 8.5 or higher. Version 9.2.7 or higher is recommended for split bill payments.
 - License for the Cashmatic plugin (module ID <mark>`21074201`</mark>).
 - A Cashmatic cash machine (self-service cash recycler) that runs the Cashmatic REST API and is reachable from the POS terminal over the local network.
-- A fiscal register plugin (for example, RTS) on the POS terminal. Cashmatic is triggered only when a receipt is sent to the fiscal register. See [Features of work](https://pyrus.com/t#kb/article/restofrontapicashmaticplugin-DRraxKRDeWz?h=6-features-of-work).
+- A fiscal register plugin (for example, RTS) on the POS terminal. Cashmatic is triggered only when a receipt is sent to the fiscal register. See [Features of work](#features-of-work).
 
 ### **Description**
 
@@ -30,7 +30,7 @@ When a cash payment is made, the plugin sends the amount to Cashmatic and opens 
 - Emulator for testing without a physical device. Log in with user `cashmatic`, password `admin`:
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=5e8e13ee-39be-46cb-abfa-049a27f36efb">CTS_REST.zip</a>
+[CTS_REST.zip](attachments/5e8e13ee-39be-46cb-abfa-049a27f36efb_CTS_REST.zip)
 </div>
 
 ### **Installation**
@@ -83,7 +83,7 @@ Cashmatic processes only payment types of the **Cash** kind. Card and other non-
 1. In Syrve Office, open **Payment types** and create or open a **Cash** payment type.
 2. Choose whether the payment type is fiscal:
     - **Fiscal** (the **Fiscal** checkbox is selected): Cashmatic is triggered on every payment. No extra settings are needed.
-    - **Non-fiscal** (the **Fiscal** checkbox is cleared, for example a "Training" or "Conto" payment): Cashmatic is triggered only if Syrve POS prints a zero fiscal receipt for non-fiscal payments. This depends on the regional license feature <mark>`ZERO_CHEQUE_FISCALIZATION`</mark>. See [Features of work](https://pyrus.com/t#kb/article/restofrontapicashmaticplugin-DRraxKRDeWz?h=6-features-of-work).
+    - **Non-fiscal** (the **Fiscal** checkbox is cleared, for example a "Training" or "Conto" payment): Cashmatic is triggered only if Syrve POS prints a zero fiscal receipt for non-fiscal payments. This depends on the regional license feature <mark>`ZERO_CHEQUE_FISCALIZATION`</mark>. See [Features of work](#features-of-work).
 
 #### **Fiscal register**
 
@@ -126,7 +126,7 @@ If the value is `False`, the receipt is not sent to the fiscal register and Cash
 
 #### **HOW TO ENABLE**
 
-Request the regional feature `ZERO_CHEQUE_FISCALIZATION` for the restaurant's license (CRMID), then restart Syrve POS. For a full diagnostic example, see [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapicashmaticplugin-DRraxKRDeWz?h=7-common-issues-and-troubleshooting).
+Request the regional feature `ZERO_CHEQUE_FISCALIZATION` for the restaurant's license (CRMID), then restart Syrve POS. For a full diagnostic example, see [Common issues and troubleshooting](#common-issues-and-troubleshooting).
 
 ❗ The RTS setting **Stampa articolo a prezzo zero** (`PrintZeroPricePositions`) controls printing of zero-price items on a receipt. It does not enable zero receipts for non-fiscal payments.
 

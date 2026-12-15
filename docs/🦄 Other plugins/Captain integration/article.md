@@ -1,11 +1,11 @@
 # Captain integration
 
-1. [Requirements](https://pyrus.com/t#kb/article/captain-integration-RmBR5fka5WN?h=1)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=3-technical-documentation)
-4. [Communication from Syrve to Captain.AI](https://pyrus.com/t#kb/article/captain-integration-RmBR5fka5WN?h=4-communication-from-syrve-to-captainai)
-5. [Features of work](https://pyrus.com/t#kb/article/captain-integration-RmBR5fka5WN?h=7-features-of-work)
-6. [Changelog](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=8-changelog)
+1. [Requirements](#requirements)
+2. [Description](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#description)
+3. [Technical documentation](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#technical-documentation)
+4. [Communication from Syrve to Captain.AI](#communication-from-syrve-to-captainai)
+5. [Features of work](#features-of-work)
+6. [Changelog](../../%F0%9F%93%A0%20Fiscal%20plugins/Resto.Front.Api.DatecsCashRegisterPlugin/article.md#changelog)
 
 ### Requirements
 
@@ -54,19 +54,19 @@ Integration setup
 
 1. Go to Live API settings page
 
-<img src="https://files.pyrus.com/services/kb?Id=218aba8c-a7fd-4f6e-a7af-5ae80197fe43" alt="image.png" width="1182" height="495">
+![image.png](attachments/218aba8c-a7fd-4f6e-a7af-5ae80197fe43_image.png)
 
 
 
 2. Add a new integration using the "+ Add integration" button
 
-<img src="https://files.pyrus.com/services/kb?Id=cfa1002c-fab6-4f69-8b43-d651354bb9db" alt="image.png" width="1198" height="230">
+![image.png](attachments/cfa1002c-fab6-4f69-8b43-d651354bb9db_image.png)
 
 
 
 3. You need to add a new integration with the Captain service 
 
-<img src="https://files.pyrus.com/services/kb?Id=27845cf4-ebd0-4bf4-8801-bab14d3a3109" alt="image.png" width="1194" height="600">
+![image.png](attachments/27845cf4-ebd0-4bf4-8801-bab14d3a3109_image.png)
 
 Please note: you must select those points of sale that will connect to Captain; you must always enter the following in the URl field: [https://integrations.captain.ai/webhooks/syrve](https://integrations.captain.ai/webhooks/syrve)
 

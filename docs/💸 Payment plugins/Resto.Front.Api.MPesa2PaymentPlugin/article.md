@@ -4,11 +4,11 @@
 
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapimpesa2paymentplugin-NgGIEvuv0vz?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapimpesa2paymentplugin-NgGIEvuv0vz?h=2-decsription)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapimpesa2paymentplugin-NgGIEvuv0vz?h=3-technical-documentation)
-4. [Initial settings](https://pyrus.com/t#kb/article/restofrontapimpesa2paymentplugin-NgGIEvuv0vz?h=4-initial-settings)
-5. [Features of work](https://pyrus.com/t#kb/article/restofrontapimpesa2paymentplugin-NgGIEvuv0vz?h=8-features-of-work)
+1. [Requirements](#requirements)
+2. [Description](#decsription)
+3. [Technical documentation](#technical-documentation)
+4. [Initial settings](#initial-settings)
+5. [Features of work](#features-of-work)
 6. Common issues and troubleshooting
 7. Changelog
 
@@ -38,7 +38,7 @@ Integration meant for the Republic of Kenya, that allows to pay Syrve orders via
 2. Download **.zip** file with plugin;
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=d4f78568-b828-4084-8c18-f8587c33cbd6">Resto.Front.Api.MPesa2PaymentPlugin.V9Preview6.1.0.27.zip</a>
+[Resto.Front.Api.MPesa2PaymentPlugin.V9Preview6.1.0.27.zip](attachments/d4f78568-b828-4084-8c18-f8587c33cbd6_Resto.Front.Api.MPesa2PaymentPlugin.V9Preview6.1.0.27.zip)
 </div>
 
 3. Unlock archive (File properties —> Unlock)
@@ -145,11 +145,11 @@ Go to **Retail Sales —>Payment types —>Add...** where the two payment method
 \
 	**M-PESA C2B:**
 
-<img src="https://files.pyrus.com/services/kb?Id=52365541-533c-4373-a0fa-2abf7b59148e" alt="image.png" width="918" height="557">
+![image.png](attachments/52365541-533c-4373-a0fa-2abf7b59148e_image.png)
 
 	**M-PESA Express:**
 
-<img src="https://files.pyrus.com/services/kb?Id=1793af6d-7f62-40ab-9b07-c8a5ac4cc86e" alt="image.png" width="918" height="557">
+![image.png](attachments/1793af6d-7f62-40ab-9b07-c8a5ac4cc86e_image.png)
 
 ### **Features of work**
 

@@ -4,14 +4,14 @@
 
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapichoiceqr-I4bEmMjfLSu?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapichoiceqr-I4bEmMjfLSu?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapichoiceqr-I4bEmMjfLSu?h=3-techical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/restofrontapichoiceqr-I4bEmMjfLSu?h=4-Installation)
-5. [Essential initial settings](https://pyrus.com/t#kb/article/restofrontapichoiceqr-I4bEmMjfLSu?h=5-essential-initial-settings)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapichoiceqr-I4bEmMjfLSu?h=6-features-of-work)
-7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapichoiceqr-I4bEmMjfLSu?h=7-common-issues-and-troubleshooting)
-8. [Changelog](https://pyrus.com/t#kb/article/restofrontapichoiceqr-I4bEmMjfLSu?h=8-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#techinal-documentation)
+4. [Installation](#installation)
+5. [Essential initial settings](#initial-settings)
+6. [Features of work](#features-of-work)
+7. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+8. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -88,7 +88,7 @@ Official [API documentation](https://open-api.choiceqr.com/docs#/) provided by C
 
 In Syrve Office head to **Employees>List of Employees**; Provision a new user using the following criteria:
 
-<img src="https://files.pyrus.com/services/kb?Id=0544a7e4-bacc-40b8-9b27-05bbd7eefbbb" alt="image.png" width="896" height="460">
+![image.png](attachments/0544a7e4-bacc-40b8-9b27-05bbd7eefbbb_image.png){ width="896" }
 
 | `Username` | This field is mandatory and has to be filled; |
 | --- | --- |
@@ -96,7 +96,7 @@ In Syrve Office head to **Employees>List of Employees**; Provision a new user us
 | `Position` | Select **System Administrator**;<br data-node="hardBreak">If a different role dedicated, grant it with full administrative access to SyrvePOS and permition to view storages in Syrve Office; |
 | `For plug-ins only` | Must be enabled; |
 
-<img src="https://files.pyrus.com/services/kb?Id=87d6419d-6542-4e13-a4f6-c3cb6c64bff5" alt="image.png" width="797" height="437">
+![image.png](attachments/87d6419d-6542-4e13-a4f6-c3cb6c64bff5_image.png){ width="797" }
 
 - Assign a unique SyrvePOS **PIN** to the user;
 
@@ -108,13 +108,13 @@ To enable payment processing via the Choice platform, configure payment method w
 - Paying: Set to **Both external and on restaurant side**;
 - Code: Enter unique identifier up to 5 letters;
 
-<img src="https://files.pyrus.com/services/kb?Id=10f47424-18f5-407b-82be-15176086bc9a" alt="image.png" width="954" height="557">
+![image.png](attachments/10f47424-18f5-407b-82be-15176086bc9a_image.png)
 
 ###  **Features of work**
 
 #### **Show info for setting in log**
 
-<img src="https://files.pyrus.com/services/kb?Id=c6b059f0-4c63-441d-9add-b5895e7b07a9" alt="image.png" width="1920" height="1080">
+![image.png](attachments/c6b059f0-4c63-441d-9add-b5895e7b07a9_image.png)
 
 This button triggers an informational entry in plugin's log, capturing:
 
@@ -218,7 +218,7 @@ Possible reasons:
 
 - Ensure availability of the SyrvePOS in Web Office:
 
-<img src="https://files.pyrus.com/services/kb?Id=9351b0f8-dceb-419b-99dd-c2e289119015" alt="image.png" width="846" height="310">
+![image.png](attachments/9351b0f8-dceb-419b-99dd-c2e289119015_image.png){ width="846" }
 
 ### **Changelog**
 

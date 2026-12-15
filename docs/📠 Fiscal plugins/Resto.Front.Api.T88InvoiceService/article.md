@@ -4,13 +4,13 @@
 
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=3-technical-documentation)
-4. [Initial settings](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=4-initial-settings)
-5. [Features of work](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=8-features-of-work)
-6. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=9-common-issues-and-troubleshooting)
-7. [Changelog](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=10-changelog)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Initial settings](#initial-settings)
+5. [Features of work](#features-of-work)
+6. [Common issues and troubleshooting](#common-issues-and-troubleshooting)
+7. [Changelog](#changelog)
 
 ### **Requirements**
 
@@ -30,9 +30,9 @@ It connects to a virtual cash register and sends orders to 88LPFR, where they ar
 Documentation list provided by vendor:
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=1c499e72-dd54-4108-a496-b2017844f4e6">Technical-Documentation.pdf</a>
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=a8149294-506a-48b0-b633-f1168982e44a">Fiscal invocie in 4 streps - Fiscal law Serbia 2022.pdf</a>
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=16776933-648b-41b6-a814-4895f54abb3e">HTTP Creator - ENG.PDF</a>
+[Technical-Documentation.pdf](attachments/1c499e72-dd54-4108-a496-b2017844f4e6_Technical-Documentation.pdf)
+[Fiscal invocie in 4 streps - Fiscal law Serbia 2022.pdf](attachments/a8149294-506a-48b0-b633-f1168982e44a_Fiscal%20invocie%20in%204%20streps%20-%20Fiscal%20law%20Serbia%202022.pdf)
+[HTTP Creator - ENG.PDF](attachments/16776933-648b-41b6-a814-4895f54abb3e_HTTP%20Creator%20-%20ENG.PDF)
 </div>
 
 - Alternative for **Techincal-Documentation** file is [web-resource](https://tap.sandbox.suf.purs.gov.rs/help/view/388044557/Technical-Documentation/en-US);
@@ -64,7 +64,7 @@ Documentation list provided by vendor:
 
 Both values can be found in the T88 service settings:
 
-<img src="https://files.pyrus.com/services/kb?Id=d9893e24-cafc-4c8c-a0c6-67fcb41797ab" alt="_QCupubqowo.png" width="584" height="641">
+![_QCupubqowo.png](attachments/d9893e24-cafc-4c8c-a0c6-67fcb41797ab__QCupubqowo.png){ width="584" }
 
 ```xml
       <setting name="Vats" serializeAs="Xml">

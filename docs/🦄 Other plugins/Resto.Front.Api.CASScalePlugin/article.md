@@ -1,11 +1,11 @@
 # Resto.Front.Api.CASScalePlugin
 
-1. [Requirements](https://pyrus.com/t#kb/article/JAOqhZAqK3a?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/JAOqhZAqK3a?h=2-description)
-3. [Technical documentation](https://pyrus.com/t#kb/article/documentation-template-JAOqhZAqK3a?h=3-technical-documentation)
-4. [Installation](https://pyrus.com/t#kb/article/JAOqhZAqK3a?h=4-installation)
-5. [Setting up Syrve Office equipment](https://pyrus.com/t#kb/article/restofrontapicasscaleplugin-JAOqhZAqK3a?h=5-setting-up-syrve-office-equipment)
-6. [Features of work](https://pyrus.com/t#kb/article/restofrontapicasscaleplugin-JAOqhZAqK3a?h=6-features-of-work)
+1. [Requirements](#requirements)
+2. [Description](#description)
+3. [Technical documentation](#technical-documentation)
+4. [Installation](#installation)
+5. [Setting up Syrve Office equipment](#setting-up-syrve-office-equipment)
+6. [Features of work](#features-of-work)
 
 ### Requirements
 
@@ -22,7 +22,7 @@ The plugin adds the ability to add scales as equipment to Syrve Office, connect 
 Preparing for work Read the document and make settings according to the information in it.
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=9dcc854f-445b-4f00-b1d5-72260f9393d1">inst PDS NT200.pdf</a>
+[inst PDS NT200.pdf](attachments/9dcc854f-445b-4f00-b1d5-72260f9393d1_inst%20PDS%20NT200.pdf)
 </div>
 
 ### Installation

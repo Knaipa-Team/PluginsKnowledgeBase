@@ -4,11 +4,11 @@
 
 
 
-1. [Requirements](https://pyrus.com/t#kb/article/restofrontapicloverplugin-GkpbjN48ruU?h=1-requirements)
-2. [Description](https://pyrus.com/t#kb/article/restofrontapicloverplugin-GkpbjN48ruU?h=2-decription)
-3. [Documentation](https://pyrus.com/t#kb/article/restofrontapicloverplugin-GkpbjN48ruU?h=3-documentation)
-4. [Initial settings](https://pyrus.com/t#kb/article/restofrontapicloverplugin-GkpbjN48ruU?h=4-initial-settings)
-5. [Features of work](https://pyrus.com/t#kb/article/restofrontapicloverplugin-GkpbjN48ruU?h=7-features-of-work)
+1. [Requirements](#requirements)
+2. [Description](#decription)
+3. [Documentation](#documentation)
+4. [Initial settings](#initial-settings)
+5. [Features of work](#features-of-work)
 6. Common issues and troubleshooting
 7. Changelog
 
@@ -27,7 +27,7 @@ Integration meant to pair *Clover Flex* or *Clover Mini* card machines with Syrv
 - Official development resourse provided by Clover;
 
 <div data-node="attachmentsGroup">
-<a data-node="attachment" href="https://files.pyrus.com/services/kb?Id=a28ecde7-4908-4388-9edc-8ed26356c00d">Clover Integration Install &amp; Troubleshooting.pdf</a>
+[Clover Integration Install & Troubleshooting.pdf](attachments/a28ecde7-4908-4388-9edc-8ed26356c00d_Clover%20Integration%20Install%20%26%20Troubleshooting.pdf)
 </div>
 
 - Integration documentation;
@@ -139,7 +139,7 @@ Settings that intends to be configurable within UI:
 
 	To make payments with the Clover device, the appropriate payment method must be created;
 
-<img src="https://files.pyrus.com/services/kb?Id=0997f8a3-ccd6-43f9-8c43-94f33ca43b95" alt="image.png" width="962" height="635">
+![image.png](attachments/0997f8a3-ccd6-43f9-8c43-94f33ca43b95_image.png)
 
 1. Launch SyrvePOS and wait till plugin started;
 2. Select the **External payment type**;
