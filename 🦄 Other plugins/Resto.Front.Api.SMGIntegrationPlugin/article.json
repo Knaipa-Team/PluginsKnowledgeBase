@@ -1,0 +1,35 @@
+{
+  "id": "KGLndbjeYiQ",
+  "title": "Resto.Front.Api.SMGIntegrationPlugin",
+  "type": "article",
+  "body": "# Resto.Front.Api.SMGIntegrationPlugin\n\n1. [Requirements](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=1-requirements)\n2. [Description](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=2-description)\n3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=3-technical-documentation)\n4. [Installation](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=4-installation)\n5. [Config setup](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=5-config-setup)\n6. [Features of work](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=5-features-of-work)\n7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapidatecscashregisterplugin-BOTkOD3y8Cl?h=7-common-issues-and-troubleshooting)\n8. [Changelog](https://pyrus.com/t#kb/article/restofrontapismgintegrationplugin-KGLndbjeYiQ?h=6-changelog)\n\n### Requirements\n\nTo install the plugin, Syrve version 8.0 and API version v7 are required.\n\n### Description\n\nIntegration is used to configure the integration of SMG SMS Service with the Syrve POS system.\n\nThe plugin adds the ability to send SMS to the client about the readiness of the order, as well as adjustable SMS with freely selectable text.\n\n### Technical documentation\n\nPapa Johns Int'l Transaction API Documentation.pdf\n\n<div data-node=\"attachmentsGroup\">\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=f37110a3-ec06-457e-b3c2-16f27eb85abd\">Papa Johns Int&#39;l Transaction API Documentation.pdf</a>\n</div>\n\n### Installation\n\nDownload [Resto.Front.Api.SMGIntegrationPlugin](https://downloads.syrve.online/plugins/Resto%20SMGIntegrationPlugin/) plugin.\n\nCreate a directory Resto.Front.Api.SMGIntegrationPlugin in the folder Syrve POS\\\\Plugins. Transfer all archive files to a folder.\n\n### Config setup\n\nTo configure the plugin, open the Resto.Front.Api file. Resto.Front.Api.SMGIntegrationPlugin.dll.config Edit the following settings:\n\n| Setting | Description |\n| --- | --- |\n| PhoneFrom | Phone from which the SMS will outcome |\n| SMGConsumerIdentifire | Consumer Identifire from SMG service |\n| SMGConsumerSecretKey | Consumer API Secret Key from SMG service |\n| CreatedBy | Unique value for the location of the place where the Survey Taker had their experience. It needs to match exactly with the 6-digit StoreID in the hierarchy file(will be padded with 0s to 6 digits). |\n| ProjectIdentifier | This will always use the same value each time you call the API |\n| CountryCode | Value, that aligns with the CountryCode in the hierarchy file, as associated with the StoreID. Must contain the ISO Alpha-3 Country Codes –no other values are accepted. |\n| OrderLanguage | Language of Syrve POS in which the plugin is installed |\n| SMGServiceUrl | Link to the SMG service circuit for sending the second SMS |\n| InvitationUrl | Link to the survey system, which is used to generate individual questionnaires from the second SMS |\n| ExclusionDelayTime1 | The length of time that will pass before an SMS is sent about the readiness of the order, if the order was placed in a time period not included in Standard time |\n| ExclusionDelayTime2 | The length of time that will pass before the second SMS is sent if the order was made in a time period not included in Standard time |\n| StoreID | Syrve outlet ID |\n| StandardDelayTime2 | The length of time that will pass before the second SMS is sent, if the order was made during the time period included in Standard time |\n| StandardStartHour | Start time of the interval Standard time |\n| StandardEndHour | End time of the interval Standard time |\n| TwillioAccountSid | Account ID in the Twillio system |\n| TwillioAuthToken | API token linked to an account in the Twillio system |\n| SendOrderReadySMS | Is it necessary to send SMS about the readiness of the order \"true/false\" |\n| SendSecondSMS | Is it necessary to send a second SMS \"true/false\" |\n\n### Features of work\n\nWhen setting up, it is necessary to take into account that any period of time that is outside of that specified in StandardStartHour and StandardEndHour will refer to Exclusion time, and the rules for sending SMS Exclusion time will apply for it\n\nWith the latest updates, the plugin has added the ability to interact with SMS providers like Infobip and Etisalat. Changes have been added to the configuration file:\n\nSetting: SMSProvider\n\nSmsProvider can take one of the following values:\n\nEngageX\n\nTwillio\n\nInfobip\n\nTo connect to the infobip provider, you must enter the correct data in the fields indicated below; for other providers, leave the infobip fields unchanged. This information needs to be clarified with your SMS provider.\n\nInfobipLogin\n\nInfobipPassword\n\nInfobipSenderAddr\n\nInfobipServiceUrl\n\nTo connect to the Etisalat provider, you must enter the correct data in the fields indicated below; for other providers, leave the Etisalat fields unchanged. This information needs to be clarified with your SMS provider.\n\nEngageXServiceUrl\n\nEngageXLogin\n\nEngageXPassword\n\nEngageXSenderAddr\n\n### Changelog\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nbuild 3.0.26 **[29 Sep 2026]**\n\n</div>\n\n- **[New feature  SOP-1229]** Plugins: Clean up plugin configurations;\n\n",
+  "parent_topic_id": "J7RWbTcbOqp",
+  "author": {
+    "id": 1184907,
+    "first_name": "Olexander",
+    "last_name": "Shcherbina",
+    "email": "oshcherbina@syrve.com",
+    "type": "user"
+  },
+  "created_at": "2026-01-13T07:18:19Z",
+  "updated_at": "2026-10-12T08:54:53Z",
+  "last_edited_by": {
+    "id": 1184907,
+    "first_name": "Olexander",
+    "last_name": "Shcherbina",
+    "email": "oshcherbina@syrve.com",
+    "type": "user"
+  },
+  "version": 2,
+  "access_right": "write",
+  "is_open_for_organization": true,
+  "is_public": true,
+  "attachments": [
+    {
+      "id": "f37110a3-ec06-457e-b3c2-16f27eb85abd",
+      "name": "Papa Johns Int'l Transaction API Documentation.pdf",
+      "size": 294322,
+      "url": "https://files.pyrus.com/services/kb?Id=f37110a3-ec06-457e-b3c2-16f27eb85abd"
+    }
+  ]
+}

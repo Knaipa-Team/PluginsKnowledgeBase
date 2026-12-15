@@ -1,0 +1,53 @@
+{
+  "id": "U8QAaUXdpN6",
+  "title": "Resto.Front.Api.RoundingUAPlugin",
+  "type": "article",
+  "body": "# Resto.Front.Api.RoundingUAPlugin\n\n`Front.API` `UA`\n\n1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiroundinguaplugin-U8QAaUXdpN6?h=1-requirements)\n2. [Description](https://pyrus.com/t#kb/article/restofrontapiroundinguaplugin-U8QAaUXdpN6?h=2-description)\n3. [Installation](https://pyrus.com/t#kb/article/restofrontapiroundinguaplugin-U8QAaUXdpN6?h=3-installation)\n4. [Features of work](https://pyrus.com/t#kb/article/restofrontapiroundinguaplugin-U8QAaUXdpN6?h=4-features-of-work)\n5. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiroundinguaplugin-U8QAaUXdpN6?h=5-common-issues-and-troubleshooting)\n6. [Changelog](https://pyrus.com/t#kb/article/restofrontapiroundinguaplugin-U8QAaUXdpN6?h=6-changelog)\n\n### **Requirements**\n\nTo use actual vesion of the integration - Syrve must be version 8.7.7 or higher\n\n### **Description**\n\nThis plugin is a solution for the Ukrainian region, designed to automate cash rounding within SyrvePOS in accordance with national currency standards.\n\n### **Installation**\n\n1. Turn off SyrvePOS before installing;\n2. Download Plugin via [link](https://downloads.syrve.online/plugins/Resto%20RoundingUA/);\n3. Unarchive files to ../Front/Plugins/Resto.Front.Api.RoundingUAPlugin/ directory;\n4. Change the settings in **.config** file:\n\n```xml\n\t<setting name=\"DebugMode\" serializeAs=\"String\">\n\t\t<value>True</value>\n\t</setting>\n\t<setting name=\"CashOnly\" serializeAs=\"String\">\n\t\t<value>True</value>\n\t</setting>\n\t<setting name=\"RoundingMode\" serializeAs=\"String\">\n\t\t<value>Mathematical</value>\n\t</setting>\n\t<setting name=\"RoundingPrecision\" serializeAs=\"String\">\n\t\t<value>ToHalf</value>\n\t</setting>\n\t<setting name=\"WhitelistOfNonCashPayments\" serializeAs=\"Xml\">\n\t\t<value>\n\t\t\t<ArrayOfString xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\n\t\t\t\t<string>UAH*</string>\n\t\t\t</ArrayOfString>\n\t\t</value>\n\t</setting>\n```\n\n1. `CashOnly` - set true to only round cash payment method;\n2. `RoundingMode` has three available options:\\\\\n- **Mathematical** - Applies standard arithmetic rounding rules;\\\\\n- **FavorGuest** - Rounds the total **down** in the customer’s favor;\\\\\n- **FavorEstablishment** - Rounds the total **up** in the company’s favor;\n\n<div data-node=\"hintBlock\" data-color=\"red\">\n\n❗Ensure the selected rounding mode matches the fiscal registrar settings.\n\nTypically, these devices are restricted to **Mathematical** logic;\n\n</div>\n\n1. `RoundingPrecision` offers three configurations:\\\\\n- **ToTenths** - Rounds the total to the nearest **0.10**;\\\\\n- **ToHalf**     - Rounds the total to the nearest **0.50**;\\\\\n- **ToWhole** - Rounds the total to the nearest **whole number**;\n\n<div data-node=\"hintBlock\" data-color=\"red\">\n\n❗This configuration must be synchronized with the internal settings of the fiscal registrar to prevent errors;\n\n</div>\n\n### **Features of work**\n\n#### **Rounding logic**\n\nCash payments always round to the nearest valid value, that may slightly change the final order total. For example, a dish priced at 100.00 may round to 100.05. According to Ukrainian legislation, this is the correct and required behavior for all cash transactions.\n\n<img src=\"https://files.pyrus.com/services/kb?Id=8d80512a-c4ac-4a06-b70a-890b64194ed2\" alt=\"image.png\" width=\"1276\" height=\"982\">\n\n#### **Sum validation**\n\nThe system validates cash entries and rejects invalid values with an error notification:\n\n- With the **\"ToTenths\"** parameter:\n\n<img src=\"https://files.pyrus.com/services/kb?Id=de756191-643f-4ea2-99ae-598987148c53\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\nAnd **\"ToHalf\"** parameter:\n\n<img src=\"https://files.pyrus.com/services/kb?Id=c4a9fe88-4492-4bc0-b474-3f8ac88063f6\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n### **Common issues and troubleshooting**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n*💡\"The amounts don't match\"* type of error\\*\\*\n\n</div>\n\n<img src=\"https://files.pyrus.com/services/kb?Id=11199837-cb8f-497e-a908-3e8fa92b67b2\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\nThat error could occur both when paying and refunding order when using external cash register (e.g. Artsoft or Checkbox)\n\n- Verify settings of the plugin's configation file;\n- Configure the fiscal registrar's rounding logic to match plugin settings or deactivate it entirely to allow RoundingUA to manage calculations.\n\n### **Changelog**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nbuild 1.0.34 **[23 Oct 2026]**\n\n</div>\n\n- **[New feature  SOP-1276]** RoundingUA: Upgrade the plugin version to API V9.;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nbuild 1.0.33 **[15 May 2026]**\n\n</div>\n\n- **[New feature  SOP-1008]** RoundingUA: Implement rounding for non-cash payment methods;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9Preview7 build 1.0.31 **[01 Apr 2026]**\n\n</div>\n\n- **[Bugfix  SOP-994]** With the SOP-1001 changes, fixed a bug with rounding logic, when        order is separated between two cash registars;\n- **[New feature  SOP-1001]** Implemented new rounding logic, now cash is rounded                regardless of the order in which it was added;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview7 build 1.0.29 **[22 Dec 2025]**\n\n</div>\n\n- **[Improvement  SOP-864]** Upgraded the API version from V9 Preview4 to V9 Preview7;\n\n",
+  "parent_topic_id": "J7RWbTcbOqp",
+  "author": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "created_at": "2026-01-05T11:53:59Z",
+  "updated_at": "2026-11-12T21:30:31Z",
+  "last_edited_by": {
+    "id": 1184907,
+    "first_name": "Olexander",
+    "last_name": "Shcherbina",
+    "email": "oshcherbina@syrve.com",
+    "type": "user"
+  },
+  "version": 10,
+  "access_right": "write",
+  "is_open_for_organization": true,
+  "is_public": true,
+  "attachments": [
+    {
+      "id": "11199837-cb8f-497e-a908-3e8fa92b67b2",
+      "name": "image.png",
+      "size": 224819,
+      "url": "https://files.pyrus.com/services/kb?Id=11199837-cb8f-497e-a908-3e8fa92b67b2"
+    },
+    {
+      "id": "c4a9fe88-4492-4bc0-b474-3f8ac88063f6",
+      "name": "image.png",
+      "size": 190967,
+      "url": "https://files.pyrus.com/services/kb?Id=c4a9fe88-4492-4bc0-b474-3f8ac88063f6"
+    },
+    {
+      "id": "de756191-643f-4ea2-99ae-598987148c53",
+      "name": "image.png",
+      "size": 189663,
+      "url": "https://files.pyrus.com/services/kb?Id=de756191-643f-4ea2-99ae-598987148c53"
+    },
+    {
+      "id": "8d80512a-c4ac-4a06-b70a-890b64194ed2",
+      "name": "image.png",
+      "size": 89037,
+      "url": "https://files.pyrus.com/services/kb?Id=8d80512a-c4ac-4a06-b70a-890b64194ed2"
+    }
+  ]
+}

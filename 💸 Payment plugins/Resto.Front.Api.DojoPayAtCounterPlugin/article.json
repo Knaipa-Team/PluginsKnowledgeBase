@@ -1,0 +1,28 @@
+{
+  "id": "Ek6Q8XNhaqe",
+  "title": "Resto.Front.Api.DojoPayAtCounterPlugin",
+  "type": "article",
+  "body": "# Resto.Front.Api.DojoPayAtCounterPlugin\n\n1. [Requirements](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=1-requirements)\n2. [Description](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=2-description)\n3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=3-technical-documentation)\n4. [Installation](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=4-installation)\n5. [Config setup](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=5-config-setup)\n6. [Syrve Office Configuration](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=6-syrve-office-configuration)\n7. [Features of work](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=7-features-of-work)\n8. [Changelog](https://pyrus.com/t#kb/article/restofrontapidojopayatcounterplugin-Ek6Q8XNhaqe?h=8-changelog)\n\n### Requirements\n\nTo install the plugin, Syrve version 8.0 and API version v8p1 are required.\n\n### Description\n\nIntegration is used to configure the connection of Dojo terminals with the Syrve POS system.\n\nThe plugin adds the ability to connect terminals with Syrve POS system and use them for payment.\n\n### Technical documentation\n\nPreparing for work Read the document and make settings according to the information in it\n\n[Dojo api documentation](https://docs.dojo.tech/pac/api/#servers)\n\n### Installation\n\nDownload [Resto.Front.Api.DojoPayAtCounterPlugin](https://downloads.syrve.online/plugins/Resto%20DojoPayAtCounter/) plugin.\n\nCreate a directory Resto.Front.Api.DojoPayAtCounterPlugin in the folder Syrve POS\\\\Plugins. Transfer all archive files to a folder.\n\n### Config setup\n\nTo configure the plugin, open the Resto.Front.Api file. ArgenteaPaymentPlugin.dll.config Edit the following settings:\n\nCurrency - Currency identifier (Example: GBP - Greate Britain pound)\n\nAccountName - dojo account name\n\nToken - API token received from the Dojo system\n\nAmountMultiplier - The value of a whole minute currency (Example: 1GBP = 100 penny)\n\nUrl - URL to the Dojo system web socket (This information must be verified with the vendor)\n\nReconnectTimeout - Timeout between losing connection to pinpad and reconnect start\n\nResellerId - dojo resellerid (This information must be verified with the vendor)\n\nSoftwareHouseId - dojo SoftwareHouseId (This information must be verified with the vendor)\n\nEposId - dojo EposId (This information must be verified with the vendor)\n\nMaxTerminalAttempts - identifier that shows how many times will Syrve POS try to get information from dojo terminal\n\nTerminalAttemptTimeout - Timeout between Syrve POS attempts to get information from dojo terminal\n\nApiNotificationsTimeout - Timeout between Syrve POS gets api notification from dojo system\n\nCardHolderNotPresent - Availability of the card holder (true/false)\n\n### Syrve Office Configuration\n\nLaunch Syrve POS. Launch Syrve Office\n\nSetting up a payment system\n\nAfter launch, the payment type “DojoPayAtCounter Payment” will be loaded\n\nSyrve Office - Retail sales - Payment types - Add\n\nConfigure the payment type “DojoPayAtCounter Payment” as an external. The payment type must be fiscal.\n\n### Features of work\n\nIf the connection between the pinpad and the front is broken when paying again, the plugin, based on the last state of the pinpad, will decide how to end the previous failure situation automatically.\n\n### Changelog\n\n\n\n\n\n",
+  "parent_topic_id": "T8Qc5oeOdf6",
+  "author": {
+    "id": 1184907,
+    "first_name": "Olexander",
+    "last_name": "Shcherbina",
+    "email": "oshcherbina@syrve.com",
+    "type": "user"
+  },
+  "created_at": "2026-01-08T10:40:36Z",
+  "updated_at": "2026-01-08T10:50:26Z",
+  "last_edited_by": {
+    "id": 1184907,
+    "first_name": "Olexander",
+    "last_name": "Shcherbina",
+    "email": "oshcherbina@syrve.com",
+    "type": "user"
+  },
+  "version": 1,
+  "access_right": "write",
+  "is_open_for_organization": true,
+  "is_public": true,
+  "attachments": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "GkpbjN48ruU",
+  "title": "Resto.Front.Api.CloverPlugin",
+  "type": "article",
+  "body": "# Resto.Front.Api.CloverPlugin\n\n`Front.API` `UK`\n\n\n\n1. [Requirements](https://pyrus.com/t#kb/article/restofrontapicloverplugin-GkpbjN48ruU?h=1-requirements)\n2. [Description](https://pyrus.com/t#kb/article/restofrontapicloverplugin-GkpbjN48ruU?h=2-decription)\n3. [Documentation](https://pyrus.com/t#kb/article/restofrontapicloverplugin-GkpbjN48ruU?h=3-documentation)\n4. [Initial settings](https://pyrus.com/t#kb/article/restofrontapicloverplugin-GkpbjN48ruU?h=4-initial-settings)\n5. [Features of work](https://pyrus.com/t#kb/article/restofrontapicloverplugin-GkpbjN48ruU?h=7-features-of-work)\n6. Common issues and troubleshooting\n7. Changelog\n\n### **Requirements**\n\nTo use actual version of the integration, Syrve must be at version 8.7.7 or higher\n\n### **Decription**\n\nIntegration meant to pair *Clover Flex* or *Clover Mini* card machines with SyrvePOS, via USB or IP connection; Allowing to create new payment type and proceed payments with the bank cards;\n\n### Documentation\n\n[Clover Dev Documentation](https://docs.clover.com/dev/docs/home#)\n\n- Official development resourse provided by Clover;\n\n<div data-node=\"attachmentsGroup\">\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=a28ecde7-4908-4388-9edc-8ed26356c00d\">Clover Integration Install &amp; Troubleshooting.pdf</a>\n</div>\n\n- Integration documentation;\n\n### **Initial settings**\n\nSet up Clover device by following the instruction above before installing plugin;\n\n#### **Plugin installation**\n\n1. Download [plugin](https://downloads.syrve.online/plugins/Resto%20Clover/release/V8/);\n2. Unzip the archive content in the created `Resto.Front.Api.CloverPlugin` folder in \\\n`../Front/Plugins` directory;\n3. Modify the configuration file:\n\n<div data-node=\"hintBlock\" data-color=\"orangeYellow\">\n\nSettings that does not affect the plugin functionality, but may needed for troubleshooting on the Clover side:\n\n</div>\n\n```\n            <setting name=\"remoteApplicationId\" serializeAs=\"String\">\n                <value>SWDEFOTWBD7XT.9MGLGMDLSYWTV</value>\n            </setting>\n            <setting name=\"posName\" serializeAs=\"String\">\n                <value>My POS</value>\n            </setting>\n            <setting name=\"serialNumber\" serializeAs=\"String\">\n                <value>Register 1</value>\n            </setting>\n```\n\n| **remoteApplicationId** | Testing Environment: Use the value<br data-node=\"hardBreak\">`SWDEFOTWBD7XT.9MGLGMDLSYWTV`<br>Production Environment: Use the value <br>`8W22DDN6G64J2.FJ3RSJTMH1T7J` |\n| --- | --- |\n| **posName** | Specify POS name(Could be obtained in a SyrveOffice or within SyrvePOS interface); |\n| **serialNumber** | Serial number of Clover device; |\n\n**Obtaining a serial number:**\n\n\tOpen the *Setup* application from the main screen of the Clover device., Select the *Devices* section within the settings menu. The value beginning with a **#** symbol is the device serial number. To view this information, a login with full administrative rights is required.\n\n<div data-node=\"hintBlock\" data-color=\"orangeYellow\">\n\nFunctional settings that affect plugin workflow:\n\n</div>\n\n```\n<setting name=\"usb\" serializeAs=\"String\">\n                <value>False</value>\n            </setting>\n            <setting name=\"DisableDuplicateChecking\" serializeAs=\"String\">\n                <value>False</value>\n            </setting>\n            <setting name=\"DisableReceiptSelection\" serializeAs=\"String\">\n                <value>False</value>\n            </setting>\n            <setting name=\"DisablePrinting\" serializeAs=\"String\">\n                <value>False</value>\n            </setting>\n            <setting name=\"PrintReceiptOnPOS\" serializeAs=\"String\">\n                <value>False</value>\n            </setting>\n            <setting name=\"template\" serializeAs=\"Xml\">\n                <value>\n                    <ArrayOfString xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\n                        <string>[center bold]DevRestaurant</string>\n                        <string>[center]3 Shortlands, Hammersmith, 4th</string>\n                        <string>[center]Floor</string>\n                        <string>Another string of receipt template</string>\n                    </ArrayOfString>\n                </value>\n            </setting>\n```\n\n| **usb** | Set to **True** if the Clover device is connected via a physical USB port; |\n| --- | --- |\n| **DisableDuplicateChecking** | Set to **True** to prevent the device from checking if a transaction is a duplicate of a recent payment; |\n| **DisableReceiptSelection** | Set to **True** to skip the receipt selection screen for the customer; |\n| **DisablePrinting** | Set to **True** to stop the Clover device from printing any receipts locally; |\n| **PrintReceiptOnPOS** | Set to **True** to route the printing of bank receipts to the **Syrve receipt printer** instead of the Clover device. |\n| **template** | Use static text for fixed information;<br>Use placeholders in curly brackets, such as `{order}`, to automatically pull specific data from the **Syrve settings**; |\n\n<div data-node=\"hintBlock\" data-color=\"orangeYellow\">\n\nSettings that intends to be configurable within UI:\n\n</div>\n\n```\n    <userSettings>\n        <Resto.Front.Api.CloverPlugin.Properties.Settings>\n            <setting name=\"endpoint\" serializeAs=\"String\">\n                <value />\n            </setting>\n            <setting name=\"pairingAuthToken\" serializeAs=\"String\">\n                <value />\n            </setting>\n        </Resto.Front.Api.CloverPlugin.Properties.Settings>\n    </userSettings>\n```\n\n| endpoint | Enter the websocket endpoint from the Clover Network Pay Display;<br data-node=\"hardBreak\">Example of Clover endpoint: `wss://192.168.1.140:12345/remote_pay`  |\n| --- | --- |\n| pairingAuthToken | The **Pairing Token** is generated automatically during the initial connection process with Clover device; |\n\n#### **Setting up the Syrve Office equipment**\n\n\tTo make payments with the Clover device, the appropriate payment method must be created;\n\n<img src=\"https://files.pyrus.com/services/kb?Id=0997f8a3-ccd6-43f9-8c43-94f33ca43b95\" alt=\"image.png\" width=\"962\" height=\"635\">\n\n1. Launch SyrvePOS and wait till plugin started;\n2. Select the **External payment type**;\n3. In **Non-cash type** choose **Clover**;\n\nThe remaining settings are user-dependant. Configure them according to the needs of establishment;\n\n### **Features of work**\n\n\n\n\n\n",
+  "parent_topic_id": "T8Qc5oeOdf6",
+  "author": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "created_at": "2026-02-25T16:16:17Z",
+  "updated_at": "2026-03-23T09:59:32Z",
+  "last_edited_by": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "version": 9,
+  "access_right": "write",
+  "is_open_for_organization": true,
+  "is_public": true,
+  "attachments": [
+    {
+      "id": "a28ecde7-4908-4388-9edc-8ed26356c00d",
+      "name": "Clover Integration Install & Troubleshooting.pdf",
+      "size": 2092241,
+      "url": "https://files.pyrus.com/services/kb?Id=a28ecde7-4908-4388-9edc-8ed26356c00d"
+    },
+    {
+      "id": "0997f8a3-ccd6-43f9-8c43-94f33ca43b95",
+      "name": "image.png",
+      "size": 44153,
+      "url": "https://files.pyrus.com/services/kb?Id=0997f8a3-ccd6-43f9-8c43-94f33ca43b95"
+    }
+  ]
+}

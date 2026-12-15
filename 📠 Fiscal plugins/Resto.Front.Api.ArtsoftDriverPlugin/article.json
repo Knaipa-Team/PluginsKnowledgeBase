@@ -1,0 +1,65 @@
+{
+  "id": "H5nqbltoqyg",
+  "title": "Resto.Front.Api.ArtsoftDriverPlugin",
+  "type": "article",
+  "body": "# Resto.Front.Api.ArtsoftDriverPlugin\n\n`Front.API` `UA`\n\n\n\n1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=1-requirements)\n2. [Description](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=2-description)\n3. [Technical docmentation](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=3-technical-documentation)\n4. [Installation](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=4-installation)\n5. [Setting up Syrve Office equipment](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=5-setting-up-syrve-office-equipment)\n6. [Features of work](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=6-features-of-work)\n7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=7-common-issues-and-troubleshooting)\n8. [Changelog](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=8-changelog)\n\n### **Requirements**\n\n- To use actual version of the integration Syrve must be at version 9.3.6 or higher;\n- Artsoft driver must be installed, activated with license and could be connected to Delphi;\n\n### **Description**\n\nIntegration helps connect Syrve POS with Artsoft fiscal driver, allows to work with:\n\n- Datecs\n- Excellio\n- KBM\n- Maria\n- KCT\n- MINI-T, MINI-FP\n- MG\n- FP\n\nand others fiscal registars. All supported models can be found both in official Artsoft store and technical documentation.\n\nPlugin adds functionality to create and set Artsoft cash registar for work as equipment in Syrve Office;\n\n### **Technical documentation**\n\n<div data-node=\"attachmentsGroup\">\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=1389f3fa-a641-4b23-8410-b7e58a6a1973\">ArtSoftFiscalPrinter.pdf</a>\n</div>\n\n- Technical documentation provided by Artsoft for driver version **7.3** **[Feb 2026]**;\n\n### **Installation**\n\n1. Turn off SyrvePOS before installing;\n2. Download archive with [ArtsoftDriverPlugin](https://downloads.syrve.online/plugins/ArtSoftDriverPlugin/);\n3. Move files from archive to *\"Resto.Front.Api.ArtsoftDriverPlugin\"* folder, that has to be created in **../Front/Plugins/** directory\n4. Configuration file doesn't have to be modified;\n5. Lauch SyrvePOS; Plugin must create *\"Artsoft Cash RegistarDriver\"* entity on server;\n\n### **Setting up Syrve Office equipment**\n\nIn Syrve Office, go to **Administration>Equipment settings,** then add a device with name *\"Artsoft Cash Registar Driver\"*;\n\n**In \"Advanced settings\":**\n\n1. `Connection Type` Select the preferred communication protocol (COM or TCP/IP);\n2. If using a COM connection, specify the designated `COM Port number`.\n3. When ruunning TCP/IP Connection - enter the `IP Address` and `IP Port` in the dedicated fields;\n4. Select your specific `FCR (Fiscal Cash Registrar) model` from the dropdown list;\n5. In a `Bank card with details` field enter the exact names of payment methods for which bank details should be printed on the receipt;\n\n<img src=\"https://files.pyrus.com/services/kb?Id=e871863e-a2ee-4f87-969d-dfe71f5c702c\" alt=\"image.png\" width=\"442\" height=\"639\">\n\nTo complete the default Cash Registar configuration enter: *Device name, Cash registar number, Tax categories, Payment methods registars in agreement with Checkbox Kasa Manager profile settings;*\n\nThen proceed to **Administration>Store settings>\"Group Name\"** and select created Artsoft cash registar in **Point of sales**;\n\n### **Features of work**\n\nThings to know to work with FR \"Maria\", that cannot be resolved on plugin's side:\n\n\n\n- **Inactivity Timeout:** When using a TCP/IP connection, if no sales are processed for 20 minutes, the Maria registrar enters sleep mode, demanding a restart to complete order;\n- **Prepayment Support:** In accordance with [Artsoft’s official specifications](https://pyrus.com/t#kb/article/restofrontapiartsoftdriverplugin-H5nqbltoqyg?h=3-technical-documentation), prepayment transactions are unsupported by this hardware.\n\n### **Common issues and troubleshooting**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n**💡An error happens while paying order\\\\closing or open till shift\\\\printing X-report etc.**\n\n</div>\n\n<img src=\"https://files.pyrus.com/services/kb?Id=dad9ede2-ec00-443c-bbc4-bfa6079e3aa6\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n- Connection error: Ensure that COM port is not not occupied by another program(e.g. Delphi\\\\FR Utility); Check the Ethernet cable both in FR and PC; Is IP adress correct(in Syrve Office settings);\n- Plugin didn't started: corrupted files, too old\\\\new version;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n**💡Order closed in FR with incorrect payment method**\n\n</div>\n\n- Set payment method registers in Syrve Office equipments;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n**💡An error happens while paying order**\n\n</div>\n\n<img src=\"https://files.pyrus.com/services/kb?Id=d07609c3-49d6-458c-b9c1-3eae47098aba\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n- Select and apply tax rates to all dishes that included in price list;\n- Set correct tax rates in Syrve Office equipment settings, accordingly to Fiscal Registar settings;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n**💡An error happens when paying order with BankCard\\\\BankCard with bank details:**\n\n</div>\n\n<img src=\"https://files.pyrus.com/services/kb?Id=254890ff-aaf1-4164-99ff-ffee12eaef72\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n- Go to Advanced settings of problem Cash Registar and ensure that field \"Bank card with details\" filled correctly;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n**💡An error occurs while performing any actions:**\n\n</div>\n\n<img src=\"https://files.pyrus.com/services/kb?Id=3d7ad0fb-7ab1-401e-a608-c9f0fb4eb3d3\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n- No paper in fiscal registar;\n- Fiscal registar is locked and need to be unlocked by fiscal specialist;\n- Fiscal shift was opened for too long and needs to be reopened;\n- Customer screen(mandatory to connect if using Maria fiscal registar) isn't connected;\n\n### **Changelog**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview6 build 1.0.51 **[11 Mar 2026]**\n\n</div>\n\n- **[Improvement | SOP-931]** Enhanced the method of getting information from the payment system plugins, improving accuracy of the bank details displayed on the fiscal receipt;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview6 build 1.0.47 **[26 Feb 2026]**\n\n</div>\n\n- **[New feature | SOP-860]** Added new setting allowing to remove information about order number and table in the fiscal cheque, since that information is unneccessary according to the ukrainian legislation;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview6 build 1.0.42 **[20 Feb 2026]**\n\n</div>\n\n- **[Bugfix | SOP-963]** Adapted information that plugin send while closing order to the Artsoft driver (7.3) requirements;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview6 build 1.0.38 **[15 Jan 2026]**\n\n</div>\n\n- **[Bugfix | SOP-695]** Fixed error of fiscal registar caused by closing orders with non-integrated payment methods;\n- **[New feature]** Updated the configuration logic for integrated payment methods. Field `Bank cards without details` has been replaced with `Bank cards with details`.\n\n\n\n",
+  "parent_topic_id": "Edh528NXN1n",
+  "author": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "created_at": "2025-12-26T07:30:05Z",
+  "updated_at": "2026-03-23T10:31:41Z",
+  "last_edited_by": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "version": 23,
+  "access_right": "write",
+  "is_open_for_organization": true,
+  "is_public": true,
+  "attachments": [
+    {
+      "id": "d07609c3-49d6-458c-b9c1-3eae47098aba",
+      "name": "image.png",
+      "size": 199408,
+      "url": "https://files.pyrus.com/services/kb?Id=d07609c3-49d6-458c-b9c1-3eae47098aba"
+    },
+    {
+      "id": "1389f3fa-a641-4b23-8410-b7e58a6a1973",
+      "name": "ArtSoftFiscalPrinter.pdf",
+      "size": 1643326,
+      "url": "https://files.pyrus.com/services/kb?Id=1389f3fa-a641-4b23-8410-b7e58a6a1973"
+    },
+    {
+      "id": "dad9ede2-ec00-443c-bbc4-bfa6079e3aa6",
+      "name": "image.png",
+      "size": 77333,
+      "url": "https://files.pyrus.com/services/kb?Id=dad9ede2-ec00-443c-bbc4-bfa6079e3aa6"
+    },
+    {
+      "id": "3d7ad0fb-7ab1-401e-a608-c9f0fb4eb3d3",
+      "name": "image.png",
+      "size": 234788,
+      "url": "https://files.pyrus.com/services/kb?Id=3d7ad0fb-7ab1-401e-a608-c9f0fb4eb3d3"
+    },
+    {
+      "id": "e871863e-a2ee-4f87-969d-dfe71f5c702c",
+      "name": "image.png",
+      "size": 19928,
+      "url": "https://files.pyrus.com/services/kb?Id=e871863e-a2ee-4f87-969d-dfe71f5c702c"
+    },
+    {
+      "id": "254890ff-aaf1-4164-99ff-ffee12eaef72",
+      "name": "image.png",
+      "size": 209249,
+      "url": "https://files.pyrus.com/services/kb?Id=254890ff-aaf1-4164-99ff-ffee12eaef72"
+    }
+  ]
+}

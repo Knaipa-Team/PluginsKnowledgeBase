@@ -1,0 +1,89 @@
+{
+  "id": "JHP6nhTHwJP",
+  "title": "Resto.Front.Api.ECRCommXPlugin",
+  "type": "article",
+  "body": "# Resto.Front.Api.ECRCommXPlugin\n\n`Front.API` `UA`\n\n1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=1-requirements)\n2. [Description](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=2-description)\n3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=3-technical-documentation)\n4. [Installation](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=4-installation)\n5. [Setting up Syrve office equipment](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=5-setting-up-the-syrve-office-equipment)\n6. [Features of work](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=6-features-of-work)\n7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=10-common-issue-and-troubleshooting)\n8. [Changelog](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=11-changelog)\n\n### **Requirements**\n\n- To use actual version of the integration Syrve has to be at version 9.3.6 or higher\n- Bank terminal must be configured with the BPOS1 protocol;\n- ECR ActiveX Library v1.9.4.6 or higher must be installed;\n    - Download drivers for terminal if needed;\n\n<div data-node=\"attachmentsGroup\">\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=95aafa19-bbbf-45f7-8fd3-c0eac0c2a409\">ECR_ActiveX_Library_x32_v.1.9.4.6.exe</a>\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=7f8d2c29-d1dc-44bd-8fd2-be73829fe5df\">ECR_ActiveX_Library_x32_v.1.10.5.8.exe</a>\n</div>\n\n### **Description**\n\nIntegration for Ukrainian region to connect terminals via BPOS1 bank protocol to SyrvePOS.\\\nECR supports all bank terminal models, where protocol BPOS1 can be set up.\n\nThe plugin integrates ECR payment system capabilities into Syrve Office, supporting the setup of external payment methods. Once configured, the integration empowers SyrvePOS to relay bank details directly to the fiscal printer, meeting all Ukrainian legal requirements for transaction records.\n\n### **Technical documentation**\n\n<div data-node=\"attachmentsGroup\">\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=d87424e1-4ab6-479b-9e91-ffaa80e20523\">Відміна_часткова.pdf</a>\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=bdfd62d7-e7db-41e8-9f08-e31e1344b184\">Алгоритм_взаємодії.pdf</a>\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=4c400d99-89c4-4b4f-9dcf-73bfbd38eb85\">Коди_відповіді.pdf</a>\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=8e4bf05c-f8c4-4024-baee-989a476fd32e\">МАНУАЛ_ECRCommX B-POS1_v3_2_3.pdf</a>\n</div>\n\nOfficial documentation provided by **Ingenico Group** for the BPOS1 communication protocol.\n\n### **Installation**\n\n1. Before deploying, turn off the SyrvePOS;\n2. Download the archive via the [link](https://downloads.syrve.online/plugins/Resto.Front.Api.Ecr/);\n3. Deploy files in archive to *\"Resto.Front.Api.ECRCommXPlugin\"* folder;\n4. Adjust configuration file:\n\n```xml\n\t<setting name=\"UseIpConnection\" serializeAs=\"String\">\n                <value>False</value>\n            </setting>\n            <setting name=\"Ip\" serializeAs=\"String\">\n                <value>0</value>\n            </setting>\n            <setting name=\"Port\" serializeAs=\"String\">\n                <value>0</value>\n            </setting>\n            <setting name=\"COM\" serializeAs=\"String\">\n                <value>0</value>\n            </setting>\n            <setting name=\"UseMultiTerminalMerchantId\" serializeAs=\"String\">\n                <value>True</value>\n            </setting>\n            <setting name=\"DefaultMerchant\" serializeAs=\"String\">\n                <value>1</value>\n            </setting>\n            <setting name=\"PrintSlips\" serializeAs=\"String\">\n                <value>False</value>\n            </setting>\n            <setting name=\"TimeOut\" serializeAs=\"String\">\n                <value>00:01:20</value>\n            </setting>\n            <setting name=\"NameBank\" serializeAs=\"String\">\n                <value></value>\n            </setting>\n```\n\n| **UseIpConnection** | Enter **true** if bank terminal connected via TCP\\\\IP; |\n| --- | --- |\n| **Ip** | Specify IP adress of the terminal; |\n| **Port** | Select the TCP port in case IP connection is used; |\n| **COM** | Select the COM port in order to connect terminal via cable; |\n| **UseMultiTerminalMerchantId** | If [multiple terminal used](https://pyrus.com/t#kb/article/restofrontapiecrcommxplugin-JHP6nhTHwJP?h=7-multi-terminal-configuration) - type <mark data-color=\"green\">true</mark>; |\n| **DefaultMerchant** | Input the primary merchant number that is assigned to the bank terminal; |\n| **PrintSlips** | Print bank details on physical printer separately from fiscal receipt; |\n| **TimeOut** | Maximum amount of time the SyrvePOS has to receive a response from the terminal; It's best to retain the default value to prevent errors; |\n| **NameBank** | Specify the bank name that will be used in the fiscal receipt if the AcquirerId parameter is not returned by the bank terminal. This setting is used for single terminal configuration. For multi-terminal configuration, add the bank name at the end of the MerchantIds string; |\n\n1. Lauch SyrvePOS to load \"ECRCom Payment\" type of non-cash payment;\n\n#### **Plugin update**\n\nIt's highly recommended to create new payment method and remove old configuration files\\\\\n\n*(Syrve—>CashServer—>PluginConfigs)* during deployment.\\\nEnsure the preparation steps are done before running newer version of plugin.\n\n### **Setting up the Syrve Office equipment**\n\nHead to **Retail Sales—>Payment types—>Add...**\n\nThen setup payment method as following:\n\n1. `External payment type` is selected;\n2. In drop-down menu choose *\"Resto.Front.Api.ECRCommXPlugin\"* as a `Non-cash type`;\n\n<img src=\"https://files.pyrus.com/services/kb?Id=1a67d982-aa75-4d74-986e-3c3ab9ab3dd1\" alt=\"image.png\" width=\"956\" height=\"558\">\n\n<div data-node=\"hintBlock\" data-color=\"red\">\n\n❗Additional settings should be configured according to the restaurant's specific needs.\n\n</div>\n\n### **Features of work**\n\n#### Multi-Terminal Configuration\n\nThis feature enables the plugin to interface with several terminals linked to a single SyrvePOS.\\\\\n\nWhen the `UseMultyTerminalSettings` is enabled, standard configuration file settings are **ignored**. In this mode, the system references a `MerchantIds` string array;\\\nhe format is:\n\n```\nPOS name|MerchantId|UseEthernet|IP|Port|COM|BankName\n```\n\nExample:\n\n```xml\n<string>Kasa-ALKO|1|false|192.168.0.52|2000|7|ПриватБанк</string>\n<string>Kasa-Kitchen|2|true|192.168.0.113|2000|7|А-БАНК</string>\n```\n\n#### **Automatic X and Z reports**\n\n- While till shift is opening, an X-report operation triggers on a bank terminal;\n- During the closing till shift in SyrvePOS - Z-report prints as well.\n\nThat feature could help compare financial information between bank terminal and Syrve.\n\n#### **UI controls explanation**\n\nThe plugin adds UI controls that communicate with the bank terminal via the BPOS1 protocol to execute commands.\n\n<img src=\"https://files.pyrus.com/services/kb?Id=89074ca5-e5c6-421c-9571-41d776de8c2d\" alt=\"image.png\" width=\"1920\" height=\"1060\">\n\n| **ECR Check connection** | Verifies the connectivity status between the bank terminal and SyrvePOS; |\n| --- | --- |\n| **ECR Print full report** | Sends command to bank terminal to print report about all of recent transactions; |\n| **ECR Print receipt copy** | Generates a duplicate of the last transaction receipt; |\n| **ECR Print the closure report** | Print the Z-report(shift closure report), the same as prints with the till shift closure; |\n| **ECR Print summary report** | Basically a X-report, the same as prints with the till shift opening; |\n\n#### **Interaction with fiscal plugins**\n\nIn order to use the plugin with fiscal plugins such as Checkbox or Artsoft - the latest versions \\\\\n\n(V9 Preview6) is required to correctly process the bank details receiving and printing on fiscal receipt.\n\nIn case outdated fiscal plugins are used (V9 Preview4, V9 Preview2 and lower) - the errors will appear.\n\n### **Common issue and troubleshooting**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n**💡No X-report while opening till shift/executing \"Bank: print summary report\"**\n\n</div>\n\nPossible causes:\n\n- Terminal isn't connected;\n- No registered sales on a bank terminal;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n**💡Infinite loading while executing action(paymen, X-report, etc.)**\n\n</div>\n\n<img src=\"https://files.pyrus.com/services/kb?Id=c5195dcf-4707-4cb9-b9e5-b7814300ce6f\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\nConnection error: SyrvePOS and bank terminal had a connection break that caused problem.\n\nRestart SyrvePOS, establish connection with terminal and pay order again.\n\n<div data-node=\"hintBlock\" data-color=\"red\">\n\n❗If payment was complete on a bank terminal - return it manually via terminal interface before paying again.\n\n</div>\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n**💡Can't set the connection with terminal**\n\n</div>\n\n<img src=\"https://files.pyrus.com/services/kb?Id=d6175ceb-9d81-4ef5-badd-d6be9aec9532\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n- Incorrect connection mode is selected in config file;\n- Ensure that terminal and PC have the same subnetwork (192.168.\\*\\*0.\\*\\*123);\n- Reboot PC\\\\Internet-router\\\\Bank terminal;\n- If COM interface is used -  turn off and turn on the COM port in a Windows Device Manager. Then reboot SyrvePOS and check connection again;\n\n### **Changelog**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV8 build 2.0.9  V9 build 2.0.10 **[20 Jul 2026]**\n\n</div>\n\n- **[New feature  SOP-1105]** Implemented the logic for passing the AcquirerId parameter. Added `NameBank` configuration parameter for single terminal configuration;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV8 build 2.0.7 **[18 May 2026]**\n\n</div>\n\n- **[Bugfix  SOP-1068]** Refined an issue with refund on wrong merchant;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV8 build 2.0.6 **[23 Apr 2026]**\n\n</div>\n\n- **[Improvement  SOP-934]** Plugin refactoring were made:\n    - Unused functiont were removed;\n    - The general workflow logic was enhanced;\n    - Implemented new mechanism of Multi-Merchant workflow;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview6 build 1.0.56 **[11 Mar 2026]**\n\n</div>\n\n- **[New feature  SOP-931]** Implemented new method of getting information from the bank terminals to display in fiscal receipt instead of parsing information from the document template;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview6 build 1.0.51 **[19 Feb 2026]**\n\n</div>\n\n- **[New feature  SOP-895]** Removede unneccessary information from the bank details;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview6 build 1.0.51 **[04 Feb 2026]**\n\n</div>\n\n- **[New feature  SOP-880]** Enhaced the parsing template to output correct bank details in fiscal receipt;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview6 build 1.0.46 **[15 Jan 2026]**\n\n</div>\n\n- **[Bugfix  SOP-862]** Fixed an issue in ReplaceLines; Fixed a problem with parsing data from terminal if different payment methods were used;\n- **[New feature]** Integrated a new refund workflow where the RRN is entered automatically, which replaces the previous manual entry requirement;\n\n",
+  "parent_topic_id": "T8Qc5oeOdf6",
+  "author": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "created_at": "2026-01-02T07:50:52Z",
+  "updated_at": "2026-07-24T11:23:33Z",
+  "last_edited_by": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "version": 22,
+  "access_right": "write",
+  "is_open_for_organization": true,
+  "is_public": true,
+  "attachments": [
+    {
+      "id": "1a67d982-aa75-4d74-986e-3c3ab9ab3dd1",
+      "name": "image.png",
+      "size": 35256,
+      "url": "https://files.pyrus.com/services/kb?Id=1a67d982-aa75-4d74-986e-3c3ab9ab3dd1"
+    },
+    {
+      "id": "89074ca5-e5c6-421c-9571-41d776de8c2d",
+      "name": "image.png",
+      "size": 159647,
+      "url": "https://files.pyrus.com/services/kb?Id=89074ca5-e5c6-421c-9571-41d776de8c2d"
+    },
+    {
+      "id": "4c400d99-89c4-4b4f-9dcf-73bfbd38eb85",
+      "name": "Коди_відповіді.pdf",
+      "size": 107708,
+      "url": "https://files.pyrus.com/services/kb?Id=4c400d99-89c4-4b4f-9dcf-73bfbd38eb85"
+    },
+    {
+      "id": "8e4bf05c-f8c4-4024-baee-989a476fd32e",
+      "name": "МАНУАЛ_ECRCommX B-POS1_v3_2_3.pdf",
+      "size": 861693,
+      "url": "https://files.pyrus.com/services/kb?Id=8e4bf05c-f8c4-4024-baee-989a476fd32e"
+    },
+    {
+      "id": "c5195dcf-4707-4cb9-b9e5-b7814300ce6f",
+      "name": "image.png",
+      "size": 173924,
+      "url": "https://files.pyrus.com/services/kb?Id=c5195dcf-4707-4cb9-b9e5-b7814300ce6f"
+    },
+    {
+      "id": "7f8d2c29-d1dc-44bd-8fd2-be73829fe5df",
+      "name": "ECR_ActiveX_Library_x32_v.1.10.5.8.exe",
+      "size": 3627283,
+      "url": "https://files.pyrus.com/services/kb?Id=7f8d2c29-d1dc-44bd-8fd2-be73829fe5df"
+    },
+    {
+      "id": "95aafa19-bbbf-45f7-8fd3-c0eac0c2a409",
+      "name": "ECR_ActiveX_Library_x32_v.1.9.4.6.exe",
+      "size": 2252154,
+      "url": "https://files.pyrus.com/services/kb?Id=95aafa19-bbbf-45f7-8fd3-c0eac0c2a409"
+    },
+    {
+      "id": "d6175ceb-9d81-4ef5-badd-d6be9aec9532",
+      "name": "image.png",
+      "size": 137827,
+      "url": "https://files.pyrus.com/services/kb?Id=d6175ceb-9d81-4ef5-badd-d6be9aec9532"
+    },
+    {
+      "id": "bdfd62d7-e7db-41e8-9f08-e31e1344b184",
+      "name": "Алгоритм_взаємодії.pdf",
+      "size": 117643,
+      "url": "https://files.pyrus.com/services/kb?Id=bdfd62d7-e7db-41e8-9f08-e31e1344b184"
+    },
+    {
+      "id": "d87424e1-4ab6-479b-9e91-ffaa80e20523",
+      "name": "Відміна_часткова.pdf",
+      "size": 133840,
+      "url": "https://files.pyrus.com/services/kb?Id=d87424e1-4ab6-479b-9e91-ffaa80e20523"
+    }
+  ]
+}

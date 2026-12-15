@@ -1,0 +1,47 @@
+{
+  "id": "NgGIEvuv0vz",
+  "title": "Resto.Front.Api.MPesa2PaymentPlugin",
+  "type": "article",
+  "body": "# Resto.Front.Api.MPesa2PaymentPlugin\n\n`Front.Api` `MENA`\n\n\n\n1. [Requirements](https://pyrus.com/t#kb/article/restofrontapimpesa2paymentplugin-NgGIEvuv0vz?h=1-requirements)\n2. [Description](https://pyrus.com/t#kb/article/restofrontapimpesa2paymentplugin-NgGIEvuv0vz?h=2-decsription)\n3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapimpesa2paymentplugin-NgGIEvuv0vz?h=3-technical-documentation)\n4. [Initial settings](https://pyrus.com/t#kb/article/restofrontapimpesa2paymentplugin-NgGIEvuv0vz?h=4-initial-settings)\n5. [Features of work](https://pyrus.com/t#kb/article/restofrontapimpesa2paymentplugin-NgGIEvuv0vz?h=8-features-of-work)\n6. Common issues and troubleshooting\n7. Changelog\n\n### **Requirements**\n\nTo use the integration Syrve version must be 9.3.6 or higher\n\n### **Decsription**\n\nIntegration meant for the Republic of Kenya, that allows to pay Syrve orders via M-PESA payment system. Order coud be paid by C2B or M-PESA STK Push(Express), that requires a mobile confirmation.\n\n### **Technical documentation**\n\n<div data-node=\"hintBlock\" data-color=\"blue\">\n\n[https://developer.safaricom.co.ke/apis](https://developer.safaricom.co.ke/apis)\n\n</div>\n\n- Official APIs Daraja 3.0 Documentation by **Safaricom**;\n\n### **Initial settings**\n\n#### **Installation**\n\n1. Shut down the SyrvePOS before installing plugin;\n2. Download **.zip** file with plugin;\n\n<div data-node=\"attachmentsGroup\">\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=d4f78568-b828-4084-8c18-f8587c33cbd6\">Resto.Front.Api.MPesa2PaymentPlugin.V9Preview6.1.0.27.zip</a>\n</div>\n\n3. Unlock archive (File properties —> Unlock)\n4. Unzip content into folder within **..\\\\Front\\\\Plugins** directory;\n\n#### **Configuration**\n\n\n\n```\n\t<setting name=\"Enable_c2b\" serializeAs=\"String\">\n\t\t<value>True</value>\n\t</setting>\n\t<setting name=\"Enable_express\" serializeAs=\"String\">\n\t\t<value>True</value>\n\t</setting>\n```\n\n| **Enable_c2b** | Consumer to Business payment method activation; |\n| --- | --- |\n| **Enable_express** | Setting that enables or disables STK Push payment means; |\n\n```\n\t<setting name=\"BusinessShortCode\" serializeAs=\"String\">\n\t\t<value />\n\t</setting>\n\t<setting name=\"PollingAttempts\" serializeAs=\"String\">\n\t\t<value>3</value>\n\t</setting>\n\t<setting name=\"PollingDelaySeconds\" serializeAs=\"String\">\n\t\t<value>30</value>\n\t</setting>\n```\n\n| **BusinessShortCode** | Unique identifier for business payment authorization;<br>Obtainable via Safaricom company settings; |\n| --- | --- |\n| **PollingAttempts** | Total number of status check tries;<br>Better leave on low value (2-3) to prevent reaching API limits; |\n| **PollingDelaySeconds** | Wait interval between attempts;<br>Better to keep that value on 20-30 seconds; |\n\n```\n\t<setting name=\"CloudServiceUrl\" serializeAs=\"String\">\n\t\t<value>https://payments.syrvemena.com/demo-syrvepesa</value>\n\t</setting>\n\t<setting name=\"Username\" serializeAs=\"String\">\n\t\t<value>username</value>\n\t</setting>\n\t<setting name=\"Password\" serializeAs=\"String\">\n\t\t<value>numericpassword</value>\n\t</setting>\n```\n\n| **CloudServiceUrl** | BaseURL where C2B transaction records are stored;<br data-node=\"hardBreak\">`https://payments.syrvemena.com/syrvepesa` - production URL;<br>`https://payments.syrvemena.com/demo-syrvepesa` - demo URL; |\n| --- | --- |\n| **Username** | Account name for authorizing access to stored data; |\n| **Password** | Account password for authorizing access to stored data; |\n\n```\n\t<setting name=\"ConsumerKey\" serializeAs=\"String\">\n\t\t<value />\n\t</setting>\n\t<setting name=\"ConsumerSecret\" serializeAs=\"String\">\n\t\t<value />\n\t</setting>\n```\n\n| **ConsumerKey** | Unique identifier obtained from Safaricom; |\n| --- | --- |\n| **ConsumerSecret** | Private security key obtained from Safaricom; |\n\n```\n\t<setting name=\"MPesaBaseUrl\" serializeAs=\"String\">\n\t\t<value>https://sandbox.safaricom.co.ke</value>\n\t</setting>\n\t<setting name=\"CallBackURL\" serializeAs=\"String\">\n\t\t<value>https://payments.syrvemena.com</value>\n\t</setting>\n```\n\n| **MPesaBaseUrl** | Primary HTTP address for M-PESA API communication; |\n| --- | --- |\n| **CallBackURL** | Web address for receiving C2B transaction result data; |\n\n```\n\t<setting name=\"AccountReference\" serializeAs=\"String\">\n\t\t<value />\n\t</setting>\n\t<setting name=\"TransactionDesc\" serializeAs=\"String\">\n\t\t<value />\n\t</setting>\n\t<setting name=\"PassKey\" serializeAs=\"String\">\n\t\t<value />\n\t</setting>\n```\n\n| **AccountReference** | Short ID shown to customers during payment; |\n| --- | --- |\n| **TransactionDesc** | Brief note or comment for the payment request; |\n| **PassKey** | Secret code needed to send push requests., obtainable via company settings within Safaricom; |\n\n#### **Setting up the Syrve Office payment means**\n\nGo to **Retail Sales —>Payment types —>Add...** where the two payment methods must be configured.\n\n\\\n\t**M-PESA C2B:**\n\n<img src=\"https://files.pyrus.com/services/kb?Id=52365541-533c-4373-a0fa-2abf7b59148e\" alt=\"image.png\" width=\"918\" height=\"557\">\n\n\t**M-PESA Express:**\n\n<img src=\"https://files.pyrus.com/services/kb?Id=1793af6d-7f62-40ab-9b07-c8a5ac4cc86e\" alt=\"image.png\" width=\"918\" height=\"557\">\n\n### **Features of work**\n\n#### **Refunds**\n\nOn SyrvePOS refunds could be done without any request; The cashier can give change in cash;\n\nRefund on M-PESA's side must be proceeded via personal account;\n\n### **Common issues and troubleshooting**\n\n### **Changelog**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview6 1.0.27 **[7 Apr 2026]**\n\n</div>\n\n- **[New feature | SOP-958]** Enhaced the OLAP sales report information output;\n- **[New feature | SOP-957]** Implemented the STK Push (M-PESA Express) payment;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview6 1.0.22 **[18 Feb 2026]**\n\n</div>\n\n- **[Release | SOP-767]** Release of plugin that capable to handle the C2B payments;\n\n\n\n",
+  "parent_topic_id": "T8Qc5oeOdf6",
+  "author": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "created_at": "2026-02-16T12:20:30Z",
+  "updated_at": "2026-04-09T12:58:43Z",
+  "last_edited_by": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "version": 7,
+  "access_right": "write",
+  "is_open_for_organization": true,
+  "is_public": true,
+  "attachments": [
+    {
+      "id": "52365541-533c-4373-a0fa-2abf7b59148e",
+      "name": "image.png",
+      "size": 32960,
+      "url": "https://files.pyrus.com/services/kb?Id=52365541-533c-4373-a0fa-2abf7b59148e"
+    },
+    {
+      "id": "1793af6d-7f62-40ab-9b07-c8a5ac4cc86e",
+      "name": "image.png",
+      "size": 33599,
+      "url": "https://files.pyrus.com/services/kb?Id=1793af6d-7f62-40ab-9b07-c8a5ac4cc86e"
+    },
+    {
+      "id": "d4f78568-b828-4084-8c18-f8587c33cbd6",
+      "name": "Resto.Front.Api.MPesa2PaymentPlugin.V9Preview6.1.0.27.zip",
+      "size": 1999541,
+      "url": "https://files.pyrus.com/services/kb?Id=d4f78568-b828-4084-8c18-f8587c33cbd6"
+    }
+  ]
+}

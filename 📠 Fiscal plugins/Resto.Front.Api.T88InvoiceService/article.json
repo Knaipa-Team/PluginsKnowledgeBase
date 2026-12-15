@@ -1,0 +1,53 @@
+{
+  "id": "KnSGk5HBGwa",
+  "title": "Resto.Front.Api.T88InvoiceService",
+  "type": "article",
+  "body": "# Resto.Front.Api.T88InvoiceService\n\n`Front.API` `RS`\n\n\n\n1. [Requirements](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=1-requirements)\n2. [Description](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=2-description)\n3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=3-technical-documentation)\n4. [Initial settings](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=4-initial-settings)\n5. [Features of work](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=8-features-of-work)\n6. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=9-common-issues-and-troubleshooting)\n7. [Changelog](https://pyrus.com/t#kb/article/restofrontapit88invoiceservice-KnSGk5HBGwa?h=10-changelog)\n\n### **Requirements**\n\nIntegration requires:\n\n1. Syrve version 9.4.6 or higher;\n2. Installed and configured 88LPFR service;\n\n### **Description**\n\nThe plugin transfers receipts from SyrvePOS to the 88LPFR service for tax processing.\n\nIt connects to a virtual cash register and sends orders to 88LPFR, where they are stored and reported to the tax authorities.\n\n### **Technical documentation**\n\nDocumentation list provided by vendor:\n\n<div data-node=\"attachmentsGroup\">\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=1c499e72-dd54-4108-a496-b2017844f4e6\">Technical-Documentation.pdf</a>\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=a8149294-506a-48b0-b633-f1168982e44a\">Fiscal invocie in 4 streps - Fiscal law Serbia 2022.pdf</a>\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=16776933-648b-41b6-a814-4895f54abb3e\">HTTP Creator - ENG.PDF</a>\n</div>\n\n- Alternative for **Techincal-Documentation** file is [web-resource](https://tap.sandbox.suf.purs.gov.rs/help/view/388044557/Technical-Documentation/en-US);\n\n### **Initial settings**\n\n#### **Installation**\n\n1. Turn off the SyrvePOS;\n2. Proceed via [link](https://downloads.syrve.online/plugins/Resto%20T88InvoiceService/) to download plugin;\n3. Unzip the plugin folder in the **..\\\\Front\\\\Plugins** directory;\n\n#### **Configuration file**\n\n\tEdit the values in **.config** file:\n\n```\n      <setting name=\"Host\" serializeAs=\"String\">\n          <value>https://db7c8bcf7f5c.ngrok-free.app</value>\n      </setting>\n      <setting name=\"Port\" serializeAs=\"String\">\n          <value>443</value>\n      </setting>\n```\n\n| Host | The address for the T88 service; |\n| --- | --- |\n| Port | The connection port number; |\n\nBoth values can be found in the T88 service settings:\n\n<img src=\"https://files.pyrus.com/services/kb?Id=d9893e24-cafc-4c8c-a0c6-67fcb41797ab\" alt=\"_QCupubqowo.png\" width=\"584\" height=\"641\">\n\n```xml\n      <setting name=\"Vats\" serializeAs=\"Xml\">\n          <value>\n              <ArrayOfString xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\n                  <string>vatA - A</string>\n              </ArrayOfString>\n          </value>\n      </setting>\n```\n\n\tAdd the string parameter for each dedicated tax rate; Match it accordingly to sample:\n\n```xml\n<string>Tax rate name in Syrve office - Tax rate letter from T88</string>\n```\n\nProceed to payment types mapping setting:\n\n```\n      <setting name=\"PaymentTypes\" serializeAs=\"Xml\">\n          <value>\n              <ArrayOfString xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\n                  <string>Cash - 1</string>\n                  <string>Visa - 2</string>\n              </ArrayOfString>\n          </value>\n      </setting>\n```\n\nMatch the **payment types name of Syrve Office** with the **numbers of payment means**:\n\n- 1 - Cash;\n- 2 - BankCards;\n\nUnmatched payment types will automatically appear as *Other cashless type*;\n\n```\n      <setting name=\"DefaultVat\" serializeAs=\"String\">\n          <value>B</value>\n      </setting>\n```\n\nThe **DefaultVat** will be used when a tax rate isn't applied to dish in Syrve Office;\n\n```\n\t<setting name=\"PinCode\" serializeAs=\"String\">\n\t\t<value>6612</value>\n\t</setting>\n```\n\nEnter the Pin code(4 numeric characters) for the T88 LPFR service activation.\n\n```\n\t<setting name=\"ESIRNumber\" serializeAs=\"String\">\n\t\t<value>7634</value>\n\t</setting>\n```\n\nEnter the register number of your company. That value will appear in the header of fiscal receipt in T88 LPFR.\n\n#### **Setting up the Syrve Office equipment**\n\n\tTo finish the setup, go to **Administration>Group settings>Points of sale** and select the Virtual Cash Register.\\\n\tThe plugin automatically sends finished orders from the register to the T88 LPFR Invoice Service, once configuration file filled correctly and the connection established.\n\n### **Features of work**\n\n\n\n### **Common issues and troubleshooting**\n\n\n\n### **Changelog**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview7 build 1.0.125 **[18 Mar 2026]**\n\n</div>\n\n- **[New feature | SOP-950]** Implemented dish summary logic, that consolidates identical items within a single order into a unified line, significantly reducing paper consumption for large orders;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview7 build 1.0.113 **[6 Mar 2026]**\n\n</div>\n\n- **[Improvement | SOP-839]** Plugin refactoring was made to improve overall performance;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview7 build 1.0.97 **[11 Feb 2026]**\n\n</div>\n\n- **[Improvement | SOP-874]** Enhanced tax mapping to allow different tax rates for different order types via Store Settings.\n\n\n\n",
+  "parent_topic_id": "Edh528NXN1n",
+  "author": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "created_at": "2026-02-05T16:21:56Z",
+  "updated_at": "2026-03-19T16:48:50Z",
+  "last_edited_by": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "version": 18,
+  "access_right": "write",
+  "is_open_for_organization": true,
+  "is_public": true,
+  "attachments": [
+    {
+      "id": "16776933-648b-41b6-a814-4895f54abb3e",
+      "name": "HTTP Creator - ENG.PDF",
+      "size": 232651,
+      "url": "https://files.pyrus.com/services/kb?Id=16776933-648b-41b6-a814-4895f54abb3e"
+    },
+    {
+      "id": "d9893e24-cafc-4c8c-a0c6-67fcb41797ab",
+      "name": "_QCupubqowo.png",
+      "size": 62835,
+      "url": "https://files.pyrus.com/services/kb?Id=d9893e24-cafc-4c8c-a0c6-67fcb41797ab"
+    },
+    {
+      "id": "1c499e72-dd54-4108-a496-b2017844f4e6",
+      "name": "Technical-Documentation.pdf",
+      "size": 5512396,
+      "url": "https://files.pyrus.com/services/kb?Id=1c499e72-dd54-4108-a496-b2017844f4e6"
+    },
+    {
+      "id": "a8149294-506a-48b0-b633-f1168982e44a",
+      "name": "Fiscal invocie in 4 streps - Fiscal law Serbia 2022.pdf",
+      "size": 435450,
+      "url": "https://files.pyrus.com/services/kb?Id=a8149294-506a-48b0-b633-f1168982e44a"
+    }
+  ]
+}

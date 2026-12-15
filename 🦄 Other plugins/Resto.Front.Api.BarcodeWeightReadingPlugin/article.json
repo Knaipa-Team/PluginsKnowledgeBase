@@ -1,0 +1,59 @@
+{
+  "id": "LkBzxH2sIah",
+  "title": "Resto.Front.Api.BarcodeWeightReadingPlugin",
+  "type": "article",
+  "body": "# Resto.Front.Api.BarcodeWeightReadingPlugin\n\n`Front.API` `UA`\n\n\n\n1. [Requirements](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=1-requirements)\n2. [Description](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=2-description)\n3. [Installation](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=3-installation)\n4. [Setting up Syrve Office Equipment](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=4-setting-up-syrve-office-equipment)\n5. [Features of work](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=5-features-of-work)\n6. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=6-common-issues-and-troubleshooting)\n7. [Changelog](https://pyrus.com/t#kb/article/restofrontapibarcodeweightreadingplugin-LkBzxH2sIah?h=7-changelog)\n\n### **Requirements**\n\nTo work with plugin version of Syrve need to be 8.7.7 and higher.\n\n### **Description**\n\nPlugin for Ukraine region, that provides functionality of adding dish to order by scanning external supplier’s barcode, with the dish weight specified.\n\n### **Installation**\n\n- Turn off the Syrve POS before installing plugin;\n- Download the plugin in archive from this [link](https://downloads.syrve.online/plugins/Resto%20BarcodeWeightReadingPlugin/);\n- Open the **../Plugins** directory, then unzip archive in created *“Resto.Front.Api.BarcodeWeightReadingPlugin”* folder;\n- Configuration file shouldn’t be edited;\n\n### **Setting up Syrve Office equipment**\n\nBefore using plugin, check that dish settings meet plugin requirement;\n\n- Head to stock-list page;\n\n- Create new item or edit existing;\n\n#### **Main properties page:**\n\n1) Dish must be included in price-list;\n\n2) Dish shouldn’t have “Open price” for proper calculations;\n\n<img src=\"https://files.pyrus.com/services/kb?Id=68de93e6-802a-43a4-b385-acadb3ba277c\" alt=\"image.png\" width=\"819\" height=\"973\">\n\n#### **Measurement units settings**\n\n1) Basic measurement unit – **kg**;\n\n2) Valid Barcode entered;\n\n<img src=\"https://files.pyrus.com/services/kb?Id=fd15de82-1d66-453b-b002-b11d4e993f6a\" alt=\"image.png\" width=\"1183\" height=\"724\">\n\n<div data-node=\"hintBlock\" data-color=\"red\">\n\n❗The plugin is capable of reading this exact sample barcode:\\\n**2202043310713** or **22 020433 10713**;\n\n1. **22** – This prefix indicates that the item is weight-based;\n2. **020433** – 6-digit item number, provided by external supplier;\n3. **10713** – number that stands for weight on a physical barcode, where:\n    -  **1** – kilograms;\n    -  **0713** – grams;\n\n</div>\n\nThen adjust other dish settings to it's actual parameters.\n\n### **Features of work**\n\n1. To scan properly: item should only have one barcode added. In case the external supplier changes, the product code also needs to be updated:\n2. If guest card has exact same barcode as product code – on the order screen system prefers item to add. So guest needs to be added at “Discounts” menu: by scanning card, or manualy.\n\n<img src=\"https://files.pyrus.com/services/kb?Id=1a218db1-6dcf-4772-ac0a-0a7a5ae10b27\" alt=\"image.png\" width=\"1661\" height=\"930\">\n\n### **Common issues and troubleshooting**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n**💡**Syrve POS returns informational message:\n\n*“Entered code or track number does not belong to guest card, neither it is an item’s barcode”*\n\n</div>\n\n1. Check if item has universal product code;\n2. Ensure that item included in price list;\n\n<img src=\"https://files.pyrus.com/services/kb?Id=0ba2c5e4-84eb-462e-8786-1fd0dc19fbeb\" alt=\"image.png\" width=\"1297\" height=\"513\">\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n**💡**Item scanned successfully, but added without actual weight.\n\n</div>\n\n1. Check measurement settings;\n2. Does barcode format meet requirement for plugin;\n3. Is scanner added correctly to SyrvePOS;\n\n<img src=\"https://files.pyrus.com/services/kb?Id=798cab89-338c-449a-ac65-99ae55bd4ca9\" alt=\"image.png\" width=\"1292\" height=\"517\">\n\n### **Changelog**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV8 build 1.0.12 **[16 Jul 2025]**\n\n</div>\n\n- **[Bugfix | SOP-666]** Resolved an issue where scanning items that is not included in price-list triggered a error;\n- **[Bugfix | SOP-668]** Corrected a logic conflict triggered during the scanning guest's card. \n\n\n\n",
+  "parent_topic_id": "J7RWbTcbOqp",
+  "author": {
+    "id": 1184907,
+    "first_name": "Olexander",
+    "last_name": "Shcherbina",
+    "email": "oshcherbina@syrve.com",
+    "type": "user"
+  },
+  "created_at": "2025-12-18T12:19:31Z",
+  "updated_at": "2026-03-03T08:50:28Z",
+  "last_edited_by": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "version": 7,
+  "access_right": "write",
+  "is_open_for_organization": true,
+  "is_public": true,
+  "attachments": [
+    {
+      "id": "1a218db1-6dcf-4772-ac0a-0a7a5ae10b27",
+      "name": "image.png",
+      "size": 573327,
+      "url": "https://files.pyrus.com/services/kb?Id=1a218db1-6dcf-4772-ac0a-0a7a5ae10b27"
+    },
+    {
+      "id": "0ba2c5e4-84eb-462e-8786-1fd0dc19fbeb",
+      "name": "image.png",
+      "size": 299196,
+      "url": "https://files.pyrus.com/services/kb?Id=0ba2c5e4-84eb-462e-8786-1fd0dc19fbeb"
+    },
+    {
+      "id": "798cab89-338c-449a-ac65-99ae55bd4ca9",
+      "name": "image.png",
+      "size": 324553,
+      "url": "https://files.pyrus.com/services/kb?Id=798cab89-338c-449a-ac65-99ae55bd4ca9"
+    },
+    {
+      "id": "68de93e6-802a-43a4-b385-acadb3ba277c",
+      "name": "image.png",
+      "size": 217395,
+      "url": "https://files.pyrus.com/services/kb?Id=68de93e6-802a-43a4-b385-acadb3ba277c"
+    },
+    {
+      "id": "fd15de82-1d66-453b-b002-b11d4e993f6a",
+      "name": "image.png",
+      "size": 126637,
+      "url": "https://files.pyrus.com/services/kb?Id=fd15de82-1d66-453b-b002-b11d4e993f6a"
+    }
+  ]
+}

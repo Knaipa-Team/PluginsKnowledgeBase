@@ -1,0 +1,59 @@
+{
+  "id": "Q3L50l7HiK2",
+  "title": "Resto.Front.Api.GlobalPay",
+  "type": "article",
+  "body": "# Resto.Front.Api.GlobalPay\n\n`Front.Api` `UK`\n\n\n\n1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiglobalpay-Q3L50l7HiK2?h=1-requirements)\n2. [Description](https://pyrus.com/t#kb/article/restofrontapiglobalpay-Q3L50l7HiK2?h=2-description)\n3. [Documentation](https://pyrus.com/t#kb/article/restofrontapiglobalpay-Q3L50l7HiK2?h=3-documentation)\n4. [Installation](https://pyrus.com/t#kb/article/restofrontapiglobalpay-Q3L50l7HiK2?h=4-installation)\n5. [Initial settings](https://pyrus.com/t#kb/article/restofrontapiglobalpay-Q3L50l7HiK2?h=5-initial-settings)\n6. [Features of work](https://pyrus.com/t#kb/article/restofrontapiglobalpay-Q3L50l7HiK2?h=8-features-of-work)\n7. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiglobalpay-Q3L50l7HiK2?h=9-common-issues-and-troubleshooting)\n8. [Changelog](https://pyrus.com/t#kb/article/restofrontapiglobalpay-Q3L50l7HiK2?h=10-changelog)\n\n### **Requirements**\n\nTo use the integration Syrve must be at version 8.7.7 and higher;\n\nIngenico drivers should be installed:\n\n<div data-node=\"attachmentsGroup\">\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=a5b93b61-cdb2-4990-bd50-bae4c9b049aa\">USBdriver.7z</a>\n</div>\n\n### **Description**\n\nThe integration provides the connection between Ingenico bank terminals, using the GlobalPay payment system;\n\nSupported models decriben in the Ingenico driver user guide.\n\n### **Documentation**\n\n<div data-node=\"hintBlock\" data-color=\"blue\">\n\n<div data-node=\"attachmentsGroup\">\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=34bc6f04-8ed8-4dba-b128-3f3c9212d817\">EPoS Interface for TMS TetraTelium.pdf</a>\n</div>\n\n- Communication protocol document;\n\n</div>\n\n<div data-node=\"hintBlock\" data-color=\"blue\">\n\n<div data-node=\"attachmentsGroup\">\n<a data-node=\"attachment\" href=\"https://files.pyrus.com/services/kb?Id=486a2d43-989e-4558-b5d1-2103f123faef\">RN_PCL_Windows_2.28.1.pdf</a>\n</div>\n\n- PCL addon explanation;\n\n</div>\n\n### **Installation**\n\n1. Turn off the SyrvePOS before installing;\n2. Download the [plugin](https://downloads.syrve.online/plugins/Resto%20GlobalPay/);\n3. Unlock the archive with plugin (File properties —> \"Unlock\" checkbox);\n4. Create folder in ..\\\\Front\\\\Plugin directory and deploy all the files here;\n\n### **Initial settings**\n\n#### **Configuration file**\n\n```\n <setting name=\"LocalPort\" serializeAs=\"String\">\n    <value>20100</value>\n   </setting>\n   <setting name=\"Currency\" serializeAs=\"String\">\n    <value>826</value>\n   </setting>\n   <setting name=\"CafeSessionClosingReport\" serializeAs=\"String\">\n    <value>True</value>\n   </setting>\n   <setting name=\"EposNumber\" serializeAs=\"String\">\n    <value>1</value>\n   </setting>\n   <setting name=\"ComPort\" serializeAs=\"String\">\n    <value>7</value>\n   </setting>\n   <setting name=\"LogPath\" serializeAs=\"String\">\n    <value />\n   </setting>\n   <setting name=\"PrintTwice\" serializeAs=\"String\">\n    <value>True</value>\n   </setting>\n   <setting name=\"ErrorCheque\" serializeAs=\"String\">\n    <value>********************\nOrder {order} \nTable {table}\nOpened {date}\nTransaction declined.\nOrder has not been paid.\n********************</value>\n   </setting>\n   <setting name=\"EnableLogs\" serializeAs=\"String\">\n    <value>False</value>\n   </setting>\n   <setting name=\"Timeout\" serializeAs=\"String\">\n    <value>240</value>\n   </setting>\n   <setting name=\"PrintReceipt\" serializeAs=\"String\">\n    <value>True</value>\n   </setting>\n```\n\n| **LocalPort** | Local connection port; Recommended to keep default. |\n| --- | --- |\n| **Currency** | Numeric ISO code for the transaction currency. |\n| **CafeSessionClosingReport** | Prints terminal summary report when the till shift closure. |\n| **EposNumber** | Unique identifier assigned to the physical terminal. |\n| **ComPort** | COM port used for hardware communication. |\n| **LogPath** | Storage directory for GlobalPay activity logs. |\n| **PrintTwice** | Automatically prints a duplicate copy of sales receipts. |\n| **ErrorCheque** | Text template for receipts printed during failures. |\n| **EnableLogs** | Activates data logging for GlobalPay. |\n| **Timeout** | Maximum time allowed for terminal response in seconds. |\n| **PrintReceipt** | Controls physical receipt printing; |\n\n#### **Payment method setup**\n\n\n\nHead to the **Syrve Office —> Retail Sales —> Payment types —> Add...** then configure payment method as following:\n\n<img src=\"https://files.pyrus.com/services/kb?Id=4610697f-ce8c-477f-a2be-81bcf5842938\" alt=\"image.png\" width=\"960\" height=\"562\">\n\nThe specified is the crucial parameters, others could be configured accordingly to the restaurant needs;\n\n### **Features of work**\n\n**UI controls**\n\nPlugin adds the new button to **PLUGINS** window: Global Pay - End of day.\\\nThat fuction triggers summary report printing.\n\n### **Common issues and troubleshooting**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n💡**Plugin cannot load**\n\n</div>\n\n- Verify that the **.dll** files are unlocked;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n💡**Unable to open the selected port**\n\n</div>\n\n<img src=\"https://files.pyrus.com/services/kb?Id=705b04a0-b6b8-4217-ba21-cb588ebc767c\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\nThere's a few things to verify:\n\n- If the Ingenico driver installed;\n- Serial port number support (e.g. **CP210x USB to UART Bridge VCP Drivers** are missing);\n- Connection cabble corrupted;\n\n### **Changelog**\n\n\n\n",
+  "parent_topic_id": "T8Qc5oeOdf6",
+  "author": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "created_at": "2026-03-31T14:25:35Z",
+  "updated_at": "2026-04-01T13:36:28Z",
+  "last_edited_by": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "version": 3,
+  "access_right": "write",
+  "is_open_for_organization": true,
+  "is_public": true,
+  "attachments": [
+    {
+      "id": "486a2d43-989e-4558-b5d1-2103f123faef",
+      "name": "RN_PCL_Windows_2.28.1.pdf",
+      "size": 445386,
+      "url": "https://files.pyrus.com/services/kb?Id=486a2d43-989e-4558-b5d1-2103f123faef"
+    },
+    {
+      "id": "34bc6f04-8ed8-4dba-b128-3f3c9212d817",
+      "name": "EPoS Interface for TMS TetraTelium.pdf",
+      "size": 2502710,
+      "url": "https://files.pyrus.com/services/kb?Id=34bc6f04-8ed8-4dba-b128-3f3c9212d817"
+    },
+    {
+      "id": "4610697f-ce8c-477f-a2be-81bcf5842938",
+      "name": "image.png",
+      "size": 33168,
+      "url": "https://files.pyrus.com/services/kb?Id=4610697f-ce8c-477f-a2be-81bcf5842938"
+    },
+    {
+      "id": "a5b93b61-cdb2-4990-bd50-bae4c9b049aa",
+      "name": "USBdriver.7z",
+      "size": 13755463,
+      "url": "https://files.pyrus.com/services/kb?Id=a5b93b61-cdb2-4990-bd50-bae4c9b049aa"
+    },
+    {
+      "id": "705b04a0-b6b8-4217-ba21-cb588ebc767c",
+      "name": "image.png",
+      "size": 183422,
+      "url": "https://files.pyrus.com/services/kb?Id=705b04a0-b6b8-4217-ba21-cb588ebc767c"
+    }
+  ]
+}

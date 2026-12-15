@@ -1,0 +1,119 @@
+{
+  "id": "HS3K9iZWmqS",
+  "title": "Resto.Front.Api.EfstaEs",
+  "type": "article",
+  "body": "# Resto.Front.Api.EfstaEs\n\n`Front.API` `ES`\n\n\n\n1. [Requirements](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=1-requirements)\n2. [Description](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=2-description)\n3. [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=3-technical-documentation)\n4. [EFR configuration](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=4-efr-configuration)\n5. [Plugin installation](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=5-plugin-installation)\n6. [Setting up the Syrve Office equipment](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=6-setting-up-the-syrve-office-equipment)\n7. [Features of work](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=7-features-of-work)\n8. [Common issues and troubleshooting](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=10-common-issues-and-troubleshooting)\n9. [Changelog](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=11-changelog)\n\n### **Requirements**\n\nPlugin requires **Syrve** version 9.4 or higher.\n\nThe **efsta© EFR** must be installed and configured.\n\n### **Description**\n\nDeveloped for Spain, this plugin connects Syrve POS with EFR. It enables receipt printing in compliance with Spanish law and allows for the setup and configuration of cash registers in Syrve Office.\n\n### **Technical documentation**\n\nSince efsta for Spain still in development state, there's only the documentation on the public efsta docs:\n\n> [https://docs.efsta.eu/efr/ES/](https://docs.efsta.eu/efr/ES/)\n\n**Quick start**\n\n> [https://docs.efsta.eu/efr/ES/fiscal](https://docs.efsta.eu/efr/ES/fiscal)\n\n**EFR requirements**\n\n> [https://docs.efsta.eu/efr/ES/verifactu](https://docs.efsta.eu/efr/ES/verifactu)\n\n**VERI*FACTU description**\n\n### **EFR configuration**\n\nTo operate correctly - EFR must be activated, and have <mark data-color=\"green\">'online'</mark> status;\n\n1. Head to the **Perfil** tab\n\nFill the **Badge** and **TaxId** fields. Here also the **Certificate number** could be selected;\n\n<img src=\"https://files.pyrus.com/services/kb?Id=eca64a11-7978-4d42-94a6-004411e2593d\" alt=\"image.png\" width=\"1331\" height=\"710\">\n\n\n\n2. On a **Base** tab, select the **Region**. *TaxId*, *Label*, *Nam* should be entered automatically once EFR will be activated and plugin started.\n\n<img src=\"https://files.pyrus.com/services/kb?Id=4c277522-8da9-44da-a9fc-46b4cc63fce8\" alt=\"image.png\" width=\"1332\" height=\"416\">\n\n\n\n3. Proceed to **Control** tab, where certificates need to be added(check how to correctly add certificated in efsta documentation):\n\n<img src=\"https://files.pyrus.com/services/kb?Id=8a09e13f-d5cd-44ec-b7af-fc95f50cb3b7\" alt=\"image.png\" width=\"1331\" height=\"489\">\n\nIn case everything is done correctly, the <mark data-color=\"green\">'online'</mark> status must appear, meaning the EFR service is set up for work;\n\n<img src=\"https://files.pyrus.com/services/kb?Id=f09bd80e-6019-471a-ae70-7b63f6e05cc9\" alt=\"image.png\" width=\"1332\" height=\"945\">\n\n### **Plugin installation**\n\n1. Close SyrvePOS completely before starting;\n2. Download the plugin archive;\n3. Navigate to the `..\\Front\\Plugins` directory;\n4. Create a folder named `Resto.Front.Api.efstaES`;\n5. Extract the archive into new folder;\n6. Leave the **.config** file as it is;\n7. Launch SyrvePOS. The plugin will automatically create the **EFSTA [ES]** entity on the server once it loads;\n\n### **Setting up the Syrve Office equipment**\n\nGo to **Administration > Equipment settings** and click **Add**. Choose **Cash register, receipt printer**, then select **EFSTA [ES]** from the list of available devices.\n\n\n\n1. In Advanced settings fill the required fields:\n\n<img src=\"https://files.pyrus.com/services/kb?Id=3aaa53a7-bd41-497f-bd78-a4dfad0abfa7\" alt=\"image.png\" width=\"436\" height=\"610\">\n\n| Host | Set the address to EFR service; In case EFR installed locally - value must be left at **localhost**; |\n| --- | --- |\n| Port | Specify the port; Default is **5618**; |\n| MaxCachePaymentSum | Max sum of the non-invoice(Factura-Simplificada) payment; |\n| Header Logo Path | Path to the header logo that will print on the receipt; |\n| Footer Logo Path | Path to the footer logo; |\n\n<div data-node=\"hintBlock\" data-color=\"red\">\n\n❗If using a remote EFR service, verify that the firewall on the remote computer is configured to allow traffic through the required ports. This is essential for a stable connection with SyrvePOS.\n\n</div>\n\nLeave other fields at the default values.\n\n\n\n\tEnter the cash register number, name, and other required identification details. Set the **Payment types**, **Registers**, and **Tax categories** to match the specific Efsta EFR parameters.\n\n<div data-node=\"hintBlock\" data-color=\"red\">\n\n❗Every menu item, modifier, and product in the price list must have a defined tax rate. This is **mandatory** for Efsta EFR to process and finalize orders.\n\n</div>\n\n\n\n2. Within **Equipment Settings**, ensure the **Terminal Name** contains **only numeric characters**. Non-numeric characters may cause configuration failures within the EFR system.\n\n<img src=\"https://files.pyrus.com/services/kb?Id=264b9cf6-70a5-436e-8675-1498b4397ed2\" alt=\"image.png\" width=\"370\" height=\"107\">\n\n\n\n3. To enable Invoice payments, the following setting should be enabled; The checkbox is located in the **General Settings** tab within the **Store Settings**;\n\n<img src=\"https://files.pyrus.com/services/kb?Id=2267d155-dc35-46e2-9628-25e5864ff432\" alt=\"image.png\" width=\"2063\" height=\"919\">\n\n### **Features of work**\n\n#### **Working with documents**\n\n Currently, plugin supports two types of documents: **Factura Simplificada**(Simplified Invoice) and **Factura**(Regular Invoice)\n\n **Simplified invoice** will be printed if details are not selected; But if order's sum is above\\\n`MaxCachePaymentSum` value - plugin will return warning message: \n\n<img src=\"https://files.pyrus.com/services/kb?Id=615561a5-fd23-4c5b-a2cc-d3720e5dea49\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n To print standart **Invoice** the all of company information must be filled:\n\n<img src=\"https://files.pyrus.com/services/kb?Id=63ece809-1945-43bc-bd93-0a518400e60e\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n| Company | Enter the legal name of the entity.<br>There is no strict formatting requirement; |\n| --- | --- |\n| Address | Enter the full registered address.<br>There is no strict formatting requirement; |\n| Tax ID (NIF) | This must be the ID provided by the Tax Cabinet. It follows a **strict format**: `ES X00000000`; |\n| Tax registration reason code | Enter the relevant registration code.<br>There is no strict formatting requirement; |\n\nIn case NIF is incorrect, the efsta will return error\n\n<img src=\"https://files.pyrus.com/services/kb?Id=3ed54c2b-6782-4236-8f31-7a7db1aaba76\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n#### **Document reprint**\n\nIt is possible to get the receipt copy within **Closed orders** window. The cheque copy button will trigger the output of the same receipt that was printed when order closed;\n\n<img src=\"https://files.pyrus.com/services/kb?Id=f469c551-29c2-4623-a44f-85837a456b0a\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n### **Common issues and troubleshooting**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n💡**Unable to connect to the remote server**\n\n</div>\n\n<img src=\"https://files.pyrus.com/services/kb?Id=2da87403-b9c9-4bb4-b429-867191e04e3b\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n1. In case if EFR installed on the computer:\n    - Verify that EFR service is exist and running *(Win+R->services.msc->EFR)*;\n    - Within **Equipment settings** ensure that connection information is set accordingly to the settings in the **EFR config**;\n    - EFR is offline;\n2. In case if EFR installed on the remote PC:\n    - Check if the port open and accessible from the other computers;\n    - The remote computer are turned off or lack internet connection;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n💡**Payment register not specified**\n\n</div>\n\n<img src=\"https://files.pyrus.com/services/kb?Id=f941c056-000d-4659-9d30-035c9f8091ed\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n    - Return to the **Equipment settings** in Syrve Office and set the register for payment type;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n💡**Tax categories are not specified**\n\n</div>\n\n<img src=\"https://files.pyrus.com/services/kb?Id=5757de49-77d2-476e-918d-67645fde588a\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\n    - Within **Dish settings** in Syrve Office, set the tax rates for each dish specified in informational window;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\n💡**No certificate found**\n\n</div>\n\n<img src=\"https://files.pyrus.com/services/kb?Id=0ac349d7-f062-4bc3-8fcb-0ca458de1306\" alt=\"image.png\" width=\"1920\" height=\"1080\">\n\nAs error says, efsta could not find the certificates. Verify that:\n\n- They're accessible within **EFR config** settings\n- They're up-to-date;\n\nIf something is missing, proceed to [Technical documentation](https://pyrus.com/t#kb/article/restofrontapiefstaes-HS3K9iZWmqS?h=3-technical-documentation) to the article **VERI*FACTU**, where certificate installation explained;\n\n### **Changelog**\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 build 1.0.49 **[08 May 2026]**\n\n</div>\n\n- **[New feature | SOP-939]** Implemented partial prepayment accordingly to the market requirements;\n- **[Bugfix | SOP-976]** Refined a bug with adding and canceling full prepayment of order;\n- **[Improvement | SOP-977]** Upgraded API version to V9;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview4 build 1.0.38 **[2 Mar 2026]**\n\n</div>\n\n- **[Bugfix | SOP-946]** New method of saving order data was implemented to prevent plugin errors when closing order with combined payment or simply large order;\n\n<div data-node=\"hintBlock\" data-color=\"gray\">\n\nV9 Preview4 build 1.0.37 **[26 Feb 2026]**\n\n</div>\n\n- **[New feature | SOP-946]** Added advanced Spanish localization in plugin;\n- **[Improvement | SOP-938]** Changed text of errors related to incorrect tax rate mapping and translated it to Spanish;\n\n\n\n",
+  "parent_topic_id": "Dnnyy08xvrY",
+  "author": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "created_at": "2026-02-19T13:17:26Z",
+  "updated_at": "2026-05-08T14:40:10Z",
+  "last_edited_by": {
+    "id": 1267208,
+    "first_name": "Vladyslav",
+    "last_name": "Zhuk",
+    "email": "vzhuk@syrve.com",
+    "type": "user"
+  },
+  "version": 22,
+  "access_right": "write",
+  "is_open_for_organization": true,
+  "is_public": true,
+  "attachments": [
+    {
+      "id": "eca64a11-7978-4d42-94a6-004411e2593d",
+      "name": "image.png",
+      "size": 94981,
+      "url": "https://files.pyrus.com/services/kb?Id=eca64a11-7978-4d42-94a6-004411e2593d"
+    },
+    {
+      "id": "f941c056-000d-4659-9d30-035c9f8091ed",
+      "name": "image.png",
+      "size": 185886,
+      "url": "https://files.pyrus.com/services/kb?Id=f941c056-000d-4659-9d30-035c9f8091ed"
+    },
+    {
+      "id": "63ece809-1945-43bc-bd93-0a518400e60e",
+      "name": "image.png",
+      "size": 182886,
+      "url": "https://files.pyrus.com/services/kb?Id=63ece809-1945-43bc-bd93-0a518400e60e"
+    },
+    {
+      "id": "0ac349d7-f062-4bc3-8fcb-0ca458de1306",
+      "name": "image.png",
+      "size": 190699,
+      "url": "https://files.pyrus.com/services/kb?Id=0ac349d7-f062-4bc3-8fcb-0ca458de1306"
+    },
+    {
+      "id": "264b9cf6-70a5-436e-8675-1498b4397ed2",
+      "name": "image.png",
+      "size": 7058,
+      "url": "https://files.pyrus.com/services/kb?Id=264b9cf6-70a5-436e-8675-1498b4397ed2"
+    },
+    {
+      "id": "2267d155-dc35-46e2-9628-25e5864ff432",
+      "name": "image.png",
+      "size": 127257,
+      "url": "https://files.pyrus.com/services/kb?Id=2267d155-dc35-46e2-9628-25e5864ff432"
+    },
+    {
+      "id": "4c277522-8da9-44da-a9fc-46b4cc63fce8",
+      "name": "image.png",
+      "size": 62319,
+      "url": "https://files.pyrus.com/services/kb?Id=4c277522-8da9-44da-a9fc-46b4cc63fce8"
+    },
+    {
+      "id": "5757de49-77d2-476e-918d-67645fde588a",
+      "name": "image.png",
+      "size": 198206,
+      "url": "https://files.pyrus.com/services/kb?Id=5757de49-77d2-476e-918d-67645fde588a"
+    },
+    {
+      "id": "3ed54c2b-6782-4236-8f31-7a7db1aaba76",
+      "name": "image.png",
+      "size": 199094,
+      "url": "https://files.pyrus.com/services/kb?Id=3ed54c2b-6782-4236-8f31-7a7db1aaba76"
+    },
+    {
+      "id": "f09bd80e-6019-471a-ae70-7b63f6e05cc9",
+      "name": "image.png",
+      "size": 309477,
+      "url": "https://files.pyrus.com/services/kb?Id=f09bd80e-6019-471a-ae70-7b63f6e05cc9"
+    },
+    {
+      "id": "f469c551-29c2-4623-a44f-85837a456b0a",
+      "name": "image.png",
+      "size": 142916,
+      "url": "https://files.pyrus.com/services/kb?Id=f469c551-29c2-4623-a44f-85837a456b0a"
+    },
+    {
+      "id": "2da87403-b9c9-4bb4-b429-867191e04e3b",
+      "name": "image.png",
+      "size": 190646,
+      "url": "https://files.pyrus.com/services/kb?Id=2da87403-b9c9-4bb4-b429-867191e04e3b"
+    },
+    {
+      "id": "3aaa53a7-bd41-497f-bd78-a4dfad0abfa7",
+      "name": "image.png",
+      "size": 18948,
+      "url": "https://files.pyrus.com/services/kb?Id=3aaa53a7-bd41-497f-bd78-a4dfad0abfa7"
+    },
+    {
+      "id": "8a09e13f-d5cd-44ec-b7af-fc95f50cb3b7",
+      "name": "image.png",
+      "size": 81564,
+      "url": "https://files.pyrus.com/services/kb?Id=8a09e13f-d5cd-44ec-b7af-fc95f50cb3b7"
+    },
+    {
+      "id": "615561a5-fd23-4c5b-a2cc-d3720e5dea49",
+      "name": "image.png",
+      "size": 192169,
+      "url": "https://files.pyrus.com/services/kb?Id=615561a5-fd23-4c5b-a2cc-d3720e5dea49"
+    }
+  ]
+}
